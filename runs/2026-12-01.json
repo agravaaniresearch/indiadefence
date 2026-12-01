@@ -1,0 +1,132 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "daily",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-01",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia OR from:PIB_India) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (submarine OR cable OR UUV OR underwater)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-handles",
+      "queries": [
+        "from:indiannavy",
+        "from:SpokespersonMoD (Navy OR naval OR maritime OR INS OR ship OR port OR Coast Guard)",
+        "from:PIB_India (Navy OR naval OR maritime OR INS OR shipyard OR submarine OR \"port visit\" OR \"Coast Guard\")"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    }
+  ],
+  "items": [
+    {
+      "post_id": "2127367663370526918",
+      "url": "https://x.com/PIB_India/status/2127367663370526918",
+      "handle": "PIB_India",
+      "posted_at": "2026-11-30T11:42:30.000Z",
+      "text": "➡️ India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th Joint Defence Cooperation Committee (JDCC) meeting \n\n➡️ Aligning India’s ‘Aatmanirbhar Bharat’ vision with the #Philippines’ ‘Comprehensive Archipelagic Defense Concept and Self-Reliant Defense Posture Act’, both delegations explored expanded avenues for joint research, co-development, and co-production of defence equipment\n\n➡️ Recognising the Philippines’ successful chairmanship of  #ASEAN and the ASEAN Defence Ministers’ Meeting-Plus (ADMM-Plus) in 2026, both sides exchanged views on regional security dynamics and reaffirmed their commitment to strengthening multilateral defence mechanisms\n\nRead here for more details: https://t.co/WCnUMFNAQl \n\n@SpokespersonMoD",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "India and the Philippines held the 6th JDCC meeting on joint defence research, co-development and co-production, and discussed ASEAN and ADMM-Plus.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": "Self-Reliant Defense Posture Act",
+      "denominator_only": false
+    }
+  ],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "No post in the window reported a commissioning with homeport command."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "No post in the window reported a port call with theatre detail."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No post in the window reported DAC approvals by service."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "No post gave Navy capital-outlay share."
+    },
+    {
+      "vital_sign": "V5",
+      "note": "No post reported an exercise with partner-region detail."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "No post compared eastern and western yard orders."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "No post gave east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No post identified cable landing stations outside Mumbai."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "No post reported IFC-IOR liaison officers."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No post gave Army or Air Force maritime support share."
+    }
+  ]
+}
