@@ -15,11 +15,35 @@
       "capped": false
     },
     {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
       "name": "P3",
       "queries": [
         "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
       ],
-      "posts_returned": 1,
+      "posts_returned": 3,
+      "capped": false
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia OR from:PIB_India) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
       "capped": false
     },
     {
@@ -31,9 +55,17 @@
       "capped": false
     },
     {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
       "name": "P8",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (submarine OR cable OR UUV OR underwater)"
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
       ],
       "posts_returned": 0,
       "capped": false
@@ -47,13 +79,43 @@
       "capped": false
     },
     {
-      "name": "official-handles",
+      "name": "SVC",
       "queries": [
-        "from:indiannavy",
-        "from:SpokespersonMoD (Navy OR naval OR maritime OR INS OR ship OR port OR Coast Guard)",
-        "from:PIB_India (Navy OR naval OR maritime OR INS OR shipyard OR submarine OR \"port visit\" OR \"Coast Guard\")"
+        "(from:SpokespersonMoD OR from:PIB_India) (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
       ],
-      "posts_returned": 2,
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy"
+      ],
+      "posts_returned": 4,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD"
+      ],
+      "posts_returned": 14,
+      "capped": false
+    },
+    {
+      "name": "official-PIB_India",
+      "queries": [
+        "from:PIB_India"
+      ],
+      "posts_returned": 25,
+      "capped": true
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia"
+      ],
+      "posts_returned": 11,
       "capped": false
     }
   ],
@@ -63,7 +125,7 @@
       "url": "https://x.com/PIB_India/status/2127367663370526918",
       "handle": "PIB_India",
       "posted_at": "2026-11-30T11:42:30.000Z",
-      "text": "➡️ India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th Joint Defence Cooperation Committee (JDCC) meeting \n\n➡️ Aligning India’s ‘Aatmanirbhar Bharat’ vision with the #Philippines’ ‘Comprehensive Archipelagic Defense Concept and Self-Reliant Defense Posture Act’, both delegations explored expanded avenues for joint research, co-development, and co-production of defence equipment\n\n➡️ Recognising the Philippines’ successful chairmanship of  #ASEAN and the ASEAN Defence Ministers’ Meeting-Plus (ADMM-Plus) in 2026, both sides exchanged views on regional security dynamics and reaffirmed their commitment to strengthening multilateral defence mechanisms\n\nRead here for more details: https://t.co/WCnUMFNAQl \n\n@SpokespersonMoD",
+      "text": "➡️ India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th Joint Defence Cooperation Committee (JDCC) meeting \n\n➡️ Aligning India’s ‘Aatmanirbhar Bharat’ vision with the #Philippines’ ‘Comprehensive Archipelagic Defense Concept and Self-Reliant Defense Posture Act’, both delegations explored expanded avenues for joint research, co-development, and co-production of defence equipment\n\n➡️ Recognising the Philippines’ successful chairmanship of  #ASEAN and the ASEAN Defence Ministers’ Meeting-Plus (ADMM-Plus) in 2026, both sides exchanged views on regional security dynamics and reaffirmed their commitment to strengthening multilateral defence mechanisms\n\nRead here for more details: https://t.co/WCnUMFNAQl \n\n@SpokespersonMoD",
       "quoted_text": null,
       "thread_text": [],
       "event_date": null,
@@ -84,6 +146,62 @@
       "port_visit": null,
       "startup": null,
       "document_mentioned": "Self-Reliant Defense Posture Act",
+      "denominator_only": false
+    },
+    {
+      "post_id": "2127373297046417533",
+      "url": "https://x.com/SpokespersonMoD/status/2127373297046417533",
+      "handle": "SpokespersonMoD",
+      "posted_at": "2026-11-30T12:04:53.000Z",
+      "text": "Defence Secretary Shri Rajesh Kumar Singh co-chaired the 6th India-Philippines Joint Defence Cooperation Committee (JDCC) meeting in New Delhi with Senior Undersecretary Mr Irineo Cruz Espino on November 30, 2026. Both sides reviewed the progress in bilateral defence ties and explored expanded avenues for joint research, co-development and co-production of defence equipment. They also welcomed growing operational synergy between the Defence Forces of the two nations, strengthening the India-Philippines defence partnership.\n\nRead here: https://t.co/tHVqDKPQFO\n\n@indembmanila \n@MEAIndia",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-30",
+      "summary": "The Defence Secretary co-chaired the 6th India-Philippines JDCC meeting in New Delhi on 30 November 2026 on joint research, co-development and co-production, and operational synergy.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2127399624369729687",
+      "url": "https://x.com/SpokespersonMoD/status/2127399624369729687",
+      "handle": "SpokespersonMoD",
+      "posted_at": "2026-11-30T13:49:30.000Z",
+      "text": "Raksha Rajya Mantri Shri @SethSanjayMP met Senior Undersecretary, Department of National Defense of the Philippines Mr Irineo Cruz Espino in New Delhi on November 30, 2026.\n\nRRM congratulated him on the successful conduct of the 6th Joint #DefenceCooperation Committee (JDCC) meeting. They discussed avenues to further strengthen #IndiaPhilippines defence cooperation, enhance military-to-military engagements and advance the growing #StrategicPartnership between the two nations. 🇮🇳🤝🇵🇭\n\n@indembmanila \n@MEAIndia",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-30",
+      "summary": "The Raksha Rajya Mantri met the Philippines Senior Undersecretary in New Delhi on 30 November 2026 after the 6th JDCC and discussed defence cooperation and military-to-military engagements.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
       "denominator_only": false
     }
   ],
