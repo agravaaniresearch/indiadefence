@@ -1,0 +1,663 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "backfill",
+  "window_start": "2026-11-01",
+  "window_end": "2026-11-07",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 9,
+      "capped": false
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia OR from:PIB_India) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia OR from:PIB_India) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 9,
+      "capped": false
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "(from:SpokespersonMoD OR from:PIB_India) (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-01 to 2026-11-03)",
+        "from:indiannavy (IST 2026-11-04 to 2026-11-05)",
+        "from:indiannavy (IST 2026-11-06 to 2026-11-07)"
+      ],
+      "posts_returned": 39,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-01 to 2026-11-03)",
+        "from:SpokespersonMoD (IST 2026-11-04 to 2026-11-07)"
+      ],
+      "posts_returned": 24,
+      "capped": false
+    },
+    {
+      "name": "official-PIB_India",
+      "queries": [
+        "from:PIB_India split by IST day and sub-day windows (00-12 / 12-15 / 15-18 / 18-24, further 90-minute splits where a window reached 25) for 2026-11-01 to 2026-11-07"
+      ],
+      "posts_returned": 338,
+      "capped": false
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-01)",
+        "from:MEAIndia (IST 2026-11-02)",
+        "from:MEAIndia (IST 2026-11-03)",
+        "from:MEAIndia (IST 2026-11-04)",
+        "from:MEAIndia (IST 2026-11-05)",
+        "from:MEAIndia (IST 2026-11-06)",
+        "from:MEAIndia (IST 2026-11-07)"
+      ],
+      "posts_returned": 69,
+      "capped": false
+    }
+  ],
+  "items": [
+    {
+      "post_id": "2117152599048917067",
+      "url": "https://x.com/SpokespersonMoD/status/2117152599048917067",
+      "handle": "SpokespersonMoD",
+      "posted_at": "2026-11-02T07:11:29.000Z",
+      "text": "The Ministry of Defence has signed contracts worth Rs 53,866.50 crore with @OfficialGRSE and @goashipyardltd for the construction of eight Next Generation Corvettes (NGCs) for the @indiannavy. Indigenously designed by the Indian Navy, these advanced warships will strengthen maritime security, enhance operational capabilities and boost indigenous shipbuilding, generating substantial employment and reinforcing the Government’s commitment to Aatmanirbhar Bharat and Make in India. \n\nRead here: https://t.co/P5M1pOireV",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-02",
+      "summary": "The Ministry of Defence signed contracts worth Rs 53,866.50 crore with GRSE and Goa Shipyard for eight Next Generation Corvettes.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C2",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "yard_seam",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2117233566811885625",
+      "url": "https://x.com/indiannavy/status/2117233566811885625",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-02T12:33:13.000Z",
+      "text": "RT @SpokespersonMoD:\n\nThe Ministry of Defence has signed contracts worth Rs 53,866.50 crore with @OfficialGRSE and @goashipyardltd for the construction of eight Next Generation Corvettes (NGCs) for the @indiannavy. Indigenously designed by the Indian Navy, these advanced warships will strengthen maritime security, enhance operational capabilities and boost indigenous shipbuilding, generating substantial employment and reinforcing the Government’s commitment to Aatmanirbhar Bharat and Make in India. \n\nRead here: https://t.co/P5M1pOireV",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-02",
+      "summary": "Indian Navy reposted the Ministry of Defence contracts worth Rs 53,866.50 crore with GRSE and Goa Shipyard for eight Next Generation Corvettes.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C2",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "yard_seam",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2117842578792169601",
+      "url": "https://x.com/PIB_India/status/2117842578792169601",
+      "handle": "PIB_India",
+      "posted_at": "2026-11-04T04:53:13.000Z",
+      "text": "✲ Union Minister @sarbanandsonwal outlines plan to Double Coastal & Waterway Freight share to 12% by 2047\n\n✲ Paradip Port, Govt of Odisha team up to Develop Puri International Cruise Terminal with Rs 1,500 crore: Union Minister\n\n✲ Coastal Cargo Promotion Scheme and Cruise https://t.co/vQcfFF1Xn6",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "The Union Minister outlined a plan to raise coastal and waterway freight share to 12% by 2047 and a Rs 1,500 crore Puri cruise terminal with Paradip Port.",
+      "pillars": [
+        "P4"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C2",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": "Coastal Cargo Promotion Scheme",
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118705208163545571",
+      "url": "https://x.com/indiannavy/status/2118705208163545571",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-06T14:00:59.000Z",
+      "text": "⚓ 𝗠𝗮𝗶𝗱𝗲𝗻 𝗕𝗜𝗠𝗦𝗧𝗘𝗖 𝗠𝗮𝗿𝗶𝘁𝗶𝗺𝗲 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗘𝘅𝗲𝗿𝗰𝗶𝘀𝗲 𝗖𝗼𝗻𝗰𝗹𝘂𝗱𝗲𝘀! \n🇧🇩🇧🇹🇮🇳🇲🇲🇳🇵🇱🇰🇹🇭\n\nThe maiden #BIMSTEC Maritime Security Exercise culminated at Sri Vijaya Puram following harbour and sea-phase operations and diplomatic engagements.\n\nThe exercise underscored the shared commitment of all stakeholders to #maritimesecurity and stability across the #BayofBengal.\n\n#SharedSeas #SharedSecurity #SharedProsperity\n\n#MAHASAGAR #IndianNavy  #BridgesOfFriendship\n\n@SpokespersonMoD @HQ_IDS_India\n@MEAIndia @AN_Command",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "The maiden BIMSTEC Maritime Security Exercise culminated at Sri Vijaya Puram after harbour and sea-phase operations in the Bay of Bengal.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E2",
+      "actor": "BIMSTEC member",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118281095028605418",
+      "url": "https://x.com/indiannavy/status/2118281095028605418",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-05T09:55:43.000Z",
+      "text": "Hello, Yokosuka! こんにちは、横須賀！\n\n#IndianNavy's  indigenously built stealth frigate #INSSahyadri arrived at Yokosuka Naval Base, Japan, on 04 Nov 26 for #MALABAR2026.\n\nThe ship was received by the #JMSDF in a warm ceremonial reception attended by VAdm Yagi Koji, Commandant, Yokosuka District, and Shri R Madhu Sudan, Deputy Chief of Mission, @IndianEmbTokyo.\n\n#BridgesofFriendship\n\n@jmsdf_pao_eng\n@IN_HQENC \n@US7thFleet @Australian_Navy",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-04",
+      "summary": "INS Sahyadri of the Indian Navy arrived at Yokosuka Naval Base, Japan, on 4 November 2026 for MALABAR 2026.",
+      "pillars": [
+        "P1",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "Japan",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "port_visit_cadence",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": "2026-11-04",
+        "date_out": null,
+        "ship": "INS Sahyadri",
+        "ship_class": "stealth frigate",
+        "parent_command": "Eastern Fleet",
+        "host_port": "Yokosuka",
+        "country": "Japan",
+        "grouping": "MALABAR 2026",
+        "activity": "arrival and ceremonial reception",
+        "firsts": null,
+        "partner_presence": "JMSDF; US 7th Fleet and Australian Navy mentioned"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118283130151043326",
+      "url": "https://x.com/PIB_India/status/2118283130151043326",
+      "handle": "PIB_India",
+      "posted_at": "2026-11-05T10:03:48.000Z",
+      "text": "▶️ Indian Navy’s indigenous Guided Missile Stealth Frigate, #INSSahyadri, of the Eastern Fleet, arrived at Yokosuka Naval Base, Japan to participate in the multilateral naval exercise MALABAR 2026\n\n▶️ #MALABAR2026 brings together the navies of India, Japan, the United States and Australia, providing an opportunity for participating maritime forces to enhance operational coordination, strengthen interoperability and exchange professional expertise through a series of engagements in harbour and at sea\n\nRead here for more details: https://t.co/UWIZxhXEgE \n\n@indiannavy @SpokespersonMoD",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "PIB reported that INS Sahyadri of the Eastern Fleet arrived at Yokosuka for MALABAR 2026 with Japan, the United States and Australia.",
+      "pillars": [
+        "P1",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "Japan",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "port_visit_cadence",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": null,
+        "date_out": null,
+        "ship": "INS Sahyadri",
+        "ship_class": "Guided Missile Stealth Frigate",
+        "parent_command": "Eastern Fleet",
+        "host_port": "Yokosuka",
+        "country": "Japan",
+        "grouping": "MALABAR 2026",
+        "activity": "harbour and at-sea engagements",
+        "firsts": null,
+        "partner_presence": "Japan, United States and Australia"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118668406706868303",
+      "url": "https://x.com/indiannavy/status/2118668406706868303",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-06T11:34:45.000Z",
+      "text": "MALABAR 2026 \nAdvancing Multilateral Maritime Cooperation \n🇦🇺🤝🇮🇳🤝🇯🇵🤝🇺🇸\n\n#MALABAR2026 commenced at Yokosuka, #Japan, on 05 Nov 26, with the Opening Ceremony hosted by the #JMSDF. The ceremony was attended by VAdm AN Pramod, #DCNS, as well as senior naval leadership from the other participating nations Australia, Japan and the US.\n\n#INSSahyadri is participating in the current edition of exercise, which aims to enhance interoperability and operational coordination among the participating navies.\n\n#IndianNavy #Interoperability #MaritimeCooperation #IndoPacific\n\n@Australian_Navy @jmsdf_pao_eng @USNavy \n@SpokespersonMoD",
+      "quoted_text": "Hello, Yokosuka! こんにちは、横須賀！\n\n#IndianNavy's  indigenously built stealth frigate #INSSahyadri arrived at Yokosuka Naval Base, Japan, on 04 Nov 26 for #MALABAR2026.\n\nThe ship was received by the #JMSDF in a warm ceremonial reception attended by VAdm Yagi Koji, Commandant, Yokosuka District, and Shri R Madhu Sudan, Deputy Chief of Mission, @IndianEmbTokyo.\n\n#BridgesofFriendship\n\n@jmsdf_pao_eng\n@IN_HQENC \n@US7thFleet @Australian_Navy",
+      "thread_text": [],
+      "event_date": "2026-11-05",
+      "summary": "MALABAR 2026 opened at Yokosuka on 5 November 2026, hosted by JMSDF, with INS Sahyadri participating alongside Australia, Japan and the US.",
+      "pillars": [
+        "P6",
+        "P1"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "Japan",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": "2026-11-04",
+        "date_out": null,
+        "ship": "INS Sahyadri",
+        "ship_class": "stealth frigate",
+        "parent_command": "Eastern Fleet",
+        "host_port": "Yokosuka",
+        "country": "Japan",
+        "grouping": "MALABAR 2026",
+        "activity": "opening ceremony",
+        "firsts": null,
+        "partner_presence": "Australia, Japan and the US"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118549199432380592",
+      "url": "https://x.com/MEAIndia/status/2118549199432380592",
+      "handle": "MEAIndia",
+      "posted_at": "2026-11-06T03:41:04.000Z",
+      "text": "ASEAN Ambassadors/ High Commissioners were hosted at the @IFC_IOR on 4 November 2026 for a briefing on Maritime Domain Awareness & Maritime Security as part of the ASEAN-India Year of Maritime Cooperation. https://t.co/Z0BkVOSGgL",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-04",
+      "summary": "ASEAN ambassadors were hosted at IFC-IOR on 4 November 2026 for a briefing on maritime domain awareness and maritime security.",
+      "pillars": [
+        "P2",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "None",
+      "supporting_services": [
+        "Navy"
+      ],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2117988330763890710",
+      "url": "https://x.com/indiannavy/status/2117988330763890710",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-04T14:32:23.000Z",
+      "text": "RT @IFC_IOR:\n\n🇮🇳 🤝 🌏 Advancing India–ASEAN Maritime Partnerships\n\nHeads of Mission and diplomatic representatives from ASEAN nations visited #IFCIOR, marking a significant engagement during the #IndiaASEAN Year of Maritime Cooperation 2026.\n\nThe visit offered the delegation a firsthand understanding of the Centre's operational capabilities, multinational ILO framework and its role in facilitating timely maritime #informationsharing and coordinated responses to incidents at sea.\n\nDiscussions centred on emerging #MARSEC challenges, regional maritime awareness and opportunities to strengthen collaborative #MDA through closer engagement between India and ASEAN nations.\n\nThe interaction reflected the growing convergence of maritime interests and the shared commitment towards a safe, secure and stable #IOR, in consonance with India's #ActEast policy and #MAHASAGAR vision.\n\n#BridgesofFriendship\n\n@indiannavy  \n@DefenceMinIndia\n@SpokespersonMoD \n@MEAIndia \n@IndianDiplomacy \n@ASEAN",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Indian Navy reposted an IFC-IOR briefing for ASEAN heads of mission on maritime domain awareness, including the Centre's multinational ILO framework.",
+      "pillars": [
+        "P2",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2117557763148800086",
+      "url": "https://x.com/PIB_India/status/2117557763148800086",
+      "handle": "PIB_India",
+      "posted_at": "2026-11-03T10:01:27.000Z",
+      "text": "INS Sahyadri concludes India–Republic of Korea Navy Bilateral Exercise at Busan\n\n💠The engagement strengthened maritime cooperation and enhanced interoperability and mutual understanding between the two navies.\n\n💠The harbour phase facilitated meaningful engagement between personnel of the Indian Navy and the Republic of Korea Navy through professional discussions, cross-deck visits, operational briefings and Subject Matter Expert Exchanges.\n\n💠The sea phase translated these professional interactions into practical operational engagements, with #INSSahyadri and ROKS Munmu the Great undertaking coordinated navigation, helo operations and joint maritime manoeuvres.\n\nClick here for detailed information: https://t.co/xPf7aM0xRh",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "INS Sahyadri concluded a bilateral exercise with the Republic of Korea Navy at Busan, including harbour exchanges and a sea phase with ROKS Munmu the Great.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "South Korea",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": null,
+        "date_out": null,
+        "ship": "INS Sahyadri",
+        "ship_class": null,
+        "parent_command": null,
+        "host_port": "Busan",
+        "country": "South Korea",
+        "grouping": "India–RoK Navy Bilateral Exercise",
+        "activity": "harbour phase and sea phase",
+        "firsts": null,
+        "partner_presence": "ROKS Munmu the Great"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2117580249487818818",
+      "url": "https://x.com/indiannavy/status/2117580249487818818",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-03T11:30:48.000Z",
+      "text": "함께 항해하며, 하나 되어 나아갑니다! \n⚓🇮🇳🤝🇰🇷\nTogether we sail, United we advance!\n\n#INSSahyadri concluded the #IndianNavy–#RoKN Bilateral Exercise with the Sea Phase featuring coordinated maritime operations, including helicopter ops and joint manoeuvres alongside ROKS Munmu the Great.\n\n#BridgesOfFriendship\n@ROK_Navy\n@IN_HQENC @IndiainROK \n\nhttps://t.co/jteS5GwnSw",
+      "quoted_text": "🇮🇳🤝🇰🇷 \n𝗛𝗲𝗹𝗹𝗼, 𝗕𝘂𝘀𝗮𝗻! 안녕하세요, 부산!\n\nIndigenously designed and built stealth frigate #INSSahyadri arrived at Busan Naval Harbour, Republic of Korea, on 26 Oct 26 for the #IndianNavy–#RoKN Bilateral Exercise.\n\nThe harbour phase will feature cross-deck visits, joint training and sporting events, followed by coordinated maritime operations at sea with ROKS Munmu the Great.\n\n#BridgesofFriendship\n@ROK_Navy @SpokespersonMoD\n@IndiainROK @IN_EasternFleet\n\nhttps://t.co/ZdM2s6oD7x",
+      "thread_text": [],
+      "event_date": null,
+      "summary": "INS Sahyadri completed the sea phase of the India–Republic of Korea Navy bilateral exercise with ROKS Munmu the Great; the quoted post says the ship arrived at Busan on 26 October 2026.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "South Korea",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": "2026-10-26",
+        "date_out": null,
+        "ship": "INS Sahyadri",
+        "ship_class": "stealth frigate",
+        "parent_command": "Eastern Fleet",
+        "host_port": "Busan",
+        "country": "South Korea",
+        "grouping": "India–RoK Navy Bilateral Exercise",
+        "activity": "sea phase with coordinated maritime operations",
+        "firsts": null,
+        "partner_presence": "ROKS Munmu the Great"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118539801158988029",
+      "url": "https://x.com/indiannavy/status/2118539801158988029",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-06T03:03:43.000Z",
+      "text": "Defenders of the Deep - ‘Amini’, the latest indigenous Anti-Submarine Warfare Shallow Water Craft (ASW SWC) built by @OfficialGRSE,was delivered to the #IndianNavy on 05 Nov 26 at Kattupalli. \n\nThe ship is equipped with state-of-the-art Lightweight Torpedoes, Indigenous Rocket Launchers and Sonars, making it a potent platform with underwater defence capabilities. \n\nNamed after Amini Island in the Union Territory of Lakshadweep, this ship is the reincarnation of the erstwhile #INSAmini, a Petya III Class Anti-Submarine Warfare Corvette decommissioned in 2002, thereby continuing the naval tradition of perpetuating distinguished legacy names. \n\nWith over 80% Indigenous Content, the ship strengthens our domestic defence manufacturing ecosystem and reaffirms the nation’s commitment of #AatmanirbharBharat.\n\n@makeinindia \n@SpokespersonMoD \n@DefProdnIndia",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-05",
+      "summary": "The indigenous ASW shallow-water craft Amini, built by GRSE, was delivered to the Indian Navy at Kattupalli on 5 November 2026.",
+      "pillars": [
+        "P3",
+        "P8"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C3",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2117609770005954756",
+      "url": "https://x.com/indiannavy/status/2117609770005954756",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-03T13:28:07.000Z",
+      "text": "🇮🇳🤝🇺🇸 \nTiger Triumph 2026: Fifth Edition\n\nThe India–US Bilateral Tri-Service HADR Exercise, #TigerTriumph2026, commenced with an opening ceremony at MWC, Visakhapatnam, on 02 Nov 26, presided over by #FOCEF and the Vice Commander, US Pacific Fleet.\n\nConducted as a Tabletop Exercise this year, it brings together personnel of the Indian Defence Forces and the US Joint Force to strengthen joint planning, coordination and interoperability for large-scale #HADR operations, with the National Disaster Response Force joining for the first time.\n\nhttps://t.co/SmroHQJvtS\n\n#TigerTriumph2026\n#IndiaUSPartnership\n#IndianNavy\n#JointOperations\n\n@HQ_IDS_India @USPacificFleet\n@IN_HQENC @SpokespersonMoD",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-02",
+      "summary": "The fifth India–US tri-service HADR exercise Tiger Triumph 2026 opened at Visakhapatnam on 2 November 2026 as a tabletop exercise, with FOCEF presiding.",
+      "pillars": [
+        "P1"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "US Navy",
+      "service_lead": "Joint",
+      "supporting_services": [
+        "Navy"
+      ],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118595657388929063",
+      "url": "https://x.com/indiannavy/status/2118595657388929063",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-06T06:45:40.000Z",
+      "text": "⚓Together We Plan, Together We Triumph! \n🇮🇳🤝🇺🇸\n\nThe 5th edition of #ExerciseTigerTriumph culminated at Visakhapatnam on 05 Nov 26.\n\nThe exercise featured integrated operational planning, SME interactions on cyber space and medical operations, and a Tabletop Exercise, enhancing coordination for combined #HADR operations with a focus on joint amphibious operations.\n\n#TigerTriumph2026 #IndianNavy\n#IndiaUSPartnership #JointOperations\n\n@USPacificFleet\n@IN_HQENC @SpokespersonMoD",
+      "quoted_text": "🇮🇳🤝🇺🇸 \nTiger Triumph 2026: Fifth Edition\n\nThe India–US Bilateral Tri-Service HADR Exercise, #TigerTriumph2026, commenced with an opening ceremony at MWC, Visakhapatnam, on 02 Nov 26, presided over by #FOCEF and the Vice Commander, US Pacific Fleet.\n\nConducted as a Tabletop Exercise this year, it brings together personnel of the Indian Defence Forces and the US Joint Force to strengthen joint planning, coordination and interoperability for large-scale #HADR operations, with the National Disaster Response Force joining for the first time.\n\nhttps://t.co/SmroHQJvtS\n\n#TigerTriumph2026\n#IndiaUSPartnership\n#IndianNavy\n#JointOperations\n\n@HQ_IDS_India @USPacificFleet\n@IN_HQENC @SpokespersonMoD",
+      "thread_text": [],
+      "event_date": "2026-11-05",
+      "summary": "Tiger Triumph 2026 culminated at Visakhapatnam on 5 November 2026 after tabletop HADR planning and a focus on joint amphibious operations.",
+      "pillars": [
+        "P1"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "US Navy",
+      "service_lead": "Joint",
+      "supporting_services": [
+        "Navy"
+      ],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2118676797932106217",
+      "url": "https://x.com/indiannavy/status/2118676797932106217",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-06T12:08:06.000Z",
+      "text": "Together for Humanity, Stronger Through Partnership - RAHAT MITRA \n🇮🇳🤝🇲🇲 #BridgesofFriendship\n\nThe inaugural India–Myanmar Tri-Services HADR Exercise #RAHATMITRA commenced at Chennai on 05 Nov 26, bringing together more than 300 defence personnel from both countries.\n\nThe two-day exercise will feature complex, integrated manoeuvres across land, sea and air domains, demonstrating coordinated multi-agency responses to disaster situations.\n\n#IndiaMyanmar #HADR \n#DefenceCooperation \n#MAHASAGAR\n\n@IN_HQENC @IN_HQTNP \n@HQ_IDS_India @adgpi @IAF_MCC",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-05",
+      "summary": "The inaugural India–Myanmar tri-services HADR exercise RAHAT MITRA commenced at Chennai on 5 November 2026, with land, sea and air manoeuvres.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "ASEAN member",
+      "service_lead": "Joint",
+      "supporting_services": [
+        "Navy",
+        "Army",
+        "Air Force"
+      ],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    }
+  ],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "Amini was delivered, not commissioned; no commissioning-by-homeport-command list was given."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No post reported DAC approvals by service."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "The NGC contract states a rupee value but not Navy capital-outlay share."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "The NGC contract names GRSE and Goa Shipyard but does not give overall eastern versus western yard-order totals."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "A 12% coastal/waterway freight target by 2047 was stated; no current east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No post identified cable landing stations outside Mumbai."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "An IFC-IOR post mentioned a multinational ILO framework but did not list liaison officers."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No post gave Army or Air Force maritime support share."
+    }
+  ]
+}
