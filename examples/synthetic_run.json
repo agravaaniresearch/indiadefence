@@ -1,0 +1,95 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": true,
+ "mode": "backfill",
+ "window_start": "2026-11-15",
+ "window_end": "2026-11-21",
+ "batches": [
+  {
+   "name": "P3-propulsion",
+   "queries": [
+    "SYNTHETIC marine diesel prototype"
+   ],
+   "posts_returned": 4,
+   "capped": false
+  },
+  {
+   "name": "W-control",
+   "queries": [
+    "SYNTHETIC western yard delivery"
+   ],
+   "posts_returned": 2,
+   "capped": false
+  }
+ ],
+ "items": [
+  {
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-11-20",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": {
+    "code": "S1",
+    "supplier_country": "India",
+    "single_source": "unknown",
+    "rung": "R3"
+   },
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false,
+   "supporting_services": [],
+   "actor": "India",
+   "service_lead": "Navy",
+   "post_id": "100001",
+   "handle": "example_handle",
+   "url": "https://x.com/example_handle/status/100001",
+   "posted_at": "2026-11-20T10:00:00+05:30",
+   "text": "SYNTHETIC: An eastern yard delivered a hull fitted with an example engine.",
+   "summary": "Invented eastern delivery.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "gap_or_flag": "marine_propulsion"
+  },
+  {
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-11-20",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false,
+   "supporting_services": [],
+   "actor": "India",
+   "service_lead": "Navy",
+   "post_id": "100002",
+   "handle": "example_handle",
+   "url": "https://x.com/example_handle/status/100002",
+   "posted_at": "2026-11-20T10:00:00+05:30",
+   "text": "SYNTHETIC: A western yard delivered an example patrol vessel.",
+   "summary": "Invented western control delivery.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "gap_or_flag": null
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V4",
+   "note": "SYNTHETIC: no post in the window gave capital outlay."
+  }
+ ]
+}

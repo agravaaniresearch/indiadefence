@@ -1,0 +1,463 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Purva Sagar collector run",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema_version",
+  "doctrine_version",
+  "synthetic",
+  "mode",
+  "window_start",
+  "window_end",
+  "batches",
+  "items",
+  "missing_readings"
+ ],
+ "properties": {
+  "schema_version": {
+   "type": "string",
+   "enum": [
+    "0.1"
+   ]
+  },
+  "doctrine_version": {
+   "type": "string",
+   "enum": [
+    "L0-v1.0"
+   ]
+  },
+  "synthetic": {
+   "type": "boolean"
+  },
+  "mode": {
+   "type": "string",
+   "enum": [
+    "daily",
+    "backfill"
+   ]
+  },
+  "window_start": {
+   "type": "string"
+  },
+  "window_end": {
+   "type": "string"
+  },
+  "batches": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "queries",
+     "posts_returned",
+     "capped"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "queries": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "posts_returned": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "capped": {
+      "type": "boolean"
+     }
+    }
+   },
+   "minItems": 1
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "post_id",
+     "url",
+     "handle",
+     "posted_at",
+     "text",
+     "quoted_text",
+     "thread_text",
+     "event_date",
+     "summary",
+     "pillars",
+     "proposed_layer",
+     "proposed_cost",
+     "theatre",
+     "actor",
+     "service_lead",
+     "supporting_services",
+     "gap_or_flag",
+     "wording_change",
+     "promise_ref",
+     "chain",
+     "port_visit",
+     "startup",
+     "document_mentioned",
+     "denominator_only"
+    ],
+    "properties": {
+     "post_id": {
+      "type": "string",
+      "pattern": "^[0-9]{5,25}$"
+     },
+     "url": {
+      "type": "string"
+     },
+     "handle": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_]{1,15}$"
+     },
+     "posted_at": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string",
+      "minLength": 1
+     },
+     "quoted_text": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "thread_text": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "event_date": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "summary": {
+      "type": "string",
+      "minLength": 1
+     },
+     "pillars": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+       ]
+      },
+      "minItems": 1
+     },
+     "proposed_layer": {
+      "type": "string",
+      "enum": [
+       "L1",
+       "L2",
+       "L3",
+       "L4"
+      ]
+     },
+     "proposed_cost": {
+      "type": "string",
+      "enum": [
+       "C1",
+       "C2",
+       "C3",
+       "C4"
+      ]
+     },
+     "theatre": {
+      "type": "string",
+      "enum": [
+       "E1",
+       "E2",
+       "E3",
+       "E4",
+       "E5",
+       "W"
+      ]
+     },
+     "actor": {
+      "type": "string",
+      "enum": [
+       "India",
+       "Japan",
+       "South Korea",
+       "ASEAN member",
+       "BIMSTEC member",
+       "US Navy",
+       "Other"
+      ]
+     },
+     "service_lead": {
+      "type": "string",
+      "enum": [
+       "Navy",
+       "Army",
+       "Air Force",
+       "Coast Guard",
+       "Joint",
+       "None"
+      ]
+     },
+     "supporting_services": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "Navy",
+        "Army",
+        "Air Force",
+        "Coast Guard",
+        "Joint",
+        "None"
+       ]
+      }
+     },
+     "gap_or_flag": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "enum": [
+       "marine_propulsion",
+       "specialty_steel",
+       "submarine_cables",
+       "asean_at_sea",
+       "partner_layer",
+       "yard_seam",
+       "civil_military_friction",
+       "navy_unanswered_asks",
+       "threat_designation",
+       "great_nicobar_dual_use",
+       "japan_defence_transfers",
+       "port_visit_cadence",
+       "ne_chips_defence",
+       null
+      ]
+     },
+     "wording_change": {
+      "type": "boolean"
+     },
+     "promise_ref": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "chain": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+       "code",
+       "supplier_country",
+       "single_source",
+       "rung"
+      ],
+      "properties": {
+       "code": {
+        "type": "string",
+        "enum": [
+         "S1",
+         "S2",
+         "S3",
+         "S4",
+         "S5",
+         "S6"
+        ]
+       },
+       "supplier_country": {
+        "type": "string"
+       },
+       "single_source": {
+        "type": "string",
+        "enum": [
+         "yes",
+         "no",
+         "unknown"
+        ]
+       },
+       "rung": {
+        "type": "string",
+        "enum": [
+         "R1",
+         "R2",
+         "R3",
+         "R4",
+         "unknown"
+        ]
+       }
+      }
+     },
+     "port_visit": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+       "date_in",
+       "date_out",
+       "ship",
+       "ship_class",
+       "parent_command",
+       "host_port",
+       "country",
+       "grouping",
+       "activity",
+       "firsts",
+       "partner_presence"
+      ],
+      "properties": {
+       "date_in": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "date_out": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "ship": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "ship_class": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "parent_command": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "host_port": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "country": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "grouping": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "activity": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "firsts": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "partner_presence": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     },
+     "startup": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+       "name",
+       "idex_selected"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "idex_selected": {
+        "type": "boolean"
+       }
+      }
+     },
+     "document_mentioned": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "denominator_only": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "missing_readings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "vital_sign",
+     "note"
+    ],
+    "properties": {
+     "vital_sign": {
+      "type": "string",
+      "enum": [
+       "V1",
+       "V2",
+       "V3",
+       "V4",
+       "V5",
+       "V6",
+       "V7",
+       "V8",
+       "V9",
+       "V10"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}
