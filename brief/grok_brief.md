@@ -58,6 +58,25 @@ Theatres: E1 east coast, E2 Andaman and Nicobar, E3 Bay of Bengal littorals, E4 
 
 Chain rung: R1 imported, R2 assembled under licence, R3 Indian-made with a foreign design or critical part, R4 Indian design authority with domestic critical parts. Use `unknown` rather than guess.
 
+## Gap tag definitions
+Set `gap_or_flag` to one of these tags when the post fills that named gap or silence flag, or to `null` when none applies. Use only these tags.
+
+| Tag | Meaning |
+|---|---|
+| marine_propulsion | Marks a post about marine engines or ship propulsion (chain S1, batch P3). Apply when the post reports a propulsion programme, fit, supplier or shortfall. |
+| specialty_steel | Marks a post about specialty or naval steel (chain S2, batch P3). Apply when the post reports steel supply, grade, source or a shortfall for maritime or naval use. |
+| submarine_cables | Marks a post about submarine or undersea cables, landing stations or cable repair ships (chain S4, batch P8). Apply when the post reports a cable, a landing (including outside Mumbai, vital sign V8), a repair ship or a related shortfall. |
+| asean_at_sea | Marks a post about ASEAN or ASEAN-member maritime or at-sea defence activity or transfers (batch P6). Apply when the post reports such activity at sea, including an exercise, patrol, presence or transfer. |
+| partner_layer | Marks a post that speaks to the structure or depth of a defence partnership (joint mechanisms, co-development or multilateral defence formats) with Japan, South Korea, an ASEAN or BIMSTEC member, or another listed partner (batch P6). Apply when the partnership layer itself is the signal, rather than a single platform transfer or port visit. |
+| yard_seam | Marks a post that speaks to the split or join between eastern and western shipyard work or orders (batches P3 and W, vital sign V6). Apply when the post reports yard allocation, an east-west comparison, or a gap at that seam. |
+| civil_military_friction | Marks a post that reports tension or competing priorities between civil and military uses or authorities in the eastern maritime system, including ports and infrastructure. Apply only when the post itself describes that friction. |
+| navy_unanswered_asks | Marks a post that records a Navy request, requirement or ask that remains unmet or unanswered. Apply when the post itself states the ask and that it is still open; do not invent an ask from the absence of posts. |
+| threat_designation | Marks a post whose official wording names, withholds or changes a threat designation. Apply when that wording is the signal, and set `wording_change` if the formulation changed. Do not label any country a threat in `summary`; official doctrine names no threat. |
+| great_nicobar_dual_use | Marks a post about the Great Nicobar project in its civil and military uses, including Galathea Bay transshipment and related Campbell Bay or Andaman and Nicobar infrastructure (batch P4). Apply when dual use, or the civil and military aspects together, are in view. |
+| japan_defence_transfers | Marks a post about Japanese defence equipment, technology or systems transferred or proposed for transfer, including UNICORN (batch P6). Apply when the transfer, offer or related programme is the subject. |
+| port_visit_cadence | Marks a post that evidences the timing, frequency, theatre or pattern of port visits (batch P1, vital sign V2). Apply when the post adds to that cadence, including a first visit or a change in pattern. A filled `port_visit` record alone does not apply the tag. |
+| ne_chips_defence | Marks a post that links North East or eastern semiconductor or chip activity to defence production or plants (chain S6, batch P7, theatre E5). Apply when both the semiconductor element and a defence link are present. |
+
 ## Output
 Return one JSON object matching `schema/run.schema.json`, with `synthetic` set to false. `examples/synthetic_run.json` shows the shape and is invented. Skip post IDs already present in earlier files. List in `missing_readings` any vital sign that posts could not supply:
 
