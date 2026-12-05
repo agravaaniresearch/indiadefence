@@ -1,0 +1,389 @@
+{
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-03",
+  "search_start_time": "2026-12-01T18:30:00Z",
+  "search_end_time": "2026-12-03T18:30:00Z",
+  "note": "PIB_India was not queried, per owner standing rule. Every returned post from the ten keyword batches and three official handles is listed below with a keep/drop reason. Schema forbids a triage log inside the run file. No query hit the 25-post cap.",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 1,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128143626173915510",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128143626173915510",
+          "posted_at": "2026-12-02T15:05:54.000Z",
+          "decision": "dropped",
+          "reason": "C1 personnel appointment of Controller Warship Production & Acquisition; biography mentions yards but reports no yard, engine, steel or dock event, and no gap/flag, wording change, port visit or denominator."
+        }
+      ]
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 1,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128143626173915510",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128143626173915510",
+          "posted_at": "2026-12-02T15:05:54.000Z",
+          "decision": "dropped",
+          "reason": "C1 personnel appointment of Controller Warship Production & Acquisition; biography mentions yards but reports no yard, engine, steel or dock event, and no gap/flag, wording change, port visit or denominator."
+        }
+      ]
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 2,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128358557397778528",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128358557397778528",
+          "posted_at": "2026-12-03T05:19:57.000Z",
+          "decision": "dropped",
+          "reason": "ASEAN ambassador visit to West Bengal for trade, investment, tourism and people-to-people ties; no defence or maritime content."
+        },
+        {
+          "post_id": "2128358400132341850",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128358400132341850",
+          "posted_at": "2026-12-03T05:19:20.000Z",
+          "decision": "dropped",
+          "reason": "Near-duplicate of the ASEAN West Bengal economic visit; no defence or maritime content."
+        }
+      ]
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 1,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128143626173915510",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128143626173915510",
+          "posted_at": "2026-12-02T15:05:54.000Z",
+          "decision": "dropped",
+          "reason": "C1 personnel appointment of Controller Warship Production & Acquisition; biography mentions yards but reports no yard, engine, steel or dock event, and no gap/flag, wording change, port visit or denominator."
+        }
+      ]
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy"
+      ],
+      "posts_returned": 4,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128528675322868187",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128528675322868187",
+          "posted_at": "2026-12-03T16:35:57.000Z",
+          "decision": "dropped",
+          "reason": "C1 induction of IFC-IOR's first Greek ILO (network now 20 nations; V9 visible); Greece is not a listed partner so partner_layer does not apply; no other C1 keep criterion."
+        },
+        {
+          "post_id": "2128528069166248156",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128528069166248156",
+          "posted_at": "2026-12-03T16:33:32.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day operational demonstration at Kochi; no gap/flag, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2128481445492768905",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128481445492768905",
+          "posted_at": "2026-12-03T13:28:16.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day radio message; no keep criterion."
+        },
+        {
+          "post_id": "2128143626173915510",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128143626173915510",
+          "posted_at": "2026-12-02T15:05:54.000Z",
+          "decision": "dropped",
+          "reason": "C1 personnel appointment of Controller Warship Production & Acquisition; biography mentions yards but reports no yard, engine, steel or dock event, and no gap/flag, wording change, port visit or denominator."
+        }
+      ]
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD"
+      ],
+      "posts_returned": 8,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128533624836493512",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128533624836493512",
+          "posted_at": "2026-12-03T16:55:37.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day operational demonstration at Kochi; no gap/flag, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2128527726692937964",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128527726692937964",
+          "posted_at": "2026-12-03T16:32:10.000Z",
+          "decision": "dropped",
+          "reason": "Africa (Tanzania) JDCC excluded by scope (West Asia and Africa analysis ignored)."
+        },
+        {
+          "post_id": "2128501662352605328",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128501662352605328",
+          "posted_at": "2026-12-03T14:48:36.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 air-show promotion; not eastern maritime."
+        },
+        {
+          "post_id": "2128474771767910778",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128474771767910778",
+          "posted_at": "2026-12-03T13:01:45.000Z",
+          "decision": "dropped",
+          "reason": "Republic Day essay competition; not eastern maritime."
+        },
+        {
+          "post_id": "2128435450461503894",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128435450461503894",
+          "posted_at": "2026-12-03T10:25:30.000Z",
+          "decision": "dropped",
+          "reason": "Aero India ambassadors' roundtable preview; not eastern maritime."
+        },
+        {
+          "post_id": "2128127696823894320",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128127696823894320",
+          "posted_at": "2026-12-02T14:02:36.000Z",
+          "decision": "dropped",
+          "reason": "Africa (Tanzania) army visit excluded by scope."
+        },
+        {
+          "post_id": "2128114460766462038",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128114460766462038",
+          "posted_at": "2026-12-02T13:10:00.000Z",
+          "decision": "dropped",
+          "reason": "C1 DRDO chairman appointment; no maritime content."
+        },
+        {
+          "post_id": "2128085580936622427",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128085580936622427",
+          "posted_at": "2026-12-02T11:15:15.000Z",
+          "decision": "dropped",
+          "reason": "Republic Day painting competition; not eastern maritime."
+        }
+      ]
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia"
+      ],
+      "posts_returned": 15,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128540133377118492",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128540133377118492",
+          "posted_at": "2026-12-03T17:21:28.000Z",
+          "decision": "dropped",
+          "reason": "Africa (Angola) arrival/JCM welcome excluded by scope."
+        },
+        {
+          "post_id": "2128537822076473640",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128537822076473640",
+          "posted_at": "2026-12-03T17:12:17.000Z",
+          "decision": "dropped",
+          "reason": "Pravasi Bharatiya Divas quiz/public diplomacy; not eastern maritime."
+        },
+        {
+          "post_id": "2128526653236326488",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128526653236326488",
+          "posted_at": "2026-12-03T16:27:54.000Z",
+          "decision": "dropped",
+          "reason": "Africa and IOR heads-of-mission dinner; no eastern maritime substance."
+        },
+        {
+          "post_id": "2128479905398890771",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128479905398890771",
+          "posted_at": "2026-12-03T13:22:09.000Z",
+          "decision": "dropped",
+          "reason": "West Asia (Lebanon) medical-aid gift excluded by scope."
+        },
+        {
+          "post_id": "2128467403495686157",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128467403495686157",
+          "posted_at": "2026-12-03T12:32:28.000Z",
+          "decision": "dropped",
+          "reason": "Quad counter-terrorism working group; no maritime or eastern seaboard defence content."
+        },
+        {
+          "post_id": "2128430764828303651",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128430764828303651",
+          "posted_at": "2026-12-03T10:06:53.000Z",
+          "decision": "dropped",
+          "reason": "UNESCO henna inscription; cultural heritage, not eastern maritime."
+        },
+        {
+          "post_id": "2128391965419176124",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128391965419176124",
+          "posted_at": "2026-12-03T07:32:42.000Z",
+          "decision": "dropped",
+          "reason": "Global Technology Summit keynote; not eastern maritime."
+        },
+        {
+          "post_id": "2128376241090932844",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128376241090932844",
+          "posted_at": "2026-12-03T06:30:13.000Z",
+          "decision": "dropped",
+          "reason": "UNSCR 1540 export-control peer review with Malaysia; no maritime or defence-transfer content."
+        },
+        {
+          "post_id": "2128358557397778528",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128358557397778528",
+          "posted_at": "2026-12-03T05:19:57.000Z",
+          "decision": "dropped",
+          "reason": "ASEAN ambassador visit to West Bengal for trade, investment, tourism and people-to-people ties; no defence or maritime content."
+        },
+        {
+          "post_id": "2128358400132341850",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128358400132341850",
+          "posted_at": "2026-12-03T05:19:20.000Z",
+          "decision": "dropped",
+          "reason": "Near-duplicate of the ASEAN West Bengal economic visit; no defence or maritime content."
+        },
+        {
+          "post_id": "2128344936970142122",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128344936970142122",
+          "posted_at": "2026-12-03T04:25:50.000Z",
+          "decision": "dropped",
+          "reason": "Global Technology Summit remarks; not eastern maritime."
+        },
+        {
+          "post_id": "2128337773124010049",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128337773124010049",
+          "posted_at": "2026-12-03T03:57:22.000Z",
+          "decision": "dropped",
+          "reason": "C1 Thailand national-day courtesy; mentions Act East but no defence or at-sea activity."
+        },
+        {
+          "post_id": "2128067136476348743",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128067136476348743",
+          "posted_at": "2026-12-02T10:01:57.000Z",
+          "decision": "dropped",
+          "reason": "Central Asia ambassadors' luncheon; not eastern maritime."
+        },
+        {
+          "post_id": "2128018177334694329",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128018177334694329",
+          "posted_at": "2026-12-02T06:47:24.000Z",
+          "decision": "dropped",
+          "reason": "Courtesy congratulations on Spanish election; not eastern maritime."
+        },
+        {
+          "post_id": "2128018129691553824",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128018129691553824",
+          "posted_at": "2026-12-02T06:47:13.000Z",
+          "decision": "dropped",
+          "reason": "Courtesy congratulations on Swedish election; not eastern maritime."
+        }
+      ]
+    }
+  ]
+}
