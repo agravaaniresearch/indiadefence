@@ -1,0 +1,157 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "daily",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-03",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy"
+      ],
+      "posts_returned": 4,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD"
+      ],
+      "posts_returned": 8,
+      "capped": false
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia"
+      ],
+      "posts_returned": 15,
+      "capped": false
+    }
+  ],
+  "items": [],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "No post in the window reported a commissioning with homeport command."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "No post in the window reported a port call with theatre detail."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No post in the window reported DAC approvals by service."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "No post gave Navy capital-outlay share."
+    },
+    {
+      "vital_sign": "V5",
+      "note": "No post reported an exercise with partner-region detail."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "No post compared eastern and western yard orders."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "No post gave east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No post identified cable landing stations outside Mumbai."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "A navy RT reported IFC-IOR's first Greek ILO and a 20-nation ILO network, but the post was not kept (C1; Greece is not a listed partner, so partner_layer does not apply)."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No post gave Army or Air Force maritime support share."
+    }
+  ]
+}
