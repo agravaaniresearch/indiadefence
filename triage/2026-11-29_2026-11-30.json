@@ -1,0 +1,363 @@
+{
+  "window_start": "2026-11-29",
+  "window_end": "2026-11-30",
+  "mode": "backfill",
+  "search_start_time": "2026-11-28T18:30:00Z",
+  "search_end_time": "2026-11-30T18:30:00Z",
+  "note": "PIB_India was not queried, per owner standing rule. Keyword queries are stated without from:PIB_India. P2 includes a follow-up #IFCIOR / @IFC_IOR query because the IFC-IOR keyword missed those tokens. Schema forbids a triage log inside the run file. Official handles were searched by calendar day, all under the cap. 30 Nov overlaps runs/2026-12-01.json; matching post IDs are dropped from items and triaged as already present in that run. The daily run file was not modified. A two-day backfill window is within the checker's 1–31 day backfill limit. No query hit the 25-post cap.",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")",
+        "(from:indiannavy OR from:SpokespersonMoD) (#IFCIOR OR @IFC_IOR OR IFCIOR OR \"IFC-IOR\" OR \"IFC IOR\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-29)",
+        "from:indiannavy (IST 2026-11-30)"
+      ],
+      "posts_returned": 3,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2127318655503622561",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2127318655503622561",
+          "posted_at": "2026-11-30T08:27:45.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2127004396462522668",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2127004396462522668",
+          "posted_at": "2026-11-29T11:39:00.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2126929073129861470",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2126929073129861470",
+          "posted_at": "2026-11-29T06:39:42.000Z",
+          "decision": "dropped",
+          "reason": "C1 Navy ceremonial or courtesy item; no keep criterion."
+        }
+      ]
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-29)",
+        "from:SpokespersonMoD (IST 2026-11-30)"
+      ],
+      "posts_returned": 14,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2127413199725265405",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127413199725265405",
+          "posted_at": "2026-11-30T14:43:26.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        },
+        {
+          "post_id": "2127403203411202060",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127403203411202060",
+          "posted_at": "2026-11-30T14:03:43.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        },
+        {
+          "post_id": "2127399624369729687",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127399624369729687",
+          "posted_at": "2026-11-30T13:49:30.000Z",
+          "decision": "dropped",
+          "reason": "already present in runs/2026-12-01.json"
+        },
+        {
+          "post_id": "2127373297046417533",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127373297046417533",
+          "posted_at": "2026-11-30T12:04:53.000Z",
+          "decision": "dropped",
+          "reason": "already present in runs/2026-12-01.json"
+        },
+        {
+          "post_id": "2127365239016710217",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127365239016710217",
+          "posted_at": "2026-11-30T11:32:52.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2127328669714846059",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127328669714846059",
+          "posted_at": "2026-11-30T09:07:33.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2127058852550234402",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127058852550234402",
+          "posted_at": "2026-11-29T15:15:23.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2127039560471466173",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2127039560471466173",
+          "posted_at": "2026-11-29T13:58:44.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        },
+        {
+          "post_id": "2126959249310048751",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2126959249310048751",
+          "posted_at": "2026-11-29T08:39:36.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        },
+        {
+          "post_id": "2126953264809947350",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2126953264809947350",
+          "posted_at": "2026-11-29T08:15:49.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2126947814873985329",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2126947814873985329",
+          "posted_at": "2026-11-29T07:54:10.000Z",
+          "decision": "dropped",
+          "reason": "NDA ceremonial event at Sudan Block; not eastern maritime."
+        },
+        {
+          "post_id": "2126930126948770108",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2126930126948770108",
+          "posted_at": "2026-11-29T06:43:53.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        },
+        {
+          "post_id": "2126921142736982413",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2126921142736982413",
+          "posted_at": "2026-11-29T06:08:11.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2126918916790427928",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2126918916790427928",
+          "posted_at": "2026-11-29T05:59:20.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        }
+      ]
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-29)",
+        "from:MEAIndia (IST 2026-11-30)"
+      ],
+      "posts_returned": 10,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2127454174023704920",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2127454174023704920",
+          "posted_at": "2026-11-30T17:26:15.000Z",
+          "decision": "dropped",
+          "reason": "Civil nuclear or energy item; not eastern maritime."
+        },
+        {
+          "post_id": "2127452921050939594",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2127452921050939594",
+          "posted_at": "2026-11-30T17:21:17.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2127448417278558545",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2127448417278558545",
+          "posted_at": "2026-11-30T17:03:23.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2127382970101350695",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2127382970101350695",
+          "posted_at": "2026-11-30T12:43:19.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2127277173652574291",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2127277173652574291",
+          "posted_at": "2026-11-30T05:42:55.000Z",
+          "decision": "dropped",
+          "reason": "C1 courtesy; no listed-partner maritime keep criterion."
+        },
+        {
+          "post_id": "2126957087368614289",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2126957087368614289",
+          "posted_at": "2026-11-29T08:31:01.000Z",
+          "decision": "dropped",
+          "reason": "C1 Canada engagement; Canada is not a listed P6 partner."
+        },
+        {
+          "post_id": "2126955429611831368",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2126955429611831368",
+          "posted_at": "2026-11-29T08:24:25.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2126943314880643536",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2126943314880643536",
+          "posted_at": "2026-11-29T07:36:17.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2126942664281203121",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2126942664281203121",
+          "posted_at": "2026-11-29T07:33:42.000Z",
+          "decision": "dropped",
+          "reason": "Non-maritime bilateral or domestic item."
+        },
+        {
+          "post_id": "2126902611127443769",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2126902611127443769",
+          "posted_at": "2026-11-29T04:54:33.000Z",
+          "decision": "dropped",
+          "reason": "Diaspora, cultural, or greeting post; not eastern maritime."
+        }
+      ]
+    }
+  ]
+}
