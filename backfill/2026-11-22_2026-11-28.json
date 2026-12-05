@@ -1,0 +1,264 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "backfill",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-28",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 4,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")",
+        "(from:indiannavy OR from:SpokespersonMoD) (#IFCIOR OR @IFC_IOR OR IFCIOR OR \"IFC-IOR\" OR \"IFC IOR\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-22 to 2026-11-24)",
+        "from:indiannavy (IST 2026-11-25 to 2026-11-28)"
+      ],
+      "posts_returned": 17,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-22 to 2026-11-23)",
+        "from:SpokespersonMoD (IST 2026-11-24 to 2026-11-25)",
+        "from:SpokespersonMoD (IST 2026-11-26 to 2026-11-28)"
+      ],
+      "posts_returned": 20,
+      "capped": false
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-22)",
+        "from:MEAIndia (IST 2026-11-23)",
+        "from:MEAIndia (IST 2026-11-24 to 2026-11-25)",
+        "from:MEAIndia (IST 2026-11-26 to 2026-11-27)",
+        "from:MEAIndia (IST 2026-11-28)"
+      ],
+      "posts_returned": 67,
+      "capped": false
+    }
+  ],
+  "items": [
+    {
+      "post_id": "2124843795174846762",
+      "url": "https://x.com/indiannavy/status/2124843795174846762",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-23T12:33:33.000Z",
+      "text": "Strengthening Maritime Bonds! ⚓🇮🇳🇻🇳\n\n#INSSahyadri concluded its port visit to Da Nang, Vietnam, as part of its far east deployment. \n\nThe visit featured leadership interactions, cross-visits and cultural exchanges.\n\nhttps://t.co/f8YmbzDZzJ\n\n#IndianNavy \n#BridgesOfFriendship\n\n@IN_HQENC @AmbHanoi",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "INS Sahyadri concluded a port visit to Da Nang, Vietnam, during its far-east deployment, with leadership interactions, cross-visits and cultural exchanges.",
+      "pillars": [
+        "P1",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "port_visit_cadence",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": null,
+        "date_out": null,
+        "ship": "INS Sahyadri",
+        "ship_class": "stealth frigate",
+        "parent_command": "Eastern Fleet",
+        "host_port": "Da Nang",
+        "country": "Vietnam",
+        "grouping": "far east deployment",
+        "activity": "leadership interactions, cross-visits and cultural exchanges",
+        "firsts": null,
+        "partner_presence": "Vietnam"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2124872636878733413",
+      "url": "https://x.com/indiannavy/status/2124872636878733413",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-23T14:28:09.000Z",
+      "text": "FEARLESS SENTINELS OF THE SHALLOWS\n\n‘Ashank’, the latest indigenous Anti-Submarine Warfare Shallow Water Craft (ASW SWC) built by @OfficialGRSE, was delivered to the #IndianNavy on 23 Nov 26 at Visakhapatnam. \n\nThe ship is equipped with Lightweight Torpedoes, Indigenous Rocket Launchers and Sonars making it potent platform for underwater defence capabilities. \n\nThe name ‘Ashank’, meaning fearless and undaunted, aptly reflects the spirit, resolve and fighting ethos of this formidable warship. \n\nWith over 80% Indigenous Content, the ship strengthens our domestic defence manufacturing ecosystem and reaffirms the nation’s commitment of #AatmanirbharBharat.\n\n#INSAshank\n#MaritimeSecurity \n\n@makeinindia \n@SpokespersonMoD",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-23",
+      "summary": "Ashank, an indigenous ASW shallow-water craft built by GRSE, was delivered to the Indian Navy on 23 November 2026 at Visakhapatnam, with more than 80% indigenous content.",
+      "pillars": [
+        "P3",
+        "P8"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C3",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2126302465029177484",
+      "url": "https://x.com/indiannavy/status/2126302465029177484",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-27T13:09:47.000Z",
+      "text": "𝘝𝘪𝘯𝘥𝘩𝘺𝘢𝘨𝘪𝘳𝘪, the s̲e̲v̲e̲n̲t̲h̲ ̲&̲ ̲f̲i̲n̲a̲l̲ ̲s̲h̲i̲p̲ ̲o̲f̲ ̲P̲1̲7̲A̲ – 𝘕𝘪𝘭𝘨𝘪𝘳𝘪 class frigate, built by @OfficialGRSE and overseen by the Warship Overseeing Team (Kol), was delivered to the #IndianNavy on 27 Nov 26 at Kolkata. \n\nDesigned by the Warship Design Bureau, the delivery of all seven P17A ships within a span of 23 months since the delivery of 𝘕𝘪𝘭𝘨𝘪𝘳𝘪 is a testament to the warship building capability of our Nation. \n\n𝙑𝙞𝙣𝙙𝙝𝙮𝙖𝙜𝙞𝙧𝙞 is equipped with state-of-the-art weapons and sensors augmenting Indian Navy’s ability to address challenges across the spectrum of naval operations. \n\nDelivery of #Vindhyagiri further reinforces Indian Navy’s commitment to the #AatmanirbharBharat vision of the GoI.\n\nDetails\n⬇️\nhttps://t.co/AzPXj4cxYq\n\n@SpokespersonMoD",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-27",
+      "summary": "Vindhyagiri, the seventh and final P17A Nilgiri-class frigate, built by GRSE, was delivered to the Indian Navy on 27 November 2026 at Kolkata; all seven P17A ships were delivered within 23 months of Nilgiri.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C3",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    }
+  ],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "Ashank and Vindhyagiri were delivered, not commissioned; no commissioning-by-homeport-command list was given."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "INS Sahyadri's Da Nang port visit was recorded; no complete port-call list by theatre."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No post reported DAC approvals by service."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "No post stated Navy capital-outlay share."
+    },
+    {
+      "vital_sign": "V5",
+      "note": "No post reported an exercise by partner region."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "GRSE deliveries at Visakhapatnam and Kolkata were recorded but no overall eastern versus western yard-order totals."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "No post gave east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No post identified cable landing stations outside Mumbai."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "No post listed IFC-IOR liaison officers."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No post gave Army or Air Force maritime support share."
+    }
+  ]
+}
