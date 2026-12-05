@@ -1,0 +1,315 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "backfill",
+  "window_start": "2026-11-08",
+  "window_end": "2026-11-14",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")",
+        "(from:indiannavy OR from:SpokespersonMoD) (#IFCIOR OR @IFC_IOR OR IFCIOR OR \"IFC-IOR\" OR \"IFC IOR\")"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 3,
+      "capped": false
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-08 to 2026-11-10)",
+        "from:indiannavy (IST 2026-11-11 to 2026-11-14)"
+      ],
+      "posts_returned": 19,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-08 to 2026-11-10)",
+        "from:SpokespersonMoD (IST 2026-11-11 to 2026-11-14)"
+      ],
+      "posts_returned": 11,
+      "capped": false
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-08 to 2026-11-09)",
+        "from:MEAIndia (IST 2026-11-10 to 2026-11-11)",
+        "from:MEAIndia (IST 2026-11-12 to 2026-11-13)",
+        "from:MEAIndia (IST 2026-11-14)"
+      ],
+      "posts_returned": 42,
+      "capped": false
+    }
+  ],
+  "items": [
+    {
+      "post_id": "2120450331020812619",
+      "url": "https://x.com/SpokespersonMoD/status/2120450331020812619",
+      "handle": "SpokespersonMoD",
+      "posted_at": "2026-11-11T09:35:29.000Z",
+      "text": "The Ministry of Defence has signed a Rs 498.58 Cr contract with Cochin Shipyard Limited for the Normal Refit & Re-powering of INS Betwa.\n\nThe contract was inked in New Delhi on November 11, 2026, in the presence of Defence Secretary Shri Rajesh Kumar Singh.\n\nThis project will provide a major impetus to the Government's vision of 'Aatmanirbhar Bharat' and 'Make-in-India', while reinforcing the country's indigenous naval ship repair and maintenance capabilities.",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-11",
+      "summary": "The Ministry of Defence signed a Rs 498.58 crore contract with Cochin Shipyard Limited for the normal refit and re-powering of INS Betwa.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C2",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2121201082877833713",
+      "url": "https://x.com/indiannavy/status/2121201082877833713",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-13T11:18:42.000Z",
+      "text": "🇮🇳 🇯🇵 🇺🇸 🇦🇺 #BridgesofFriendship \n\nTogether for Peace! ⚓\n\n#INSSahyadri participated in the sea phase of #MALABAR2026, undertaking a series of operational exercises, including Maritime Domain Awareness, Anti-Submarine Warfare and Gunnery firings, and Visit, Board, Search and Seizure #VBSS.\n\nThe sea phase also comprised interoperability serials involving replenishment approaches, cross-deck landings and casualty evacuation drills.\n\n#IndianNavy \n#Interoperability #MaritimeCooperation #IndoPacific\n\n@jmsdf_pao_eng @Australian_Navy @USNavy",
+      "quoted_text": "MALABAR 2026 \nAdvancing Multilateral Maritime Cooperation \n🇦🇺🤝🇮🇳🤝🇯🇵🤝🇺🇸\n\n#MALABAR2026 commenced at Yokosuka, #Japan, on 05 Nov 26, with the Opening Ceremony hosted by the #JMSDF. The ceremony was attended by VAdm AN Pramod, #DCNS, as well as senior naval leadership from the other participating nations Australia, Japan and the US.\n\n#INSSahyadri is participating in the current edition of exercise, which aims to enhance interoperability and operational coordination among the participating navies.\n\n#IndianNavy #Interoperability #MaritimeCooperation #IndoPacific\n\n@Australian_Navy @jmsdf_pao_eng @USNavy \n@SpokespersonMoD",
+      "thread_text": [],
+      "event_date": null,
+      "summary": "INS Sahyadri took part in the MALABAR 2026 sea phase, including maritime domain awareness, anti-submarine warfare, gunnery and VBSS, plus interoperability serials with Japan, Australia and the US.",
+      "pillars": [
+        "P6",
+        "P8"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "Japan",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2120532036733866279",
+      "url": "https://x.com/indiannavy/status/2120532036733866279",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-11T15:00:09.000Z",
+      "text": "#IMNEX26 \n𝗜𝗻𝗱𝗶𝗮–𝗠𝘆𝗮𝗻𝗺𝗮𝗿 𝗡𝗮𝘃𝗮𝗹 𝗘𝘅𝗲𝗿𝗰𝗶𝘀𝗲 𝗕𝗲𝗴𝗶𝗻𝘀\n\nMingalaba!  🇮🇳🤝🇲🇲\n\n#UMSKingSinPhyuShin arrived at Visakhapatnam for the 8th edition of the India–Myanmar Naval Exercise #IMNEX26.\n\nInaugurated with an Opening Ceremony onboard INS Rana, the exercise is scheduled to be conducted from 10–14 November 2026.\n\nRead More\nhttps://t.co/W6HRqts0VX\n\n#MAHASAGAR #NeighbourhoodFirst\n\n@IN_HQENC \n@IndiainMyanmar",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-10",
+      "summary": "Myanmar naval ship UMS King Sin Phyu Shin arrived at Visakhapatnam for the 8th India–Myanmar Naval Exercise IMNEX 26, scheduled from 10 to 14 November 2026 and opened onboard INS Rana.",
+      "pillars": [
+        "P6",
+        "P1"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "ASEAN member",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": null,
+        "date_out": null,
+        "ship": "UMS King Sin Phyu Shin",
+        "ship_class": null,
+        "parent_command": null,
+        "host_port": "Visakhapatnam",
+        "country": "India",
+        "grouping": "IMNEX 26",
+        "activity": "arrival and opening ceremony onboard INS Rana",
+        "firsts": null,
+        "partner_presence": "Myanmar"
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2119710302367629483",
+      "url": "https://x.com/indiannavy/status/2119710302367629483",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-09T08:34:53.000Z",
+      "text": "𝗘𝘅𝗲𝗿𝗰𝗶𝘀𝗲 #𝗥𝗔𝗛𝗔𝗧𝗠𝗜𝗧𝗥𝗔  𝗖𝗼𝗻𝗰𝗹𝘂𝗱𝗲𝘀 \n🇮🇳🤝🇲🇲\n\nThe inaugural Bilateral Tri-Services HADR Exercise #RAHATMITRA between India and Myanmar concluded at Chennai on 06 Nov 26.\n\nThe two-day Tri-Services exercise focussed on joint planning, coordinated disaster response, rescue operations and medical assistance, enhancing joint preparedness for Humanitarian Assistance and Disaster Relief (HADR) operations.\n\n#HADR #IndianNavy\n\n@HQ_IDS_India\n@adgpi @IAF_MCC\n@IN_HQENC @IndiainMyanmar\n\nhttps://t.co/DNmb1FJezS",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-06",
+      "summary": "The inaugural India–Myanmar tri-services HADR exercise RAHAT MITRA concluded at Chennai on 6 November 2026, focused on joint planning, disaster response, rescue and medical assistance.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "ASEAN member",
+      "service_lead": "Joint",
+      "supporting_services": [
+        "Navy",
+        "Army",
+        "Air Force"
+      ],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2120548005040599060",
+      "url": "https://x.com/indiannavy/status/2120548005040599060",
+      "handle": "indiannavy",
+      "posted_at": "2026-11-11T16:03:36.000Z",
+      "text": "RT @IFC_IOR:\n\nFirst International Liaison Officer #ILO representing Brazil 🇧🇷 inducted at #IFCIOR today.\nCdr  Higor Cesar Barbosa Alves joins the Centre as the first Brazilian ILO, marking another important milestone in IFC-IOR’s expanding international liaison framework. ⚓\n\nThe induction ceremony was attended by Capt Daniel Rocha, Defence Attaché, Embassy of Brazil, New Delhi. The induction further strengthens maritime cooperation, #informationsharing and operational understanding between India and Brazil. 🇮🇳🇧🇷\n\nIn the same spirit of continuity, IFC-IOR also welcomed Lt Cdr Thirawat Chinnarong, Royal Thai Navy 🇹🇭, as the new Thai ILO.\n\nThese inductions further strengthen the ILO framework, the cornerstone of IFC-IOR, and reinforce the Centre’s role as a collaborative maritime information-sharing hub in the #IOR.\n\n#MAHASAGAR #MaritimePartnership #MaritimeSecurity\n\n@indiannavy\n@marmilbr\n@DefesaGovBr\n@indiainbrazil\n@DefenceMinIndia\n@SpokespersonMoD\n@MEAIndia\n@ThailandinIndia \n@prroyalthainavy\n@BrazilEmbassyIN",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-11-11",
+      "summary": "IFC-IOR inducted its first Brazilian ILO, Cdr Higor Cesar Barbosa Alves, and welcomed Lt Cdr Thirawat Chinnarong of the Royal Thai Navy as the new Thai ILO.",
+      "pillars": [
+        "P2",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "ASEAN member",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    }
+  ],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "No post in the window reported a commissioning with homeport command."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "A Myanmar ship arrival at Visakhapatnam for IMNEX 26 was recorded; no complete port-call list by theatre."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No post reported DAC approvals by service."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "The INS Betwa refit contract states a rupee value but not Navy capital-outlay share."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "The Cochin Shipyard Betwa contract is a western yard order but does not give overall eastern versus western yard-order totals."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "No post gave east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No post identified cable landing stations outside Mumbai."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No post gave Army or Air Force maritime support share."
+    }
+  ]
+}
