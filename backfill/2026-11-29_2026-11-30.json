@@ -1,0 +1,161 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "backfill",
+  "window_start": "2026-11-29",
+  "window_end": "2026-11-30",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")",
+        "(from:indiannavy OR from:SpokespersonMoD) (#IFCIOR OR @IFC_IOR OR IFCIOR OR \"IFC-IOR\" OR \"IFC IOR\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-29)",
+        "from:indiannavy (IST 2026-11-30)"
+      ],
+      "posts_returned": 3,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-29)",
+        "from:SpokespersonMoD (IST 2026-11-30)"
+      ],
+      "posts_returned": 14,
+      "capped": false
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-29)",
+        "from:MEAIndia (IST 2026-11-30)"
+      ],
+      "posts_returned": 10,
+      "capped": false
+    }
+  ],
+  "items": [],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "No post in the window reported a commissioning with homeport command."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "No post in the window gave a port-call list by theatre."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No post reported DAC approvals by service."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "No post stated Navy capital-outlay share."
+    },
+    {
+      "vital_sign": "V5",
+      "note": "India–Philippines JDCC posts already sit in runs/2026-12-01.json; this window adds no new exercise-by-partner-region reading."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "No post gave overall eastern versus western yard-order totals."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "No post gave east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No post identified cable landing stations outside Mumbai."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "No post listed IFC-IOR liaison officers."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No post gave Army or Air Force maritime support share."
+    }
+  ]
+}
