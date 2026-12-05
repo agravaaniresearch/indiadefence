@@ -1,0 +1,465 @@
+{
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-05",
+  "search_start_time": "2026-12-03T18:30:00Z",
+  "search_end_time": "2026-12-05T11:28:00Z",
+  "note": "PIB_India was not queried, per owner standing rule. Window ends at search end_time 2026-12-05T11:28:00Z (16:58 IST), before the 6 Dec 03:00 IST daily routine. Every returned post from the ten keyword batches and three official handles is listed below with a keep/drop reason. Schema forbids a triage log inside the run file. No query hit the 25-post cap.",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy"
+      ],
+      "posts_returned": 17,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2128882286628421640",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128882286628421640",
+          "posted_at": "2026-12-04T16:01:04.000Z",
+          "decision": "dropped",
+          "reason": "C1 internal HQIDS Future Warfare Course familiarisation visit to IFC-IOR; no gap/flag or other C1 keep criterion."
+        },
+        {
+          "post_id": "2128882177937125605",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128882177937125605",
+          "posted_at": "2026-12-04T16:00:38.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT; no keep criterion."
+        },
+        {
+          "post_id": "2128882134496747947",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128882134496747947",
+          "posted_at": "2026-12-04T16:00:28.000Z",
+          "decision": "dropped",
+          "reason": "C1 IFC-IOR briefing to an Australian joint-operations delegation; Australia is not a listed P6 partner, and no other C1 keep criterion."
+        },
+        {
+          "post_id": "2128758541339259041",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128758541339259041",
+          "posted_at": "2026-12-04T07:49:21.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT; no keep criterion."
+        },
+        {
+          "post_id": "2128741138257645759",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128741138257645759",
+          "posted_at": "2026-12-04T06:40:12.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT; no keep criterion."
+        },
+        {
+          "post_id": "2128729798029746266",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128729798029746266",
+          "posted_at": "2026-12-04T05:55:08.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting (Raksha Mantri); no keep criterion."
+        },
+        {
+          "post_id": "2128712659831054682",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128712659831054682",
+          "posted_at": "2026-12-04T04:47:02.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting (Prime Minister, Hindi); no keep criterion."
+        },
+        {
+          "post_id": "2128704718474297493",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128704718474297493",
+          "posted_at": "2026-12-04T04:15:28.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (CDS); no keep criterion."
+        },
+        {
+          "post_id": "2128696514184978543",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128696514184978543",
+          "posted_at": "2026-12-04T03:42:52.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting (President); no keep criterion."
+        },
+        {
+          "post_id": "2128689488188871031",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128689488188871031",
+          "posted_at": "2026-12-04T03:14:57.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (DRDO); no keep criterion."
+        },
+        {
+          "post_id": "2128689358798766360",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128689358798766360",
+          "posted_at": "2026-12-04T03:14:26.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day statement RT; no keep criterion."
+        },
+        {
+          "post_id": "2128678204605190240",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128678204605190240",
+          "posted_at": "2026-12-04T02:30:07.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (IAF); no keep criterion."
+        },
+        {
+          "post_id": "2128677967341699205",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128677967341699205",
+          "posted_at": "2026-12-04T02:29:10.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (Army); no keep criterion."
+        },
+        {
+          "post_id": "2128676295185990138",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128676295185990138",
+          "posted_at": "2026-12-04T02:22:32.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (Raksha Mantri); no keep criterion."
+        },
+        {
+          "post_id": "2128676115057398163",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128676115057398163",
+          "posted_at": "2026-12-04T02:21:49.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (President); no keep criterion."
+        },
+        {
+          "post_id": "2128674938588660115",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128674938588660115",
+          "posted_at": "2026-12-04T02:17:08.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting RT (Prime Minister); no keep criterion."
+        },
+        {
+          "post_id": "2128668018054238561",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2128668018054238561",
+          "posted_at": "2026-12-04T01:49:38.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day rededication; no keep criterion."
+        }
+      ]
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD"
+      ],
+      "posts_returned": 12,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2129106421732319628",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2129106421732319628",
+          "posted_at": "2026-12-05T06:51:42.000Z",
+          "decision": "dropped",
+          "reason": "Raksha Sutra IAF historical interview; no maritime role."
+        },
+        {
+          "post_id": "2128857239989747904",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128857239989747904",
+          "posted_at": "2026-12-04T14:21:32.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 ambassadors' roundtable; not eastern maritime."
+        },
+        {
+          "post_id": "2128849119020208149",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128849119020208149",
+          "posted_at": "2026-12-04T13:49:16.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 invitation remarks; not eastern maritime."
+        },
+        {
+          "post_id": "2128839486570426711",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128839486570426711",
+          "posted_at": "2026-12-04T13:11:00.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 ambassadors' roundtable; not eastern maritime."
+        },
+        {
+          "post_id": "2128838765221482553",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128838765221482553",
+          "posted_at": "2026-12-04T13:08:08.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 ambassadors' roundtable (defence production remarks); not eastern maritime."
+        },
+        {
+          "post_id": "2128829350757933395",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128829350757933395",
+          "posted_at": "2026-12-04T12:30:43.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 ambassadors' roundtable; not eastern maritime."
+        },
+        {
+          "post_id": "2128817746318389608",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128817746318389608",
+          "posted_at": "2026-12-04T11:44:36.000Z",
+          "decision": "dropped",
+          "reason": "Aero India 2027 ambassadors' roundtable; not eastern maritime."
+        },
+        {
+          "post_id": "2128757926433100064",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128757926433100064",
+          "posted_at": "2026-12-04T07:46:54.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting (CNS); no keep criterion."
+        },
+        {
+          "post_id": "2128748263314804935",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128748263314804935",
+          "posted_at": "2026-12-04T07:08:30.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Armed Forces Flag Day appeal; no keep criterion."
+        },
+        {
+          "post_id": "2128730041588785592",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128730041588785592",
+          "posted_at": "2026-12-04T05:56:06.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting (CDS/CNS/service chiefs); no keep criterion."
+        },
+        {
+          "post_id": "2128688058367418505",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128688058367418505",
+          "posted_at": "2026-12-04T03:09:16.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day statement; no keep criterion."
+        },
+        {
+          "post_id": "2128687837738623280",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2128687837738623280",
+          "posted_at": "2026-12-04T03:08:24.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day statement (near-duplicate language variant); no keep criterion."
+        }
+      ]
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia"
+      ],
+      "posts_returned": 13,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2129071060729672077",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2129071060729672077",
+          "posted_at": "2026-12-05T04:31:11.000Z",
+          "decision": "dropped",
+          "reason": "Out-of-theatre (Guyana) courtesy call; not eastern maritime."
+        },
+        {
+          "post_id": "2128893575643750642",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128893575643750642",
+          "posted_at": "2026-12-04T16:45:56.000Z",
+          "decision": "dropped",
+          "reason": "Mongolia ambassador courtesy meeting; not eastern maritime."
+        },
+        {
+          "post_id": "2128854825693810847",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128854825693810847",
+          "posted_at": "2026-12-04T14:11:57.000Z",
+          "decision": "dropped",
+          "reason": "India-US counter-terrorism meeting on Quad CTWG sidelines; no maritime content."
+        },
+        {
+          "post_id": "2128850245564166228",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128850245564166228",
+          "posted_at": "2026-12-04T13:53:45.000Z",
+          "decision": "dropped",
+          "reason": "Near-duplicate India-US counter-terrorism meeting; no maritime content."
+        },
+        {
+          "post_id": "2128843274458968463",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128843274458968463",
+          "posted_at": "2026-12-04T13:26:03.000Z",
+          "decision": "dropped",
+          "reason": "C1 Cambodia MFA luncheon; no defence or maritime content."
+        },
+        {
+          "post_id": "2128842178621575608",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128842178621575608",
+          "posted_at": "2026-12-04T13:21:42.000Z",
+          "decision": "dropped",
+          "reason": "India-Australia counter-terrorism working group; no maritime content."
+        },
+        {
+          "post_id": "2128805426754158743",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128805426754158743",
+          "posted_at": "2026-12-04T10:55:39.000Z",
+          "decision": "dropped",
+          "reason": "Africa (Angola) JCM MoUs excluded by scope."
+        },
+        {
+          "post_id": "2128799845658013927",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128799845658013927",
+          "posted_at": "2026-12-04T10:33:29.000Z",
+          "decision": "dropped",
+          "reason": "Africa (Angola) Joint Commission Meeting excluded by scope."
+        },
+        {
+          "post_id": "2128785481223868863",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128785481223868863",
+          "posted_at": "2026-12-04T09:36:24.000Z",
+          "decision": "dropped",
+          "reason": "Bi-weekly media briefing notice without maritime body text."
+        },
+        {
+          "post_id": "2128758156096643201",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128758156096643201",
+          "posted_at": "2026-12-04T07:47:49.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting; no keep criterion."
+        },
+        {
+          "post_id": "2128757972423884851",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128757972423884851",
+          "posted_at": "2026-12-04T07:47:05.000Z",
+          "decision": "dropped",
+          "reason": "C1 ceremonial Navy Day greeting (near-duplicate); no keep criterion."
+        },
+        {
+          "post_id": "2128737639218164074",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128737639218164074",
+          "posted_at": "2026-12-04T06:26:17.000Z",
+          "decision": "dropped",
+          "reason": "Africa (Angola) JCM opening remarks excluded by scope."
+        },
+        {
+          "post_id": "2128694653763604905",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2128694653763604905",
+          "posted_at": "2026-12-04T03:35:29.000Z",
+          "decision": "dropped",
+          "reason": "Pravasi Bharatiya Divas diaspora/Nari Shakti announcement; not eastern maritime."
+        }
+      ]
+    }
+  ]
+}
