@@ -111,7 +111,37 @@
       "capped": false
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "post_id": "2128528675322868187",
+      "url": "https://x.com/indiannavy/status/2128528675322868187",
+      "handle": "indiannavy",
+      "posted_at": "2026-12-03T16:35:57.000Z",
+      "text": "RT @IFC_IOR:\n\n#IFCIOR inducted its first International Liaison Officer (ILO) from Greece, Capt (HN) Efstratios Chozos, in a ceremony attended by Col Panagiotis Platis, the Greek Defence Attaché. The induction further expands the Centre’s ILO network, which now connects 20 nations.\n\nThe expanding network strengthens IFC-IOR’s role as a collaborative platform for maritime information sharing, exchange of operational perspectives and analysis of emerging maritime trends. By facilitating timely information exchange and fostering closer coordination among participating nations, the Centre contributes to enhanced #MDA and collective efforts towards maritime security in the Indian Ocean Region.\n\nΚαλώς ήρθατε, Πλοίαρχε (ΠΝ) Ευστράτιε Χόζο! 🇬🇷\n\n#MaritimeSecurity #InformationSharing #IndianOcean #IOR\n\n@indiannavy",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-12-03",
+      "summary": "IFC-IOR inducted its first Greek International Liaison Officer, Capt (HN) Efstratios Chozos; the Centre's ILO network now connects 20 nations.",
+      "pillars": [
+        "P2",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "Other",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    }
+  ],
   "missing_readings": [
     {
       "vital_sign": "V1",
@@ -144,10 +174,6 @@
     {
       "vital_sign": "V8",
       "note": "No post identified cable landing stations outside Mumbai."
-    },
-    {
-      "vital_sign": "V9",
-      "note": "A navy RT reported IFC-IOR's first Greek ILO and a 20-nation ILO network, but the post was not kept (C1; Greece is not a listed partner, so partner_layer does not apply)."
     },
     {
       "vital_sign": "V10",
