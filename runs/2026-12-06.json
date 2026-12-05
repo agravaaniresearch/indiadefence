@@ -1,0 +1,391 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "daily",
+ "window_start": "2026-12-05",
+ "window_end": "2026-12-06",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioning OR commissioned OR homeport OR \"port visit\" OR \"port call\") (Navy OR INS) (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\") -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 3,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(IMAC OR \"IFC-IOR\" OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\") -is:retweet lang:en [start 2026-12-04T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 30,
+   "capped": true
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(shipyard OR \"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR \"Cochin Shipyard\" OR \"marine engine\" OR \"naval steel\" OR \"dry dock\") (Navy OR naval OR warship) -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 25,
+   "capped": true
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR Galathea OR transshipment OR \"Vizhinjam\" OR Paradip OR \"Vadhavan\") -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 25,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\") -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 25,
+   "capped": true
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR UNICORN OR \"South Korea\" OR BIMSTEC OR ASEAN) (Navy OR naval OR defence OR defense OR shipbuilding) India -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 20,
+   "capped": false
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "(\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\") (defence OR defense OR \"Assam\" OR \"Navy\") India -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 25,
+   "capped": true
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(submarine OR \"undersea cable\" OR \"submarine cable\" OR UUV OR \"repair ship\" OR \"underwater domain\") India -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 25,
+   "capped": true
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioning OR \"port visit\" OR homeport) (Mumbai OR Karwar OR \"Western Naval Command\" OR \"Arabian Sea\") (Navy OR INS) -is:retweet lang:en [start 2026-12-04T18:30:00Z]",
+    "(shipyard OR \"Mazagon\" OR \"Goa Shipyard\" OR submarine OR \"Project 75\") (Mumbai OR Karwar OR Goa OR \"Western Naval\") -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 7,
+   "capped": false
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(Army OR \"Air Force\" OR IAF OR DAC) (approval OR \"Defence Acquisition Council\" OR exercise OR \"AoN\") India -is:retweet lang:en [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 9,
+   "capped": false
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 4,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 6,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-12-04T18:30:00Z]"
+   ],
+   "posts_returned": 2,
+   "capped": false
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2129146308430533084",
+   "url": "https://x.com/FFEAU_ALINDIEN/status/2129146308430533084",
+   "handle": "FFEAU_ALINDIEN",
+   "posted_at": "2026-12-05T09:30:12.000Z",
+   "text": "RT @IFC_IOR: Joint Commander of French Forces in the Indian Ocean (ALINDIEN), R Adm Yannick Bossu, visited #IFCIOR. The exchange included a brief on the Centre's role in facilitating info-sharing, #MDA, trend analysis and operational coordination among partner nations towards enhancing maritime security in the region.\n\nFurther, ALINDIEN also gave a brief overview of the organisation and the deployment of French forces in the IOR, highlighting their area of responsibility and presence across the region.\n\n#MaritimeSecurity #IOR #MDA 🇮🇳🤝🇫🇷\n\n@indiannavy",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-11-30",
+   "summary": "IFC-IOR hosted the Joint Commander of French Forces in the Indian Ocean (ALINDIEN), R Adm Yannick Bossu, for a briefing on information-sharing and French force deployment in the IOR.",
+   "pillars": [
+    "P2",
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "Other",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129292474065760342",
+   "url": "https://x.com/Infragati/status/2129292474065760342",
+   "handle": "Infragati",
+   "posted_at": "2026-12-05T19:11:00.000Z",
+   "text": "Cabinet Clears ₹14,700 Crore for Great Nicobar’s Integrated Development, Including 66 km 4 Lane Highway, Greenfield Township, Transshipment Port, Airport & LNG Power Plant. https://t.co/3gn5ez5iKH",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "Cabinet reported to have cleared ₹14,700 crore for Great Nicobar integrated development including highway, township, transshipment port, airport and LNG power plant.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E2",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129186712517497218",
+   "url": "https://x.com/businessline/status/2129186712517497218",
+   "handle": "businessline",
+   "posted_at": "2026-12-05T12:10:45.000Z",
+   "text": "The US Navy’s ship USNS Wally Schirra departed the Larsen & Toubro (L&T) shipyard in Kattupalli near Chennai on Saturday, following the successful completion of “small voyage repair”. The USNS Wally Schirra, a Lewis and Clark-class 689-foot ship, provides ammunition, food, fuel, and supplies to Navy ships at sea. https://t.co/HqIiavLmjH",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "USNS Wally Schirra left L&T Kattupalli shipyard near Chennai after completing a small voyage repair.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L4",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "actor": "US Navy",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129236255070404821",
+   "url": "https://x.com/chandrakar_c/status/2129236255070404821",
+   "handle": "chandrakar_c",
+   "posted_at": "2026-12-05T15:27:37.000Z",
+   "text": "🔹 GRSE: ₹32,000 crore contract for five next-generation corvettes.\n\n🔹 L&T: Reported ₹10,000–15,000 crore corvette construction order.\n\nIndia's naval modernisation could provide long-term revenue visibility for domestic shipbuilders.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "Post cites a ₹32,000 crore GRSE contract for five next-generation corvettes and a reported ₹10,000-15,000 crore L&T corvette order.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L4",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129192757508112667",
+   "url": "https://x.com/NikunjSOF/status/2129192757508112667",
+   "handle": "NikunjSOF",
+   "posted_at": "2026-12-05T12:34:46.000Z",
+   "text": "The Department of Defence Production submitted views to the Ministry of Defence on consolidating four defence PSU shipyards into two coastal entities—merging Mazagon Dock (MDL) + Goa Shipyard (GSL) on the west coast, and GRSE + Hindustan Shipyard (HSL) on the east coast—to eliminate capacity duplication and compete with global shipbuilders.\n\nWhile still at the consultation stage but keep under your radar if  consolidation creates scale efficiencies or temporarily slows order awarding.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "DoDP reportedly proposed merging four defence PSU shipyards into two: MDL+GSL (west) and GRSE+HSL (east); still at consultation stage.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129085700796711315",
+   "url": "https://x.com/TheMilObserverr/status/2129085700796711315",
+   "handle": "TheMilObserverr",
+   "posted_at": "2026-12-05T05:29:22.000Z",
+   "text": "🇮🇳🇯🇵 The Indian Navy is reportedly looking at Japan's experience with lithium-ion batteries for its next conventional submarines.\n\nJapan was the first navy to deploy lithium-ion batteries on a conventional submarine, starting with JS Oryu in 2020.\n\nIndia wants to move away from https://t.co/W77KHBvuuX",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "Indian Navy reportedly looking at Japan's lithium-ion battery experience for its next conventional submarines.",
+   "pillars": [
+    "P6",
+    "P8"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "Japan",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "japan_defence_transfers",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": {
+    "code": "S3",
+    "supplier_country": "Japan",
+    "single_source": "unknown",
+    "rung": "unknown"
+   },
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129041770562322596",
+   "url": "https://x.com/NewsTongueX/status/2129041770562322596",
+   "handle": "NewsTongueX",
+   "posted_at": "2026-12-05T02:34:48.000Z",
+   "text": "🔴 Japan, Australia, India defense ministers meet; pursue deeper strategic coordination\n\nDefense ministers of Japan, Australia, and India met at the ASEAN Defense Ministers Meeting-Plus in Cebu, Philippines, as the three nations work to strengthen a regional coalition outside https://t.co/FamglSuHcu",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "Japan, Australia and India defence ministers met at ADMM-Plus in Cebu to deepen strategic coordination.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "Other",
+   "service_lead": "Joint",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129243233515643226",
+   "url": "https://x.com/BharatKeFoundr/status/2129243233515643226",
+   "handle": "BharatKeFoundr",
+   "posted_at": "2026-12-05T15:55:20.000Z",
+   "text": "Adani Ports signed a Rs 982 crore deal with Paradip Port in Odisha. It will put machines on two cargo berths so ships get loaded and unloaded faster. The 30-year contract adds room for 18 million tonnes of dry cargo a year. https://t.co/lIG1Kzzsmz",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-05",
+   "summary": "Adani Ports signed a Rs 982 crore, 30-year deal with Paradip Port for cargo berth mechanisation adding 18 mtpa dry cargo capacity.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L4",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "No post in the window reported a commissioning with homeport command."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "No post in the window reported a port call with theatre detail."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No post in the window reported DAC approvals by service."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "No post reported an exercise with partner-region detail."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "Only a reported consolidation proposal for east and west yards; no post compared eastern and western yard orders."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "No post gave east-coast port throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "IFC-IOR partner engagement (ALINDIEN visit) recorded; no post listed liaison officer counts in window."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "No post gave Army or Air Force maritime support share."
+  }
+ ]
+}
