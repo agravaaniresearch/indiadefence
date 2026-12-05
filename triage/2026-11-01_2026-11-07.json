@@ -1,0 +1,4115 @@
+{
+  "window_start": "2026-11-01",
+  "window_end": "2026-11-07",
+  "mode": "backfill",
+  "note": "Rebuilt 2026-12-05 IST: @PIB_India excluded by owner. official-PIB_India is omitted from the run file; posts previously returned in that batch and any PIB-authored or RT/quoted-PIB posts in keyword batches are listed below with reason \"PIB excluded by owner\". Keyword queries restated without from:PIB_India. Run posts_returned counts only non-PIB posts. Schema forbids a triage log inside the run file.",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 2,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2119094267591393476",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2119094267591393476",
+          "posted_at": "2026-11-07T15:46:58.000Z",
+          "decision": "dropped",
+          "reason": "Trishakti Corps review at Sukna on LAC infrastructure; pure land-border, excluded."
+        },
+        {
+          "post_id": "2116754107708883055",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2116754107708883055",
+          "posted_at": "2026-11-01T04:48:01.000Z",
+          "decision": "dropped",
+          "reason": "INS Trishul port call at Souda Bay, Greece; Mediterranean deployment is outside E1–E5 and W (west coast and Arabian Sea)."
+        }
+      ]
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2118986714824032688",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118986714824032688",
+          "posted_at": "2026-11-07T08:39:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118708510771019984",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118708510771019984",
+          "posted_at": "2026-11-06T14:14:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118344439555108949",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118344439555108949",
+          "posted_at": "2026-11-05T14:07:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117983953357566417",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117983953357566417",
+          "posted_at": "2026-11-04T14:14:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117943069089632665",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117943069089632665",
+          "posted_at": "2026-11-04T11:32:31.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117939713214652893",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117939713214652893",
+          "posted_at": "2026-11-04T11:19:11.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117613427648836032",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117613427648836032",
+          "posted_at": "2026-11-03T13:42:39.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117519160293065037",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117519160293065037",
+          "posted_at": "2026-11-03T07:28:04.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117230495411130558",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117230495411130558",
+          "posted_at": "2026-11-02T12:21:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        }
+      ]
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2117842578792169601",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117842578792169601",
+          "posted_at": "2026-11-04T04:53:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        }
+      ]
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 6,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2118705208163545571",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118705208163545571",
+          "posted_at": "2026-11-06T14:00:59.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118668406706868303",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118668406706868303",
+          "posted_at": "2026-11-06T11:34:45.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118549199432380592",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118549199432380592",
+          "posted_at": "2026-11-06T03:41:04.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118283130151043326",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118283130151043326",
+          "posted_at": "2026-11-05T10:03:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118281095028605418",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118281095028605418",
+          "posted_at": "2026-11-05T09:55:43.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2117988330763890710",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117988330763890710",
+          "posted_at": "2026-11-04T14:32:23.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2117914564427976800",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117914564427976800",
+          "posted_at": "2026-11-04T09:39:15.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117598729415106663",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117598729415106663",
+          "posted_at": "2026-11-03T12:44:14.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117557763148800086",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117557763148800086",
+          "posted_at": "2026-11-03T10:01:27.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        }
+      ]
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2118708494224482658",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118708494224482658",
+          "posted_at": "2026-11-06T14:14:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117916092979175590",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117916092979175590",
+          "posted_at": "2026-11-04T09:45:20.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        }
+      ]
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 2,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2118539801158988029",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118539801158988029",
+          "posted_at": "2026-11-06T03:03:43.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118001140671652080",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118001140671652080",
+          "posted_at": "2026-11-04T15:23:17.000Z",
+          "decision": "dropped",
+          "reason": "India–Italy Navy staff talks; Italy is not a listed P6 partner, and the post is C1 with no applicable gap tag."
+        }
+      ]
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": []
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-01 to 2026-11-03)",
+        "from:indiannavy (IST 2026-11-04 to 2026-11-05)",
+        "from:indiannavy (IST 2026-11-06 to 2026-11-07)"
+      ],
+      "posts_returned": 39,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2117650155482808756",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117650155482808756",
+          "posted_at": "2026-11-03T16:08:35.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117611251757183138",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117611251757183138",
+          "posted_at": "2026-11-03T13:34:00.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial homage or welfare item; not in batch scope."
+        },
+        {
+          "post_id": "2117609770005954756",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117609770005954756",
+          "posted_at": "2026-11-03T13:28:07.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2117598744980123935",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117598744980123935",
+          "posted_at": "2026-11-03T12:44:18.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117598739573743914",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117598739573743914",
+          "posted_at": "2026-11-03T12:44:17.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117598734142066725",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117598734142066725",
+          "posted_at": "2026-11-03T12:44:15.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117598729415106663",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117598729415106663",
+          "posted_at": "2026-11-03T12:44:14.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117580249487818818",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117580249487818818",
+          "posted_at": "2026-11-03T11:30:48.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2117428455881183651",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117428455881183651",
+          "posted_at": "2026-11-03T01:27:38.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117263809660518429",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117263809660518429",
+          "posted_at": "2026-11-02T14:33:23.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117233566811885625",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117233566811885625",
+          "posted_at": "2026-11-02T12:33:13.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2116754107708883055",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2116754107708883055",
+          "posted_at": "2026-11-01T04:48:01.000Z",
+          "decision": "dropped",
+          "reason": "INS Trishul port call at Souda Bay, Greece; Mediterranean deployment is outside E1–E5 and W (west coast and Arabian Sea)."
+        },
+        {
+          "post_id": "2118329457090134056",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118329457090134056",
+          "posted_at": "2026-11-05T13:07:53.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118326635942597117",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118326635942597117",
+          "posted_at": "2026-11-05T12:56:41.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118326629017715017",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118326629017715017",
+          "posted_at": "2026-11-05T12:56:39.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118326622998921682",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118326622998921682",
+          "posted_at": "2026-11-05T12:56:38.000Z",
+          "decision": "dropped",
+          "reason": "IPRD speech and release of a warship-building publication; C1 conference item with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118318970793246728",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118318970793246728",
+          "posted_at": "2026-11-05T12:26:13.000Z",
+          "decision": "dropped",
+          "reason": "INS Tarkash port call at Port Louis, Mauritius; outside the eastern theatres and not the western seaboard as defined."
+        },
+        {
+          "post_id": "2118281095028605418",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118281095028605418",
+          "posted_at": "2026-11-05T09:55:43.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118272310805467169",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118272310805467169",
+          "posted_at": "2026-11-05T09:20:49.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118234952273920347",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118234952273920347",
+          "posted_at": "2026-11-05T06:52:22.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118218650792640651",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118218650792640651",
+          "posted_at": "2026-11-05T05:47:35.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118211914321043583",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118211914321043583",
+          "posted_at": "2026-11-05T05:20:49.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118005930688442778",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118005930688442778",
+          "posted_at": "2026-11-04T15:42:19.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118001140671652080",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118001140671652080",
+          "posted_at": "2026-11-04T15:23:17.000Z",
+          "decision": "dropped",
+          "reason": "India–Italy Navy staff talks; Italy is not a listed P6 partner, and the post is C1 with no applicable gap tag."
+        },
+        {
+          "post_id": "2117988330763890710",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117988330763890710",
+          "posted_at": "2026-11-04T14:32:23.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2117985405224325157",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117985405224325157",
+          "posted_at": "2026-11-04T14:20:45.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117973544995107198",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117973544995107198",
+          "posted_at": "2026-11-04T13:33:37.000Z",
+          "decision": "dropped",
+          "reason": "Marine-engineering school recertification; not a propulsion programme, fit or shortfall."
+        },
+        {
+          "post_id": "2117940571830628525",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117940571830628525",
+          "posted_at": "2026-11-04T11:22:36.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117874793081163861",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117874793081163861",
+          "posted_at": "2026-11-04T07:01:13.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117874220005015856",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117874220005015856",
+          "posted_at": "2026-11-04T06:58:56.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2117820004821557631",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2117820004821557631",
+          "posted_at": "2026-11-04T03:23:30.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        },
+        {
+          "post_id": "2118935837287297371",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118935837287297371",
+          "posted_at": "2026-11-07T05:17:26.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2118705208163545571",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118705208163545571",
+          "posted_at": "2026-11-06T14:00:59.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118676797932106217",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118676797932106217",
+          "posted_at": "2026-11-06T12:08:06.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118668406706868303",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118668406706868303",
+          "posted_at": "2026-11-06T11:34:45.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118658710629446113",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118658710629446113",
+          "posted_at": "2026-11-06T10:56:14.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118658702802829792",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118658702802829792",
+          "posted_at": "2026-11-06T10:56:12.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2118595657388929063",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118595657388929063",
+          "posted_at": "2026-11-06T06:45:40.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2118539801158988029",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2118539801158988029",
+          "posted_at": "2026-11-06T03:03:43.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        }
+      ]
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-01 to 2026-11-03)",
+        "from:SpokespersonMoD (IST 2026-11-04 to 2026-11-07)"
+      ],
+      "posts_returned": 24,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2117636031373844723",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117636031373844723",
+          "posted_at": "2026-11-03T15:12:28.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117599191618945364",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117599191618945364",
+          "posted_at": "2026-11-03T12:46:05.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117573652187414894",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117573652187414894",
+          "posted_at": "2026-11-03T11:04:35.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117180653666279524",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117180653666279524",
+          "posted_at": "2026-11-02T09:02:57.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117161340443975925",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117161340443975925",
+          "posted_at": "2026-11-02T07:46:13.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117152599048917067",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117152599048917067",
+          "posted_at": "2026-11-02T07:11:29.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2116941280727171574",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116941280727171574",
+          "posted_at": "2026-11-01T17:11:46.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2116940163259764803",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116940163259764803",
+          "posted_at": "2026-11-01T17:07:20.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2116861885240971420",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116861885240971420",
+          "posted_at": "2026-11-01T11:56:17.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2116802958541373814",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116802958541373814",
+          "posted_at": "2026-11-01T08:02:08.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2116800808771555447",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116800808771555447",
+          "posted_at": "2026-11-01T07:53:35.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2116800421880828375",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116800421880828375",
+          "posted_at": "2026-11-01T07:52:03.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2116744056986591492",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2116744056986591492",
+          "posted_at": "2026-11-01T04:08:05.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2119094267591393476",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2119094267591393476",
+          "posted_at": "2026-11-07T15:46:58.000Z",
+          "decision": "dropped",
+          "reason": "Trishakti Corps review at Sukna on LAC infrastructure; pure land-border, excluded."
+        },
+        {
+          "post_id": "2119020288864399573",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2119020288864399573",
+          "posted_at": "2026-11-07T10:53:01.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118765956923318638",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118765956923318638",
+          "posted_at": "2026-11-06T18:02:23.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118659180269646009",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118659180269646009",
+          "posted_at": "2026-11-06T10:58:06.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118529795059486769",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118529795059486769",
+          "posted_at": "2026-11-06T02:23:58.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118376192529375657",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118376192529375657",
+          "posted_at": "2026-11-05T16:13:36.000Z",
+          "decision": "dropped",
+          "reason": "Missile flight-test off Odisha; not a yard, port, visit, cable or listed partnership event."
+        },
+        {
+          "post_id": "2118171362544194002",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118171362544194002",
+          "posted_at": "2026-11-05T02:39:41.000Z",
+          "decision": "dropped",
+          "reason": "Agniveer personnel-policy announcement; not eastern maritime scope."
+        },
+        {
+          "post_id": "2118001050225643877",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118001050225643877",
+          "posted_at": "2026-11-04T15:22:55.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2118000563589951490",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2118000563589951490",
+          "posted_at": "2026-11-04T15:20:59.000Z",
+          "decision": "dropped",
+          "reason": "Agniveer personnel-policy announcement; not eastern maritime scope."
+        },
+        {
+          "post_id": "2117999515789898058",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117999515789898058",
+          "posted_at": "2026-11-04T15:16:49.000Z",
+          "decision": "dropped",
+          "reason": "Official defence or Navy post that is ceremonial, general, or outside eastern-maritime batch scope."
+        },
+        {
+          "post_id": "2117974289551163860",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2117974289551163860",
+          "posted_at": "2026-11-04T13:36:35.000Z",
+          "decision": "dropped",
+          "reason": "IPRD conference session or publicity; C1 with no applicable gap, wording change, port visit or denominator."
+        }
+      ]
+    },
+    {
+      "name": "official-PIB_India",
+      "queries": [
+        "from:PIB_India split by IST day and sub-day windows (00-12 / 12-15 / 15-18 / 18-24, further 90-minute splits where a window reached 25) for 2026-11-01 to 2026-11-07"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2116605182943568232",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116605182943568232",
+          "posted_at": "2026-10-31T18:56:14.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116599067967168977",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116599067967168977",
+          "posted_at": "2026-10-31T18:31:56.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116599055023563120",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116599055023563120",
+          "posted_at": "2026-10-31T18:31:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116598985498742863",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116598985498742863",
+          "posted_at": "2026-10-31T18:31:37.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116779392269508700",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116779392269508700",
+          "posted_at": "2026-11-01T06:28:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116778835144544328",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116778835144544328",
+          "posted_at": "2026-11-01T06:26:16.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116778631712407817",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116778631712407817",
+          "posted_at": "2026-11-01T06:25:28.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116778455048302901",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116778455048302901",
+          "posted_at": "2026-11-01T06:24:46.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116765231942955489",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116765231942955489",
+          "posted_at": "2026-11-01T05:32:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116764858146492472",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116764858146492472",
+          "posted_at": "2026-11-01T05:30:44.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116764838525374540",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116764838525374540",
+          "posted_at": "2026-11-01T05:30:39.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116764485361016958",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116764485361016958",
+          "posted_at": "2026-11-01T05:29:15.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116763668763308424",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116763668763308424",
+          "posted_at": "2026-11-01T05:26:00.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116763199861375288",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116763199861375288",
+          "posted_at": "2026-11-01T05:24:09.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116762917190373601",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116762917190373601",
+          "posted_at": "2026-11-01T05:23:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116762634330763580",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116762634330763580",
+          "posted_at": "2026-11-01T05:21:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116762303186256032",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116762303186256032",
+          "posted_at": "2026-11-01T05:20:35.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116761891330723882",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116761891330723882",
+          "posted_at": "2026-11-01T05:18:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116755559018053757",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116755559018053757",
+          "posted_at": "2026-11-01T04:53:47.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116752452443885771",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116752452443885771",
+          "posted_at": "2026-11-01T04:41:26.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116750869001822512",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116750869001822512",
+          "posted_at": "2026-11-01T04:35:09.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116750567573967177",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116750567573967177",
+          "posted_at": "2026-11-01T04:33:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116749640712487009",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116749640712487009",
+          "posted_at": "2026-11-01T04:30:16.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116749535946924354",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116749535946924354",
+          "posted_at": "2026-11-01T04:29:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116748547463008594",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116748547463008594",
+          "posted_at": "2026-11-01T04:25:55.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116742654356770859",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116742654356770859",
+          "posted_at": "2026-11-01T04:02:30.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116739990633976138",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116739990633976138",
+          "posted_at": "2026-11-01T03:51:55.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116922453201215847",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116922453201215847",
+          "posted_at": "2026-11-01T15:56:58.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116920422864449776",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116920422864449776",
+          "posted_at": "2026-11-01T15:48:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116920376567669060",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116920376567669060",
+          "posted_at": "2026-11-01T15:48:42.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116899484118753783",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116899484118753783",
+          "posted_at": "2026-11-01T14:25:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116870661603807333",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116870661603807333",
+          "posted_at": "2026-11-01T12:31:09.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116866893076406302",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116866893076406302",
+          "posted_at": "2026-11-01T12:16:11.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116865911126978747",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116865911126978747",
+          "posted_at": "2026-11-01T12:12:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116834464466665554",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116834464466665554",
+          "posted_at": "2026-11-01T10:07:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116821922621321260",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116821922621321260",
+          "posted_at": "2026-11-01T09:17:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116811657381122388",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116811657381122388",
+          "posted_at": "2026-11-01T08:36:42.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116805924837011671",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116805924837011671",
+          "posted_at": "2026-11-01T08:13:55.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116805783090598212",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116805783090598212",
+          "posted_at": "2026-11-01T08:13:21.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116796237743800785",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116796237743800785",
+          "posted_at": "2026-11-01T07:35:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116794928697364965",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116794928697364965",
+          "posted_at": "2026-11-01T07:30:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116792741250392522",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116792741250392522",
+          "posted_at": "2026-11-01T07:21:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116792641870524672",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116792641870524672",
+          "posted_at": "2026-11-01T07:21:08.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116792520365731938",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116792520365731938",
+          "posted_at": "2026-11-01T07:20:39.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116792426908299411",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116792426908299411",
+          "posted_at": "2026-11-01T07:20:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116792323363557672",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116792323363557672",
+          "posted_at": "2026-11-01T07:19:52.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116785947178385752",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116785947178385752",
+          "posted_at": "2026-11-01T06:54:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116785537017413865",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116785537017413865",
+          "posted_at": "2026-11-01T06:52:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116780409224835133",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116780409224835133",
+          "posted_at": "2026-11-01T06:32:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2116779970559349014",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2116779970559349014",
+          "posted_at": "2026-11-01T06:30:47.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117128963038572911",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117128963038572911",
+          "posted_at": "2026-11-02T05:37:33.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117128008071012554",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117128008071012554",
+          "posted_at": "2026-11-02T05:33:46.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117117580184039543",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117117580184039543",
+          "posted_at": "2026-11-02T04:52:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117116719911391429",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117116719911391429",
+          "posted_at": "2026-11-02T04:48:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117115858661294195",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117115858661294195",
+          "posted_at": "2026-11-02T04:45:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117114882705563762",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117114882705563762",
+          "posted_at": "2026-11-02T04:41:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117183884106531316",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117183884106531316",
+          "posted_at": "2026-11-02T09:15:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117181107217314135",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117181107217314135",
+          "posted_at": "2026-11-02T09:04:45.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117169347085099503",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117169347085099503",
+          "posted_at": "2026-11-02T08:18:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117167805485420734",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117167805485420734",
+          "posted_at": "2026-11-02T08:11:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117155837508816908",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117155837508816908",
+          "posted_at": "2026-11-02T07:24:21.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117155704448618855",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117155704448618855",
+          "posted_at": "2026-11-02T07:23:49.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117155400265191929",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117155400265191929",
+          "posted_at": "2026-11-02T07:22:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117148547565178964",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117148547565178964",
+          "posted_at": "2026-11-02T06:55:23.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117147661107347886",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117147661107347886",
+          "posted_at": "2026-11-02T06:51:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117146585369125045",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117146585369125045",
+          "posted_at": "2026-11-02T06:47:35.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117232031583326677",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117232031583326677",
+          "posted_at": "2026-11-02T12:27:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117232027791478869",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117232027791478869",
+          "posted_at": "2026-11-02T12:27:06.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117231821264220163",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117231821264220163",
+          "posted_at": "2026-11-02T12:26:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117230495411130558",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117230495411130558",
+          "posted_at": "2026-11-02T12:21:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117229959421063234",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117229959421063234",
+          "posted_at": "2026-11-02T12:18:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117228048353554519",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117228048353554519",
+          "posted_at": "2026-11-02T12:11:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117227258771607690",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117227258771607690",
+          "posted_at": "2026-11-02T12:08:09.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117227255143481742",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117227255143481742",
+          "posted_at": "2026-11-02T12:08:08.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117227235736445292",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117227235736445292",
+          "posted_at": "2026-11-02T12:08:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117226447471624399",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117226447471624399",
+          "posted_at": "2026-11-02T12:04:55.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117226131724349711",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117226131724349711",
+          "posted_at": "2026-11-02T12:03:40.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117224964093059567",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117224964093059567",
+          "posted_at": "2026-11-02T11:59:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117224927023726886",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117224927023726886",
+          "posted_at": "2026-11-02T11:58:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117224407047471274",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117224407047471274",
+          "posted_at": "2026-11-02T11:56:49.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117221045749023076",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117221045749023076",
+          "posted_at": "2026-11-02T11:43:28.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117221041911292368",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117221041911292368",
+          "posted_at": "2026-11-02T11:43:27.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117220186990490069",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117220186990490069",
+          "posted_at": "2026-11-02T11:40:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117218332801978368",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117218332801978368",
+          "posted_at": "2026-11-02T11:32:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117214820605014026",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117214820605014026",
+          "posted_at": "2026-11-02T11:18:43.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117213029532066048",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117213029532066048",
+          "posted_at": "2026-11-02T11:11:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117211689347436693",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117211689347436693",
+          "posted_at": "2026-11-02T11:06:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117206230917870058",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117206230917870058",
+          "posted_at": "2026-11-02T10:44:35.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117275619134415078",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117275619134415078",
+          "posted_at": "2026-11-02T15:20:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117261920902529401",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117261920902529401",
+          "posted_at": "2026-11-02T14:25:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117261208516702661",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117261208516702661",
+          "posted_at": "2026-11-02T14:23:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117259556573061285",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117259556573061285",
+          "posted_at": "2026-11-02T14:16:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117258157420695630",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117258157420695630",
+          "posted_at": "2026-11-02T14:10:56.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117258030693896470",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117258030693896470",
+          "posted_at": "2026-11-02T14:10:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117256129843777938",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117256129843777938",
+          "posted_at": "2026-11-02T14:02:52.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117253109089276144",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117253109089276144",
+          "posted_at": "2026-11-02T13:50:52.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117251383741317483",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117251383741317483",
+          "posted_at": "2026-11-02T13:44:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117248441453801872",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117248441453801872",
+          "posted_at": "2026-11-02T13:32:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117248371413123499",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117248371413123499",
+          "posted_at": "2026-11-02T13:32:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117245974259417599",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117245974259417599",
+          "posted_at": "2026-11-02T13:22:31.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117245275043725806",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117245275043725806",
+          "posted_at": "2026-11-02T13:19:44.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117242748223000631",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117242748223000631",
+          "posted_at": "2026-11-02T13:09:42.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117233541868343467",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117233541868343467",
+          "posted_at": "2026-11-02T12:33:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117499041043112215",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117499041043112215",
+          "posted_at": "2026-11-03T06:08:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117497876301623623",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117497876301623623",
+          "posted_at": "2026-11-03T06:03:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117496492101640253",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117496492101640253",
+          "posted_at": "2026-11-03T05:57:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117495056806637694",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117495056806637694",
+          "posted_at": "2026-11-03T05:52:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117493609872159203",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117493609872159203",
+          "posted_at": "2026-11-03T05:46:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117490845867966549",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117490845867966549",
+          "posted_at": "2026-11-03T05:35:33.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117488576552386713",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117488576552386713",
+          "posted_at": "2026-11-03T05:26:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117483813798621480",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117483813798621480",
+          "posted_at": "2026-11-03T05:07:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117482198270140900",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117482198270140900",
+          "posted_at": "2026-11-03T05:01:11.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117479368507408698",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117479368507408698",
+          "posted_at": "2026-11-03T04:49:56.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117479295958585513",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117479295958585513",
+          "posted_at": "2026-11-03T04:49:39.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117479259338121511",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117479259338121511",
+          "posted_at": "2026-11-03T04:49:30.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117478534809854251",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117478534809854251",
+          "posted_at": "2026-11-03T04:46:38.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117549810815496289",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117549810815496289",
+          "posted_at": "2026-11-03T09:29:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117549655890542933",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117549655890542933",
+          "posted_at": "2026-11-03T09:29:14.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117545102671499673",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117545102671499673",
+          "posted_at": "2026-11-03T09:11:09.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117545099056091627",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117545099056091627",
+          "posted_at": "2026-11-03T09:11:08.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117539028090433541",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117539028090433541",
+          "posted_at": "2026-11-03T08:47:00.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117532283255259574",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117532283255259574",
+          "posted_at": "2026-11-03T08:20:12.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117532039222280580",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117532039222280580",
+          "posted_at": "2026-11-03T08:19:14.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117526552699367637",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117526552699367637",
+          "posted_at": "2026-11-03T07:57:26.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117526513826611358",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117526513826611358",
+          "posted_at": "2026-11-03T07:57:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117526319991021857",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117526319991021857",
+          "posted_at": "2026-11-03T07:56:31.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117519160293065037",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117519160293065037",
+          "posted_at": "2026-11-03T07:28:04.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117514205620547840",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117514205620547840",
+          "posted_at": "2026-11-03T07:08:22.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117513705974124712",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117513705974124712",
+          "posted_at": "2026-11-03T07:06:23.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117505735236149697",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117505735236149697",
+          "posted_at": "2026-11-03T06:34:43.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117593080509653134",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117593080509653134",
+          "posted_at": "2026-11-03T12:21:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117585702284374112",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117585702284374112",
+          "posted_at": "2026-11-03T11:52:28.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117581065753911667",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117581065753911667",
+          "posted_at": "2026-11-03T11:34:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117576068072702425",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117576068072702425",
+          "posted_at": "2026-11-03T11:14:11.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117572531683201170",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117572531683201170",
+          "posted_at": "2026-11-03T11:00:08.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117557763148800086",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117557763148800086",
+          "posted_at": "2026-11-03T10:01:27.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117557369354027025",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117557369354027025",
+          "posted_at": "2026-11-03T09:59:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117555913762750976",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117555913762750976",
+          "posted_at": "2026-11-03T09:54:06.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117555599210840180",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117555599210840180",
+          "posted_at": "2026-11-03T09:52:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117667629368582283",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117667629368582283",
+          "posted_at": "2026-11-03T17:18:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117653881371148314",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117653881371148314",
+          "posted_at": "2026-11-03T16:23:24.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117641468706005105",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117641468706005105",
+          "posted_at": "2026-11-03T15:34:04.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117641447906418898",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117641447906418898",
+          "posted_at": "2026-11-03T15:33:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117616411522855067",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117616411522855067",
+          "posted_at": "2026-11-03T13:54:30.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117615226753634373",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117615226753634373",
+          "posted_at": "2026-11-03T13:49:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117614675127111892",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117614675127111892",
+          "posted_at": "2026-11-03T13:47:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117613427648836032",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117613427648836032",
+          "posted_at": "2026-11-03T13:42:39.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117613066955456594",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117613066955456594",
+          "posted_at": "2026-11-03T13:41:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117612265541443970",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117612265541443970",
+          "posted_at": "2026-11-03T13:38:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117602365406900277",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117602365406900277",
+          "posted_at": "2026-11-03T12:58:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117599931355836829",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117599931355836829",
+          "posted_at": "2026-11-03T12:49:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117859085458739582",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117859085458739582",
+          "posted_at": "2026-11-04T05:58:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117855562910286290",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117855562910286290",
+          "posted_at": "2026-11-04T05:44:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117847054827536446",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117847054827536446",
+          "posted_at": "2026-11-04T05:11:00.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117846479129977124",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117846479129977124",
+          "posted_at": "2026-11-04T05:08:42.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117844409001889934",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117844409001889934",
+          "posted_at": "2026-11-04T05:00:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117844402899153271",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117844402899153271",
+          "posted_at": "2026-11-04T05:00:27.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117842578792169601",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117842578792169601",
+          "posted_at": "2026-11-04T04:53:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117841999529398516",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117841999529398516",
+          "posted_at": "2026-11-04T04:50:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117840985325818225",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117840985325818225",
+          "posted_at": "2026-11-04T04:46:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117839457097572513",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117839457097572513",
+          "posted_at": "2026-11-04T04:40:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117911111832158465",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117911111832158465",
+          "posted_at": "2026-11-04T09:25:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117910804427317628",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117910804427317628",
+          "posted_at": "2026-11-04T09:24:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117910231867146589",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117910231867146589",
+          "posted_at": "2026-11-04T09:22:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117910168516407746",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117910168516407746",
+          "posted_at": "2026-11-04T09:21:47.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117910148157259990",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117910148157259990",
+          "posted_at": "2026-11-04T09:21:42.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117910091349492014",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117910091349492014",
+          "posted_at": "2026-11-04T09:21:29.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117910051843424614",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117910051843424614",
+          "posted_at": "2026-11-04T09:21:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117908988448973128",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117908988448973128",
+          "posted_at": "2026-11-04T09:17:06.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117907563979387167",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117907563979387167",
+          "posted_at": "2026-11-04T09:11:26.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117889753907663241",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117889753907663241",
+          "posted_at": "2026-11-04T08:00:40.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117886876615069895",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117886876615069895",
+          "posted_at": "2026-11-04T07:49:14.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117882094873702592",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117882094873702592",
+          "posted_at": "2026-11-04T07:30:14.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117873996826038290",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117873996826038290",
+          "posted_at": "2026-11-04T06:58:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117870698450588057",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117870698450588057",
+          "posted_at": "2026-11-04T06:44:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117928846121206034",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117928846121206034",
+          "posted_at": "2026-11-04T10:36:00.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117926721441903078",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117926721441903078",
+          "posted_at": "2026-11-04T10:27:34.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117926325923270961",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117926325923270961",
+          "posted_at": "2026-11-04T10:25:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117926279416836318",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117926279416836318",
+          "posted_at": "2026-11-04T10:25:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117925570550153510",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117925570550153510",
+          "posted_at": "2026-11-04T10:22:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117922668817404033",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117922668817404033",
+          "posted_at": "2026-11-04T10:11:28.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117920707124637897",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117920707124637897",
+          "posted_at": "2026-11-04T10:03:40.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117919968667091238",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117919968667091238",
+          "posted_at": "2026-11-04T10:00:44.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117918054088835316",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117918054088835316",
+          "posted_at": "2026-11-04T09:53:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117916188454101061",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117916188454101061",
+          "posted_at": "2026-11-04T09:45:42.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117916092979175590",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117916092979175590",
+          "posted_at": "2026-11-04T09:45:20.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117915955229786363",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117915955229786363",
+          "posted_at": "2026-11-04T09:44:47.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117914564427976800",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117914564427976800",
+          "posted_at": "2026-11-04T09:39:15.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117956048124567870",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117956048124567870",
+          "posted_at": "2026-11-04T12:24:06.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117955183078674448",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117955183078674448",
+          "posted_at": "2026-11-04T12:20:40.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117954682006212913",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117954682006212913",
+          "posted_at": "2026-11-04T12:18:40.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950545625543131",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950545625543131",
+          "posted_at": "2026-11-04T12:02:14.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950515891810457",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950515891810457",
+          "posted_at": "2026-11-04T12:02:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950503728648203",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950503728648203",
+          "posted_at": "2026-11-04T12:02:04.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950491783016851",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950491783016851",
+          "posted_at": "2026-11-04T12:02:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950480576069978",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950480576069978",
+          "posted_at": "2026-11-04T12:01:58.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950469456969747",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950469456969747",
+          "posted_at": "2026-11-04T12:01:56.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950404113928530",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950404113928530",
+          "posted_at": "2026-11-04T12:01:40.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117950374376304693",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117950374376304693",
+          "posted_at": "2026-11-04T12:01:33.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117943069089632665",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117943069089632665",
+          "posted_at": "2026-11-04T11:32:31.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117939713214652893",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117939713214652893",
+          "posted_at": "2026-11-04T11:19:11.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118003548411879849",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118003548411879849",
+          "posted_at": "2026-11-04T15:32:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117985441047781679",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117985441047781679",
+          "posted_at": "2026-11-04T14:20:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117983953357566417",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117983953357566417",
+          "posted_at": "2026-11-04T14:14:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117977417113649167",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117977417113649167",
+          "posted_at": "2026-11-04T13:49:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117967250762445127",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117967250762445127",
+          "posted_at": "2026-11-04T13:08:37.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117966740881887555",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117966740881887555",
+          "posted_at": "2026-11-04T13:06:35.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2117960106495398220",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2117960106495398220",
+          "posted_at": "2026-11-04T12:40:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118228564437033339",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118228564437033339",
+          "posted_at": "2026-11-05T06:26:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118221838258258159",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118221838258258159",
+          "posted_at": "2026-11-05T06:00:15.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118217489977139249",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118217489977139249",
+          "posted_at": "2026-11-05T05:42:58.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118217480191766732",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118217480191766732",
+          "posted_at": "2026-11-05T05:42:56.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118217472159691018",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118217472159691018",
+          "posted_at": "2026-11-05T05:42:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118214620628599105",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118214620628599105",
+          "posted_at": "2026-11-05T05:31:34.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118213536120004956",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118213536120004956",
+          "posted_at": "2026-11-05T05:27:16.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118213191306219811",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118213191306219811",
+          "posted_at": "2026-11-05T05:25:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118211424032038979",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118211424032038979",
+          "posted_at": "2026-11-05T05:18:52.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118209292897796385",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118209292897796385",
+          "posted_at": "2026-11-05T05:10:24.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118315887187165477",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118315887187165477",
+          "posted_at": "2026-11-05T12:13:58.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118303668474966490",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118303668474966490",
+          "posted_at": "2026-11-05T11:25:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118302024454533554",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118302024454533554",
+          "posted_at": "2026-11-05T11:18:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118301131285917993",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118301131285917993",
+          "posted_at": "2026-11-05T11:15:20.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118300915274781075",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118300915274781075",
+          "posted_at": "2026-11-05T11:14:28.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118300618653864147",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118300618653864147",
+          "posted_at": "2026-11-05T11:13:18.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118299961679052974",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118299961679052974",
+          "posted_at": "2026-11-05T11:10:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118293254554964028",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118293254554964028",
+          "posted_at": "2026-11-05T10:44:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118291015853638033",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118291015853638033",
+          "posted_at": "2026-11-05T10:35:08.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118289264425492575",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118289264425492575",
+          "posted_at": "2026-11-05T10:28:11.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118289080098386230",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118289080098386230",
+          "posted_at": "2026-11-05T10:27:27.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118284563575451699",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118284563575451699",
+          "posted_at": "2026-11-05T10:09:30.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118283130151043326",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118283130151043326",
+          "posted_at": "2026-11-05T10:03:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118281309663699108",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118281309663699108",
+          "posted_at": "2026-11-05T09:56:34.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118278700211044382",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118278700211044382",
+          "posted_at": "2026-11-05T09:46:12.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118263182544552431",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118263182544552431",
+          "posted_at": "2026-11-05T08:44:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118262765190341044",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118262765190341044",
+          "posted_at": "2026-11-05T08:42:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118259126098969053",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118259126098969053",
+          "posted_at": "2026-11-05T08:28:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118248804164198411",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118248804164198411",
+          "posted_at": "2026-11-05T07:47:24.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118247940158624009",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118247940158624009",
+          "posted_at": "2026-11-05T07:43:58.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118238207385162083",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118238207385162083",
+          "posted_at": "2026-11-05T07:05:18.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118235210039111938",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118235210039111938",
+          "posted_at": "2026-11-05T06:53:23.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118232508534034514",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118232508534034514",
+          "posted_at": "2026-11-05T06:42:39.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118230306742538616",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118230306742538616",
+          "posted_at": "2026-11-05T06:33:54.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118357034727084283",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118357034727084283",
+          "posted_at": "2026-11-05T14:57:28.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118354654627237963",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118354654627237963",
+          "posted_at": "2026-11-05T14:48:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118347554014585099",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118347554014585099",
+          "posted_at": "2026-11-05T14:19:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118347425652109654",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118347425652109654",
+          "posted_at": "2026-11-05T14:19:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118344439555108949",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118344439555108949",
+          "posted_at": "2026-11-05T14:07:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118340043131797792",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118340043131797792",
+          "posted_at": "2026-11-05T13:49:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118335716870717748",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118335716870717748",
+          "posted_at": "2026-11-05T13:32:46.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118334109517049924",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118334109517049924",
+          "posted_at": "2026-11-05T13:26:23.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118331790217851000",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118331790217851000",
+          "posted_at": "2026-11-05T13:17:10.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118328556602228824",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118328556602228824",
+          "posted_at": "2026-11-05T13:04:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118325657742840112",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118325657742840112",
+          "posted_at": "2026-11-05T12:52:48.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118322920170963341",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118322920170963341",
+          "posted_at": "2026-11-05T12:41:55.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118577377546797372",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118577377546797372",
+          "posted_at": "2026-11-06T05:33:02.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118574268137210341",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118574268137210341",
+          "posted_at": "2026-11-06T05:20:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118573808445755778",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118573808445755778",
+          "posted_at": "2026-11-06T05:18:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118573689524637847",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118573689524637847",
+          "posted_at": "2026-11-06T05:18:23.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118557636597833826",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118557636597833826",
+          "posted_at": "2026-11-06T04:14:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118557157767655920",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118557157767655920",
+          "posted_at": "2026-11-06T04:12:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118556698269151628",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118556698269151628",
+          "posted_at": "2026-11-06T04:10:52.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118420837758009551",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118420837758009551",
+          "posted_at": "2026-11-05T19:11:00.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118419010480140304",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118419010480140304",
+          "posted_at": "2026-11-05T19:03:45.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118670046390272326",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118670046390272326",
+          "posted_at": "2026-11-06T11:41:16.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118669056257761471",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118669056257761471",
+          "posted_at": "2026-11-06T11:37:20.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118668234744266871",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118668234744266871",
+          "posted_at": "2026-11-06T11:34:04.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118667665489481774",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118667665489481774",
+          "posted_at": "2026-11-06T11:31:49.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118667621684170760",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118667621684170760",
+          "posted_at": "2026-11-06T11:31:38.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118666861084877064",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118666861084877064",
+          "posted_at": "2026-11-06T11:28:37.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118665937956245670",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118665937956245670",
+          "posted_at": "2026-11-06T11:24:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118653770720858130",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118653770720858130",
+          "posted_at": "2026-11-06T10:36:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118649779521761604",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118649779521761604",
+          "posted_at": "2026-11-06T10:20:44.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118649513674227950",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118649513674227950",
+          "posted_at": "2026-11-06T10:19:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118648146179850688",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118648146179850688",
+          "posted_at": "2026-11-06T10:14:15.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118639914011242761",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118639914011242761",
+          "posted_at": "2026-11-06T09:41:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118639570539659623",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118639570539659623",
+          "posted_at": "2026-11-06T09:40:10.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118633877602484709",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118633877602484709",
+          "posted_at": "2026-11-06T09:17:33.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118619355177185434",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118619355177185434",
+          "posted_at": "2026-11-06T08:19:50.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118619351385289005",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118619351385289005",
+          "posted_at": "2026-11-06T08:19:50.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118599374553116793",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118599374553116793",
+          "posted_at": "2026-11-06T07:00:27.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118709119972778103",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118709119972778103",
+          "posted_at": "2026-11-06T14:16:32.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118708510771019984",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118708510771019984",
+          "posted_at": "2026-11-06T14:14:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118708494224482658",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118708494224482658",
+          "posted_at": "2026-11-06T14:14:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118708476725932201",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118708476725932201",
+          "posted_at": "2026-11-06T14:13:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118696891542348248",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118696891542348248",
+          "posted_at": "2026-11-06T13:27:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118696155853074602",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118696155853074602",
+          "posted_at": "2026-11-06T13:25:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118682703541456902",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118682703541456902",
+          "posted_at": "2026-11-06T12:31:34.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118950010406772949",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118950010406772949",
+          "posted_at": "2026-11-07T06:13:45.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118948774878089301",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118948774878089301",
+          "posted_at": "2026-11-07T06:08:50.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118929546791842197",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118929546791842197",
+          "posted_at": "2026-11-07T04:52:26.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118928252391899493",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118928252391899493",
+          "posted_at": "2026-11-07T04:47:17.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118924051750297894",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118924051750297894",
+          "posted_at": "2026-11-07T04:30:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118920367595311505",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118920367595311505",
+          "posted_at": "2026-11-07T04:15:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118778773768392976",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118778773768392976",
+          "posted_at": "2026-11-06T18:53:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118778751081410923",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118778751081410923",
+          "posted_at": "2026-11-06T18:53:13.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118778726037246259",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118778726037246259",
+          "posted_at": "2026-11-06T18:53:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118974721870225535",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118974721870225535",
+          "posted_at": "2026-11-07T07:51:56.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118973807574790341",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118973807574790341",
+          "posted_at": "2026-11-07T07:48:19.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118972817236689376",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118972817236689376",
+          "posted_at": "2026-11-07T07:44:22.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118959916174164192",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118959916174164192",
+          "posted_at": "2026-11-07T06:53:07.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118959232628535429",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118959232628535429",
+          "posted_at": "2026-11-07T06:50:24.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958761775870421",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958761775870421",
+          "posted_at": "2026-11-07T06:48:31.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958721607024819",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958721607024819",
+          "posted_at": "2026-11-07T06:48:22.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958703927857585",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958703927857585",
+          "posted_at": "2026-11-07T06:48:18.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958668997865508",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958668997865508",
+          "posted_at": "2026-11-07T06:48:09.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958655265558985",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958655265558985",
+          "posted_at": "2026-11-07T06:48:06.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958574194118728",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958574194118728",
+          "posted_at": "2026-11-07T06:47:47.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958532393619775",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958532393619775",
+          "posted_at": "2026-11-07T06:47:37.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958507819229513",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958507819229513",
+          "posted_at": "2026-11-07T06:47:31.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118958410951700895",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118958410951700895",
+          "posted_at": "2026-11-07T06:47:08.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957482819125328",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957482819125328",
+          "posted_at": "2026-11-07T06:43:26.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957433184026699",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957433184026699",
+          "posted_at": "2026-11-07T06:43:15.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957377571709248",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957377571709248",
+          "posted_at": "2026-11-07T06:43:01.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957334001299706",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957334001299706",
+          "posted_at": "2026-11-07T06:42:51.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957247435046960",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957247435046960",
+          "posted_at": "2026-11-07T06:42:30.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957227403047091",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957227403047091",
+          "posted_at": "2026-11-07T06:42:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118957204300771835",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118957204300771835",
+          "posted_at": "2026-11-07T06:42:20.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118990577681469506",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118990577681469506",
+          "posted_at": "2026-11-07T08:54:57.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118989577163788696",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118989577163788696",
+          "posted_at": "2026-11-07T08:50:58.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118986714824032688",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118986714824032688",
+          "posted_at": "2026-11-07T08:39:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118981927860654576",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118981927860654576",
+          "posted_at": "2026-11-07T08:20:35.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2118979783170408538",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2118979783170408538",
+          "posted_at": "2026-11-07T08:12:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119040736801001507",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119040736801001507",
+          "posted_at": "2026-11-07T12:14:16.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119038042426261586",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119038042426261586",
+          "posted_at": "2026-11-07T12:03:33.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119035603308429685",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119035603308429685",
+          "posted_at": "2026-11-07T11:53:52.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119033728609780084",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119033728609780084",
+          "posted_at": "2026-11-07T11:46:25.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119032824368107924",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119032824368107924",
+          "posted_at": "2026-11-07T11:42:49.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119032615512711503",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119032615512711503",
+          "posted_at": "2026-11-07T11:41:59.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119031047514140684",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119031047514140684",
+          "posted_at": "2026-11-07T11:35:46.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119029049549103556",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119029049549103556",
+          "posted_at": "2026-11-07T11:27:49.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119028679783436633",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119028679783436633",
+          "posted_at": "2026-11-07T11:26:21.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119004705062002802",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119004705062002802",
+          "posted_at": "2026-11-07T09:51:05.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119004701450764531",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119004701450764531",
+          "posted_at": "2026-11-07T09:51:04.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119004697906622682",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119004697906622682",
+          "posted_at": "2026-11-07T09:51:03.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119057752865837413",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119057752865837413",
+          "posted_at": "2026-11-07T13:21:53.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119055692422381600",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119055692422381600",
+          "posted_at": "2026-11-07T13:13:41.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119049381773226436",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119049381773226436",
+          "posted_at": "2026-11-07T12:48:37.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        },
+        {
+          "post_id": "2119049377906151431",
+          "handle": "PIB_India",
+          "url": "https://x.com/PIB_India/status/2119049377906151431",
+          "posted_at": "2026-11-07T12:48:36.000Z",
+          "decision": "dropped",
+          "reason": "PIB excluded by owner"
+        }
+      ],
+      "excluded_from_run": true,
+      "note": "Batch omitted from the run file; all posts dropped as PIB excluded by owner."
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-01)",
+        "from:MEAIndia (IST 2026-11-02)",
+        "from:MEAIndia (IST 2026-11-03)",
+        "from:MEAIndia (IST 2026-11-04)",
+        "from:MEAIndia (IST 2026-11-05)",
+        "from:MEAIndia (IST 2026-11-06)",
+        "from:MEAIndia (IST 2026-11-07)"
+      ],
+      "posts_returned": 69,
+      "capped": false,
+      "posts": [
+        {
+          "post_id": "2116925955654775142",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116925955654775142",
+          "posted_at": "2026-11-01T16:10:53.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2116925925858361458",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116925925858361458",
+          "posted_at": "2026-11-01T16:10:45.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2116899726402687021",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116899726402687021",
+          "posted_at": "2026-11-01T14:26:39.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2116878477937037528",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116878477937037528",
+          "posted_at": "2026-11-01T13:02:13.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2116878454755070235",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116878454755070235",
+          "posted_at": "2026-11-01T13:02:07.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2116878444860703132",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116878444860703132",
+          "posted_at": "2026-11-01T13:02:05.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2116878434685309416",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116878434685309416",
+          "posted_at": "2026-11-01T13:02:03.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2116878425860513958",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116878425860513958",
+          "posted_at": "2026-11-01T13:02:01.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2116732231125496189",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116732231125496189",
+          "posted_at": "2026-11-01T03:21:05.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2116731938186957044",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2116731938186957044",
+          "posted_at": "2026-11-01T03:19:55.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117309068490780672",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117309068490780672",
+          "posted_at": "2026-11-02T17:33:14.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2117308935774654947",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117308935774654947",
+          "posted_at": "2026-11-02T17:32:42.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2117267567299743904",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117267567299743904",
+          "posted_at": "2026-11-02T14:48:19.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117262497074004301",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117262497074004301",
+          "posted_at": "2026-11-02T14:28:10.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117262331445137615",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117262331445137615",
+          "posted_at": "2026-11-02T14:27:31.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117262317469753382",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117262317469753382",
+          "posted_at": "2026-11-02T14:27:27.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117068633298059501",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117068633298059501",
+          "posted_at": "2026-11-02T01:37:50.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117068160335839406",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117068160335839406",
+          "posted_at": "2026-11-02T01:35:57.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117665674327916562",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117665674327916562",
+          "posted_at": "2026-11-03T17:10:15.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117656957289152851",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117656957289152851",
+          "posted_at": "2026-11-03T16:35:37.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2117650437470118364",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117650437470118364",
+          "posted_at": "2026-11-03T16:09:42.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117625954055201251",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117625954055201251",
+          "posted_at": "2026-11-03T14:32:25.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117609416107376782",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117609416107376782",
+          "posted_at": "2026-11-03T13:26:42.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117580405260124409",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117580405260124409",
+          "posted_at": "2026-11-03T11:31:26.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117566146161594398",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117566146161594398",
+          "posted_at": "2026-11-03T10:34:46.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117548082963570966",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117548082963570966",
+          "posted_at": "2026-11-03T09:22:59.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2117522913247248570",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117522913247248570",
+          "posted_at": "2026-11-03T07:42:58.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial homage or welfare item; not in batch scope."
+        },
+        {
+          "post_id": "2117504326520438938",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117504326520438938",
+          "posted_at": "2026-11-03T06:29:07.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117433942634795279",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117433942634795279",
+          "posted_at": "2026-11-03T01:49:26.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118027025407741982",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118027025407741982",
+          "posted_at": "2026-11-04T17:06:08.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117997506793734270",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117997506793734270",
+          "posted_at": "2026-11-04T15:08:50.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117990228929696218",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117990228929696218",
+          "posted_at": "2026-11-04T14:39:55.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117983571252219919",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117983571252219919",
+          "posted_at": "2026-11-04T14:13:28.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117976424544112957",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117976424544112957",
+          "posted_at": "2026-11-04T13:45:04.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2117969479670067292",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117969479670067292",
+          "posted_at": "2026-11-04T13:17:28.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117969430647030263",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117969430647030263",
+          "posted_at": "2026-11-04T13:17:16.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117936055416750246",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117936055416750246",
+          "posted_at": "2026-11-04T11:04:39.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2117912451794804882",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117912451794804882",
+          "posted_at": "2026-11-04T09:30:52.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117912440109449575",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117912440109449575",
+          "posted_at": "2026-11-04T09:30:49.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117847571267985570",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117847571267985570",
+          "posted_at": "2026-11-04T05:13:03.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117836841990922535",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117836841990922535",
+          "posted_at": "2026-11-04T04:30:25.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117812394810638410",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117812394810638410",
+          "posted_at": "2026-11-04T02:53:16.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial homage or welfare item; not in batch scope."
+        },
+        {
+          "post_id": "2117783164286623941",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117783164286623941",
+          "posted_at": "2026-11-04T00:57:07.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117783146867654841",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117783146867654841",
+          "posted_at": "2026-11-04T00:57:03.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2117783124306489853",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2117783124306489853",
+          "posted_at": "2026-11-04T00:56:57.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118409985411649955",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118409985411649955",
+          "posted_at": "2026-11-05T18:27:53.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118404406979047869",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118404406979047869",
+          "posted_at": "2026-11-05T18:05:43.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118377559704621157",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118377559704621157",
+          "posted_at": "2026-11-05T16:19:02.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118344891285819804",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118344891285819804",
+          "posted_at": "2026-11-05T14:09:13.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118336684744151539",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118336684744151539",
+          "posted_at": "2026-11-05T13:36:37.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118336541949137019",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118336541949137019",
+          "posted_at": "2026-11-05T13:36:03.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118266871363633610",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118266871363633610",
+          "posted_at": "2026-11-05T08:59:12.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118266857778196690",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118266857778196690",
+          "posted_at": "2026-11-05T08:59:09.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118253695842628094",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118253695842628094",
+          "posted_at": "2026-11-05T08:06:50.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118157956684632299",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118157956684632299",
+          "posted_at": "2026-11-05T01:46:25.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118157926271738354",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118157926271738354",
+          "posted_at": "2026-11-05T01:46:17.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118157909439975440",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118157909439975440",
+          "posted_at": "2026-11-05T01:46:13.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118684078665044403",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118684078665044403",
+          "posted_at": "2026-11-06T12:37:02.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2118600526199963656",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118600526199963656",
+          "posted_at": "2026-11-06T07:05:01.000Z",
+          "decision": "dropped",
+          "reason": "Not an in-scope eastern-maritime commissioning, yard, port, partnership, underwater, western-control or SVC item as defined in the brief."
+        },
+        {
+          "post_id": "2118589645894320211",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118589645894320211",
+          "posted_at": "2026-11-06T06:21:47.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118587811729461602",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118587811729461602",
+          "posted_at": "2026-11-06T06:14:30.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118549425043935633",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118549425043935633",
+          "posted_at": "2026-11-06T03:41:58.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118549199432380592",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118549199432380592",
+          "posted_at": "2026-11-06T03:41:04.000Z",
+          "decision": "kept",
+          "reason": "Kept: see run item (in-scope event scored per L0-v1.0)."
+        },
+        {
+          "post_id": "2119017305598484909",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2119017305598484909",
+          "posted_at": "2026-11-07T10:41:09.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118973227628454346",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118973227628454346",
+          "posted_at": "2026-11-07T07:46:00.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118969169777451129",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118969169777451129",
+          "posted_at": "2026-11-07T07:29:53.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118900054337663135",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118900054337663135",
+          "posted_at": "2026-11-07T02:55:14.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118773977401454922",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118773977401454922",
+          "posted_at": "2026-11-06T18:34:15.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        },
+        {
+          "post_id": "2118773943532421239",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2118773943532421239",
+          "posted_at": "2026-11-06T18:34:07.000Z",
+          "decision": "dropped",
+          "reason": "MEA post without visible eastern-maritime or listed-partner defence content (outside links not opened)."
+        }
+      ]
+    }
+  ]
+}
