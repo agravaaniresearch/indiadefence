@@ -111,7 +111,37 @@
       "capped": false
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "post_id": "2128882134496747947",
+      "url": "https://x.com/indiannavy/status/2128882134496747947",
+      "handle": "indiannavy",
+      "posted_at": "2026-12-04T16:00:28.000Z",
+      "text": "RT @IFC_IOR:\n\n#IFCIOR hosted a seven member Australian delegation 🇦🇺 led by Maj Gen Hugh McAslan, Deputy Commander, Joint Operations, Australia.\n\nThe engagement familiarised the delegation with IFC-IOR’s maritime #InformationSharing architecture, analytical processes and mechanisms for monitoring emerging maritime activity, highlighting the Centre’s role in facilitating information fusion, #MDA and operational coordination across the #IndianOceanRegion.\n\n@indiannavy",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-12-04",
+      "summary": "IFC-IOR hosted a seven-member Australian delegation led by Maj Gen Hugh McAslan, Deputy Commander, Joint Operations, Australia, for a briefing on the Centre's maritime information-sharing architecture.",
+      "pillars": [
+        "P2",
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "Other",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    }
+  ],
   "missing_readings": [
     {
       "vital_sign": "V1",
@@ -147,7 +177,7 @@
     },
     {
       "vital_sign": "V9",
-      "note": "No post reported IFC-IOR liaison officers."
+      "note": "An IFC-IOR partner-nation engagement with an Australian delegation was recorded; no post listed liaison officers."
     },
     {
       "vital_sign": "V10",
