@@ -17,7 +17,7 @@
     {
       "name": "P2",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")"
       ],
       "posts_returned": 0,
       "capped": false
@@ -25,23 +25,23 @@
     {
       "name": "P3",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
       ],
-      "posts_returned": 9,
+      "posts_returned": 0,
       "capped": false
     },
     {
       "name": "P4",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
       ],
-      "posts_returned": 1,
+      "posts_returned": 0,
       "capped": false
     },
     {
       "name": "P5",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia OR from:PIB_India) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
       ],
       "posts_returned": 0,
       "capped": false
@@ -49,23 +49,23 @@
     {
       "name": "P6",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia OR from:PIB_India) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
       ],
-      "posts_returned": 9,
+      "posts_returned": 6,
       "capped": false
     },
     {
       "name": "P7",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
       ],
-      "posts_returned": 2,
+      "posts_returned": 0,
       "capped": false
     },
     {
       "name": "P8",
       "queries": [
-        "(from:indiannavy OR from:SpokespersonMoD OR from:PIB_India) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
       ],
       "posts_returned": 2,
       "capped": false
@@ -81,7 +81,7 @@
     {
       "name": "SVC",
       "queries": [
-        "(from:SpokespersonMoD OR from:PIB_India) (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
       ],
       "posts_returned": 0,
       "capped": false
@@ -103,14 +103,6 @@
         "from:SpokespersonMoD (IST 2026-11-04 to 2026-11-07)"
       ],
       "posts_returned": 24,
-      "capped": false
-    },
-    {
-      "name": "official-PIB_India",
-      "queries": [
-        "from:PIB_India split by IST day and sub-day windows (00-12 / 12-15 / 15-18 / 18-24, further 90-minute splits where a window reached 25) for 2026-11-01 to 2026-11-07"
-      ],
-      "posts_returned": 338,
       "capped": false
     },
     {
@@ -186,34 +178,6 @@
       "denominator_only": false
     },
     {
-      "post_id": "2117842578792169601",
-      "url": "https://x.com/PIB_India/status/2117842578792169601",
-      "handle": "PIB_India",
-      "posted_at": "2026-11-04T04:53:13.000Z",
-      "text": "✲ Union Minister @sarbanandsonwal outlines plan to Double Coastal & Waterway Freight share to 12% by 2047\n\n✲ Paradip Port, Govt of Odisha team up to Develop Puri International Cruise Terminal with Rs 1,500 crore: Union Minister\n\n✲ Coastal Cargo Promotion Scheme and Cruise https://t.co/vQcfFF1Xn6",
-      "quoted_text": null,
-      "thread_text": [],
-      "event_date": null,
-      "summary": "The Union Minister outlined a plan to raise coastal and waterway freight share to 12% by 2047 and a Rs 1,500 crore Puri cruise terminal with Paradip Port.",
-      "pillars": [
-        "P4"
-      ],
-      "proposed_layer": "L1",
-      "proposed_cost": "C2",
-      "theatre": "E1",
-      "actor": "India",
-      "service_lead": "None",
-      "supporting_services": [],
-      "gap_or_flag": null,
-      "wording_change": false,
-      "promise_ref": null,
-      "chain": null,
-      "port_visit": null,
-      "startup": null,
-      "document_mentioned": "Coastal Cargo Promotion Scheme",
-      "denominator_only": false
-    },
-    {
       "post_id": "2118705208163545571",
       "url": "https://x.com/indiannavy/status/2118705208163545571",
       "handle": "indiannavy",
@@ -277,47 +241,6 @@
         "activity": "arrival and ceremonial reception",
         "firsts": null,
         "partner_presence": "JMSDF; US 7th Fleet and Australian Navy mentioned"
-      },
-      "startup": null,
-      "document_mentioned": null,
-      "denominator_only": false
-    },
-    {
-      "post_id": "2118283130151043326",
-      "url": "https://x.com/PIB_India/status/2118283130151043326",
-      "handle": "PIB_India",
-      "posted_at": "2026-11-05T10:03:48.000Z",
-      "text": "▶️ Indian Navy’s indigenous Guided Missile Stealth Frigate, #INSSahyadri, of the Eastern Fleet, arrived at Yokosuka Naval Base, Japan to participate in the multilateral naval exercise MALABAR 2026\n\n▶️ #MALABAR2026 brings together the navies of India, Japan, the United States and Australia, providing an opportunity for participating maritime forces to enhance operational coordination, strengthen interoperability and exchange professional expertise through a series of engagements in harbour and at sea\n\nRead here for more details: https://t.co/UWIZxhXEgE \n\n@indiannavy @SpokespersonMoD",
-      "quoted_text": null,
-      "thread_text": [],
-      "event_date": null,
-      "summary": "PIB reported that INS Sahyadri of the Eastern Fleet arrived at Yokosuka for MALABAR 2026 with Japan, the United States and Australia.",
-      "pillars": [
-        "P1",
-        "P6"
-      ],
-      "proposed_layer": "L2",
-      "proposed_cost": "C1",
-      "theatre": "E4",
-      "actor": "Japan",
-      "service_lead": "Navy",
-      "supporting_services": [],
-      "gap_or_flag": "port_visit_cadence",
-      "wording_change": false,
-      "promise_ref": null,
-      "chain": null,
-      "port_visit": {
-        "date_in": null,
-        "date_out": null,
-        "ship": "INS Sahyadri",
-        "ship_class": "Guided Missile Stealth Frigate",
-        "parent_command": "Eastern Fleet",
-        "host_port": "Yokosuka",
-        "country": "Japan",
-        "grouping": "MALABAR 2026",
-        "activity": "harbour and at-sea engagements",
-        "firsts": null,
-        "partner_presence": "Japan, United States and Australia"
       },
       "startup": null,
       "document_mentioned": null,
@@ -420,46 +343,6 @@
       "promise_ref": null,
       "chain": null,
       "port_visit": null,
-      "startup": null,
-      "document_mentioned": null,
-      "denominator_only": false
-    },
-    {
-      "post_id": "2117557763148800086",
-      "url": "https://x.com/PIB_India/status/2117557763148800086",
-      "handle": "PIB_India",
-      "posted_at": "2026-11-03T10:01:27.000Z",
-      "text": "INS Sahyadri concludes India–Republic of Korea Navy Bilateral Exercise at Busan\n\n💠The engagement strengthened maritime cooperation and enhanced interoperability and mutual understanding between the two navies.\n\n💠The harbour phase facilitated meaningful engagement between personnel of the Indian Navy and the Republic of Korea Navy through professional discussions, cross-deck visits, operational briefings and Subject Matter Expert Exchanges.\n\n💠The sea phase translated these professional interactions into practical operational engagements, with #INSSahyadri and ROKS Munmu the Great undertaking coordinated navigation, helo operations and joint maritime manoeuvres.\n\nClick here for detailed information: https://t.co/xPf7aM0xRh",
-      "quoted_text": null,
-      "thread_text": [],
-      "event_date": null,
-      "summary": "INS Sahyadri concluded a bilateral exercise with the Republic of Korea Navy at Busan, including harbour exchanges and a sea phase with ROKS Munmu the Great.",
-      "pillars": [
-        "P6"
-      ],
-      "proposed_layer": "L2",
-      "proposed_cost": "C1",
-      "theatre": "E4",
-      "actor": "South Korea",
-      "service_lead": "Navy",
-      "supporting_services": [],
-      "gap_or_flag": "partner_layer",
-      "wording_change": false,
-      "promise_ref": null,
-      "chain": null,
-      "port_visit": {
-        "date_in": null,
-        "date_out": null,
-        "ship": "INS Sahyadri",
-        "ship_class": null,
-        "parent_command": null,
-        "host_port": "Busan",
-        "country": "South Korea",
-        "grouping": "India–RoK Navy Bilateral Exercise",
-        "activity": "harbour phase and sea phase",
-        "firsts": null,
-        "partner_presence": "ROKS Munmu the Great"
-      },
       "startup": null,
       "document_mentioned": null,
       "denominator_only": false
@@ -645,7 +528,7 @@
     },
     {
       "vital_sign": "V7",
-      "note": "A 12% coastal/waterway freight target by 2047 was stated; no current east-coast port throughput share."
+      "note": "No post gave east-coast port throughput share. (A 12% coastal/waterway freight target previously recorded was only in a PIB post, now excluded.)"
     },
     {
       "vital_sign": "V8",
