@@ -1,0 +1,1243 @@
+{
+  "window_start": "2026-11-15",
+  "window_end": "2026-11-21",
+  "mode": "backfill",
+  "search_start_time": "2026-11-14T18:30:00Z",
+  "search_end_time": "2026-11-21T18:30:00Z",
+  "note": "PIB_India was not queried, per owner standing rule. Keyword queries are stated without from:PIB_India. P2 includes a follow-up #IFCIOR / @IFC_IOR query because the IFC-IOR keyword missed those tokens. Schema forbids a triage log inside the run file. The first SpokespersonMoD search for IST 18–21 Nov returned 25 posts by recency and missed earlier 18 Nov posts; it was replaced by separate searches for 18 Nov, 19 Nov, and 20–21 Nov, all under the cap. No query in the final set hit the 25-post cap.",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (commissioning OR commissioned OR homeport OR deployment OR \"port visit\" OR Vikrant OR \"eastern naval\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (IMAC OR IFC-IOR OR \"IFC IOR\" OR \"coastal radar\" OR \"patrol vessel\" OR \"patrol boat\")",
+        "(from:indiannavy OR from:SpokespersonMoD) (#IFCIOR OR @IFC_IOR OR IFCIOR OR \"IFC-IOR\" OR \"IFC IOR\")"
+      ],
+      "posts_returned": 1,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2122325716994081019",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122325716994081019",
+          "posted_at": "2026-11-16T13:47:36.000Z",
+          "decision": "dropped",
+          "reason": "C1 IFC-IOR/INMARCO industry event; no listed-partner flag."
+        }
+      ]
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (yard OR shipyard OR engine OR propulsion OR steel OR dock OR keel OR launched)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"Campbell Bay\" OR Galathea OR transshipment OR transhipment OR Paradip OR \"Vizag port\" OR \"Chennai port\" OR \"eastern port\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"inland waterway\" OR \"inland waterways\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD OR from:MEAIndia) (Japan OR UNICORN OR Korea OR BIMSTEC OR ASEAN)"
+      ],
+      "posts_returned": 22,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2123769711435645404",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123769711435645404",
+          "posted_at": "2026-11-20T13:25:31.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2123674805660766696",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123674805660766696",
+          "posted_at": "2026-11-20T07:08:24.000Z",
+          "decision": "kept",
+          "reason": "Kept: India at the Expanded ASEAN Maritime Forum in Manila; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2123428394046222774",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123428394046222774",
+          "posted_at": "2026-11-19T14:49:15.000Z",
+          "decision": "kept",
+          "reason": "Kept: RM–Japan defence bilateral in Tokyo; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2123409689270743155",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123409689270743155",
+          "posted_at": "2026-11-19T13:34:55.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2123356253460238657",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123356253460238657",
+          "posted_at": "2026-11-19T10:02:35.000Z",
+          "decision": "kept",
+          "reason": "Kept: 4th India-Japan 2+2 Ministerial Dialogue in Tokyo; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2123353333683638471",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123353333683638471",
+          "posted_at": "2026-11-19T09:50:59.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122994024860754007",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122994024860754007",
+          "posted_at": "2026-11-18T10:03:13.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122984398727643603",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122984398727643603",
+          "posted_at": "2026-11-18T09:24:58.000Z",
+          "decision": "kept",
+          "reason": "Kept: RM and Japan defence minister toured JMSDF Yokosuka and JS Natori; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2122980045073609193",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122980045073609193",
+          "posted_at": "2026-11-18T09:07:40.000Z",
+          "decision": "dropped",
+          "reason": "C1 Brussels Schuman courtesy with Japan State Minister; not a maritime keep."
+        },
+        {
+          "post_id": "2122979736720929127",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122979736720929127",
+          "posted_at": "2026-11-18T09:06:26.000Z",
+          "decision": "dropped",
+          "reason": "C1 Brussels Schuman courtesy with Japan State Minister; not a maritime keep."
+        },
+        {
+          "post_id": "2122978096307699911",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122978096307699911",
+          "posted_at": "2026-11-18T08:59:55.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122957853501882836",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122957853501882836",
+          "posted_at": "2026-11-18T07:39:29.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122920827238936764",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122920827238936764",
+          "posted_at": "2026-11-18T05:12:21.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122700700144849032",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122700700144849032",
+          "posted_at": "2026-11-17T14:37:39.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122685535131197591",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122685535131197591",
+          "posted_at": "2026-11-17T13:37:23.000Z",
+          "decision": "dropped",
+          "reason": "C1 schedule notice for the India-Japan 2+2; later posts already kept."
+        },
+        {
+          "post_id": "2122664482417852773",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122664482417852773",
+          "posted_at": "2026-11-17T12:13:44.000Z",
+          "decision": "kept",
+          "reason": "Kept: 5th BIMSTEC Expert Group on Maritime Security Cooperation; L2 C1 E3 partner_layer."
+        },
+        {
+          "post_id": "2122661625035620722",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122661625035620722",
+          "posted_at": "2026-11-17T12:02:23.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122643639243563221",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122643639243563221",
+          "posted_at": "2026-11-17T10:50:55.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122643588853194993",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122643588853194993",
+          "posted_at": "2026-11-17T10:50:43.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122643542250238276",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122643542250238276",
+          "posted_at": "2026-11-17T10:50:31.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122635496132424155",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122635496132424155",
+          "posted_at": "2026-11-17T10:18:33.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122626751281111171",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122626751281111171",
+          "posted_at": "2026-11-17T09:43:48.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        }
+      ]
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (\"North East\" OR Northeast OR \"freight corridor\" OR semiconductor OR \"defence plant\" OR \"defense plant\")"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (submarine OR cable OR UUV OR underwater OR \"repair ship\")"
+      ],
+      "posts_returned": 1,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2123766229362229317",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2123766229362229317",
+          "posted_at": "2026-11-20T13:11:41.000Z",
+          "decision": "kept",
+          "reason": "Kept: DSC A21 delivered at Naval Dockyard, Mumbai; L1 C3 W."
+        }
+      ]
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(from:indiannavy OR from:SpokespersonMoD) (western OR Mumbai OR Karwar OR \"Arabian Sea\" OR \"Western Naval\") (commissioning OR homeport OR deployment OR \"port visit\" OR yard OR shipyard OR submarine OR port)"
+      ],
+      "posts_returned": 0,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": []
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "from:SpokespersonMoD (Army OR \"Air Force\" OR IAF) (approval OR DAC OR exercise OR manoeuvre OR maneuver OR cleared)"
+      ],
+      "posts_returned": 1,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2123747875746431057",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123747875746431057",
+          "posted_at": "2026-11-20T11:58:45.000Z",
+          "decision": "kept",
+          "reason": "Kept: Air Force HADR Exercise Sahayata Setu at Jamnagar; L1 C1 W denominator_only."
+        }
+      ]
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy (IST 2026-11-15 to 2026-11-17)",
+        "from:indiannavy (IST 2026-11-18 to 2026-11-21)"
+      ],
+      "posts_returned": 14,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2124123727285846185",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2124123727285846185",
+          "posted_at": "2026-11-21T12:52:15.000Z",
+          "decision": "dropped",
+          "reason": "Naval Education Society conference at Sri Vijaya Puram; school administration, not a maritime keep."
+        },
+        {
+          "post_id": "2124082095354003552",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2124082095354003552",
+          "posted_at": "2026-11-21T10:06:49.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2123793291229704552",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2123793291229704552",
+          "posted_at": "2026-11-20T14:59:13.000Z",
+          "decision": "dropped",
+          "reason": "C1 IFC-IOR weekly bulletin; no ILO or listed-partner flag."
+        },
+        {
+          "post_id": "2123766229362229317",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2123766229362229317",
+          "posted_at": "2026-11-20T13:11:41.000Z",
+          "decision": "kept",
+          "reason": "Kept: DSC A21 delivered at Naval Dockyard, Mumbai; L1 C3 W."
+        },
+        {
+          "post_id": "2122902606444196155",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122902606444196155",
+          "posted_at": "2026-11-18T03:59:57.000Z",
+          "decision": "dropped",
+          "reason": "C1 commemorative 50th anniversary of INAS 312; no keep criterion."
+        },
+        {
+          "post_id": "2122886461565571089",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122886461565571089",
+          "posted_at": "2026-11-18T02:55:48.000Z",
+          "decision": "dropped",
+          "reason": "C1 Canada engagement; Canada is not a listed P6 partner."
+        },
+        {
+          "post_id": "2122536772773216269",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122536772773216269",
+          "posted_at": "2026-11-17T03:46:16.000Z",
+          "decision": "kept",
+          "reason": "Kept: INS Sahyadri in JAIMEX 26 with JS Ise; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2122342687391269299",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122342687391269299",
+          "posted_at": "2026-11-16T14:55:02.000Z",
+          "decision": "dropped",
+          "reason": "C1 Navy ceremonial or courtesy item; no keep criterion."
+        },
+        {
+          "post_id": "2122340128547119267",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122340128547119267",
+          "posted_at": "2026-11-16T14:44:52.000Z",
+          "decision": "kept",
+          "reason": "Kept: sea phase of 8th IMNEX 26 concluded with INS Rana and INS Sumedha; L2 C1 E3 asean_at_sea."
+        },
+        {
+          "post_id": "2122325716994081019",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122325716994081019",
+          "posted_at": "2026-11-16T13:47:36.000Z",
+          "decision": "dropped",
+          "reason": "C1 IFC-IOR/INMARCO industry event; no listed-partner flag."
+        },
+        {
+          "post_id": "2122273227628327084",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122273227628327084",
+          "posted_at": "2026-11-16T10:19:02.000Z",
+          "decision": "dropped",
+          "reason": "C1 Navy ceremonial or courtesy item; no keep criterion."
+        },
+        {
+          "post_id": "2122001417959510243",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2122001417959510243",
+          "posted_at": "2026-11-15T16:18:57.000Z",
+          "decision": "dropped",
+          "reason": "C1 Navy ceremonial or courtesy item; no keep criterion."
+        },
+        {
+          "post_id": "2121954017400271229",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2121954017400271229",
+          "posted_at": "2026-11-15T13:10:36.000Z",
+          "decision": "dropped",
+          "reason": "Sports or cultural programming; not eastern maritime."
+        },
+        {
+          "post_id": "2121941791666589892",
+          "handle": "indiannavy",
+          "url": "https://x.com/indiannavy/status/2121941791666589892",
+          "posted_at": "2026-11-15T12:22:01.000Z",
+          "decision": "kept",
+          "reason": "Kept: harbour phase of 8th IMNEX 26 culminated at Visakhapatnam; L2 C1 E1 partner_layer."
+        }
+      ]
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD (IST 2026-11-15 to 2026-11-17)",
+        "from:SpokespersonMoD (IST 2026-11-18)",
+        "from:SpokespersonMoD (IST 2026-11-19)",
+        "from:SpokespersonMoD (IST 2026-11-20 to 2026-11-21)"
+      ],
+      "posts_returned": 31,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2123787727254741015",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123787727254741015",
+          "posted_at": "2026-11-20T14:37:06.000Z",
+          "decision": "dropped",
+          "reason": "Additional coverage of Sahayata Setu; denominator already recorded in 2123747875746431057."
+        },
+        {
+          "post_id": "2123747875746431057",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123747875746431057",
+          "posted_at": "2026-11-20T11:58:45.000Z",
+          "decision": "kept",
+          "reason": "Kept: Air Force HADR Exercise Sahayata Setu at Jamnagar; L1 C1 W denominator_only."
+        },
+        {
+          "post_id": "2123743931628396699",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123743931628396699",
+          "posted_at": "2026-11-20T11:43:05.000Z",
+          "decision": "dropped",
+          "reason": "Additional coverage of Sahayata Setu; denominator already recorded in 2123747875746431057."
+        },
+        {
+          "post_id": "2123620011235512674",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123620011235512674",
+          "posted_at": "2026-11-20T03:30:40.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123428394046222774",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123428394046222774",
+          "posted_at": "2026-11-19T14:49:15.000Z",
+          "decision": "kept",
+          "reason": "Kept: RM–Japan defence bilateral in Tokyo; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2123392258808684606",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123392258808684606",
+          "posted_at": "2026-11-19T12:25:39.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123387639181304194",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123387639181304194",
+          "posted_at": "2026-11-19T12:07:18.000Z",
+          "decision": "dropped",
+          "reason": "Additional coverage of Sahayata Setu; denominator already recorded in 2123747875746431057."
+        },
+        {
+          "post_id": "2123367821086449902",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123367821086449902",
+          "posted_at": "2026-11-19T10:48:33.000Z",
+          "decision": "dropped",
+          "reason": "Aero India / air show; not eastern maritime."
+        },
+        {
+          "post_id": "2123356253460238657",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123356253460238657",
+          "posted_at": "2026-11-19T10:02:35.000Z",
+          "decision": "kept",
+          "reason": "Kept: 4th India-Japan 2+2 Ministerial Dialogue in Tokyo; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2123332572394799433",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123332572394799433",
+          "posted_at": "2026-11-19T08:28:29.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123330793359728650",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123330793359728650",
+          "posted_at": "2026-11-19T08:21:25.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123230454694432883",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123230454694432883",
+          "posted_at": "2026-11-19T01:42:42.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123229873527550423",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123229873527550423",
+          "posted_at": "2026-11-19T01:40:24.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123050460156473582",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123050460156473582",
+          "posted_at": "2026-11-18T13:47:28.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123046780774601170",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123046780774601170",
+          "posted_at": "2026-11-18T13:32:51.000Z",
+          "decision": "dropped",
+          "reason": "West Asia / Israel IAI contract; not eastern maritime."
+        },
+        {
+          "post_id": "2123021119624224838",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2123021119624224838",
+          "posted_at": "2026-11-18T11:50:53.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2122985628367470968",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122985628367470968",
+          "posted_at": "2026-11-18T09:29:51.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122984398727643603",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122984398727643603",
+          "posted_at": "2026-11-18T09:24:58.000Z",
+          "decision": "kept",
+          "reason": "Kept: RM and Japan defence minister toured JMSDF Yokosuka and JS Natori; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2122981629815853355",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122981629815853355",
+          "posted_at": "2026-11-18T09:13:58.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2122980045073609193",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122980045073609193",
+          "posted_at": "2026-11-18T09:07:40.000Z",
+          "decision": "dropped",
+          "reason": "C1 Brussels Schuman courtesy with Japan State Minister; not a maritime keep."
+        },
+        {
+          "post_id": "2122979736720929127",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122979736720929127",
+          "posted_at": "2026-11-18T09:06:26.000Z",
+          "decision": "dropped",
+          "reason": "C1 Brussels Schuman courtesy with Japan State Minister; not a maritime keep."
+        },
+        {
+          "post_id": "2122978096307699911",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122978096307699911",
+          "posted_at": "2026-11-18T08:59:55.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122954770440925694",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122954770440925694",
+          "posted_at": "2026-11-18T07:27:14.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2122907158698405928",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122907158698405928",
+          "posted_at": "2026-11-18T04:18:02.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        },
+        {
+          "post_id": "2122906604890960086",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122906604890960086",
+          "posted_at": "2026-11-18T04:15:50.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2122881504695210102",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122881504695210102",
+          "posted_at": "2026-11-18T02:36:06.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2122685535131197591",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122685535131197591",
+          "posted_at": "2026-11-17T13:37:23.000Z",
+          "decision": "dropped",
+          "reason": "C1 schedule notice for the India-Japan 2+2; later posts already kept."
+        },
+        {
+          "post_id": "2122598981037691124",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2122598981037691124",
+          "posted_at": "2026-11-17T07:53:27.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2121992490073161759",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2121992490073161759",
+          "posted_at": "2026-11-15T15:43:29.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2121986914270204152",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2121986914270204152",
+          "posted_at": "2026-11-15T15:21:19.000Z",
+          "decision": "dropped",
+          "reason": "Ceremonial, commemorative, or academy event; not an eastern maritime keep."
+        },
+        {
+          "post_id": "2121858618752639480",
+          "handle": "SpokespersonMoD",
+          "url": "https://x.com/SpokespersonMoD/status/2121858618752639480",
+          "posted_at": "2026-11-15T06:51:31.000Z",
+          "decision": "dropped",
+          "reason": "C1 MoD courtesy, ceremonial, or non-eastern item; no keep criterion."
+        }
+      ]
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia (IST 2026-11-15 to 2026-11-16)",
+        "from:MEAIndia (IST 2026-11-17 to 2026-11-18)",
+        "from:MEAIndia (IST 2026-11-19 to 2026-11-20)",
+        "from:MEAIndia (IST 2026-11-21)"
+      ],
+      "posts_returned": 66,
+      "capped": false,
+      "pib_excluded": 0,
+      "posts": [
+        {
+          "post_id": "2124131564506480824",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2124131564506480824",
+          "posted_at": "2026-11-21T13:23:24.000Z",
+          "decision": "dropped",
+          "reason": "Africa courtesy or event; not eastern maritime."
+        },
+        {
+          "post_id": "2124131545640534241",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2124131545640534241",
+          "posted_at": "2026-11-21T13:23:19.000Z",
+          "decision": "dropped",
+          "reason": "Africa courtesy or event; not eastern maritime."
+        },
+        {
+          "post_id": "2124131511138156761",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2124131511138156761",
+          "posted_at": "2026-11-21T13:23:11.000Z",
+          "decision": "dropped",
+          "reason": "Africa courtesy or event; not eastern maritime."
+        },
+        {
+          "post_id": "2124078109976822114",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2124078109976822114",
+          "posted_at": "2026-11-21T09:50:59.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2124043599180628328",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2124043599180628328",
+          "posted_at": "2026-11-21T07:33:51.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2124001291609555379",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2124001291609555379",
+          "posted_at": "2026-11-21T04:45:44.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123839364304343271",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123839364304343271",
+          "posted_at": "2026-11-20T18:02:18.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123786824942514472",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123786824942514472",
+          "posted_at": "2026-11-20T14:33:31.000Z",
+          "decision": "dropped",
+          "reason": "Diaspora, cultural, or greeting post; not eastern maritime."
+        },
+        {
+          "post_id": "2123786665135067608",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123786665135067608",
+          "posted_at": "2026-11-20T14:32:53.000Z",
+          "decision": "dropped",
+          "reason": "Diaspora, cultural, or greeting post; not eastern maritime."
+        },
+        {
+          "post_id": "2123778910051824125",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123778910051824125",
+          "posted_at": "2026-11-20T14:02:04.000Z",
+          "decision": "dropped",
+          "reason": "Diaspora, cultural, or greeting post; not eastern maritime."
+        },
+        {
+          "post_id": "2123773210374426976",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123773210374426976",
+          "posted_at": "2026-11-20T13:39:25.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123772454367556094",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123772454367556094",
+          "posted_at": "2026-11-20T13:36:25.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123769711435645404",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123769711435645404",
+          "posted_at": "2026-11-20T13:25:31.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2123766438611812416",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123766438611812416",
+          "posted_at": "2026-11-20T13:12:31.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123726989060354421",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123726989060354421",
+          "posted_at": "2026-11-20T10:35:45.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123677207939944746",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123677207939944746",
+          "posted_at": "2026-11-20T07:17:57.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123674805660766696",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123674805660766696",
+          "posted_at": "2026-11-20T07:08:24.000Z",
+          "decision": "kept",
+          "reason": "Kept: India at the Expanded ASEAN Maritime Forum in Manila; L2 C1 E4 partner_layer."
+        },
+        {
+          "post_id": "2123655372967944510",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123655372967944510",
+          "posted_at": "2026-11-20T05:51:11.000Z",
+          "decision": "dropped",
+          "reason": "Africa courtesy or event; not eastern maritime."
+        },
+        {
+          "post_id": "2123583750676344879",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123583750676344879",
+          "posted_at": "2026-11-20T01:06:35.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123409689270743155",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123409689270743155",
+          "posted_at": "2026-11-19T13:34:55.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2123392227800170736",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123392227800170736",
+          "posted_at": "2026-11-19T12:25:32.000Z",
+          "decision": "dropped",
+          "reason": "Europe / third-country courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123353333683638471",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123353333683638471",
+          "posted_at": "2026-11-19T09:50:59.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2123352405035389377",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123352405035389377",
+          "posted_at": "2026-11-19T09:47:17.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123351820647190862",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123351820647190862",
+          "posted_at": "2026-11-19T09:44:58.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123329989655609578",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123329989655609578",
+          "posted_at": "2026-11-19T08:18:13.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123255431703449784",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123255431703449784",
+          "posted_at": "2026-11-19T03:21:57.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123254313330020772",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123254313330020772",
+          "posted_at": "2026-11-19T03:17:31.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123085383189832157",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123085383189832157",
+          "posted_at": "2026-11-18T16:06:15.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123082921296957816",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123082921296957816",
+          "posted_at": "2026-11-18T15:56:28.000Z",
+          "decision": "dropped",
+          "reason": "Nepal state visit or courtesy; not eastern maritime."
+        },
+        {
+          "post_id": "2123048347384820164",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123048347384820164",
+          "posted_at": "2026-11-18T13:39:05.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123035544112529915",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123035544112529915",
+          "posted_at": "2026-11-18T12:48:12.000Z",
+          "decision": "dropped",
+          "reason": "Non-maritime bilateral or domestic item."
+        },
+        {
+          "post_id": "2123028838901035396",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123028838901035396",
+          "posted_at": "2026-11-18T12:21:33.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2123015755495350356",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123015755495350356",
+          "posted_at": "2026-11-18T11:29:34.000Z",
+          "decision": "dropped",
+          "reason": "West Asia / Africa-adjacent courtesy or event; not eastern maritime."
+        },
+        {
+          "post_id": "2123008356864725196",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2123008356864725196",
+          "posted_at": "2026-11-18T11:00:10.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122994024860754007",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122994024860754007",
+          "posted_at": "2026-11-18T10:03:13.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122957853501882836",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122957853501882836",
+          "posted_at": "2026-11-18T07:39:29.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122947498914582725",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122947498914582725",
+          "posted_at": "2026-11-18T06:58:20.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122946647554662903",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122946647554662903",
+          "posted_at": "2026-11-18T06:54:57.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122920827238936764",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122920827238936764",
+          "posted_at": "2026-11-18T05:12:21.000Z",
+          "decision": "dropped",
+          "reason": "Japan-visit ancillary or courtesy already covered by the 2+2, bilateral, and JMSDF tour; C1 no extra keep criterion."
+        },
+        {
+          "post_id": "2122906141424599513",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122906141424599513",
+          "posted_at": "2026-11-18T04:14:00.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122906124634722520",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122906124634722520",
+          "posted_at": "2026-11-18T04:13:56.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122739546056282536",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122739546056282536",
+          "posted_at": "2026-11-17T17:12:01.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122739385380778338",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122739385380778338",
+          "posted_at": "2026-11-17T17:11:22.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122735283766763718",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122735283766763718",
+          "posted_at": "2026-11-17T16:55:04.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122700700144849032",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122700700144849032",
+          "posted_at": "2026-11-17T14:37:39.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122698126524026926",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122698126524026926",
+          "posted_at": "2026-11-17T14:27:25.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122348428407845019",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122348428407845019",
+          "posted_at": "2026-11-16T15:17:51.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122348409197867434",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122348409197867434",
+          "posted_at": "2026-11-16T15:17:46.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122348387811098718",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122348387811098718",
+          "posted_at": "2026-11-16T15:17:41.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122348292143296890",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122348292143296890",
+          "posted_at": "2026-11-16T15:17:18.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122348279229009928",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122348279229009928",
+          "posted_at": "2026-11-16T15:17:15.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122348267220738188",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122348267220738188",
+          "posted_at": "2026-11-16T15:17:12.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122337652376781141",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122337652376781141",
+          "posted_at": "2026-11-16T14:35:02.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122331591305543873",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122331591305543873",
+          "posted_at": "2026-11-16T14:10:57.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122328794728218882",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122328794728218882",
+          "posted_at": "2026-11-16T13:59:50.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122260567725576695",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122260567725576695",
+          "posted_at": "2026-11-16T09:28:43.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122176900173054129",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122176900173054129",
+          "posted_at": "2026-11-16T03:56:15.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122172921145872672",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122172921145872672",
+          "posted_at": "2026-11-16T03:40:27.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122165493054513519",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122165493054513519",
+          "posted_at": "2026-11-16T03:10:56.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122163483248828552",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122163483248828552",
+          "posted_at": "2026-11-16T03:02:56.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122156126016061814",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122156126016061814",
+          "posted_at": "2026-11-16T02:33:42.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122155898575741037",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122155898575741037",
+          "posted_at": "2026-11-16T02:32:48.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2122027723162067007",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2122027723162067007",
+          "posted_at": "2026-11-15T18:03:29.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2121975577716683104",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2121975577716683104",
+          "posted_at": "2026-11-15T14:36:16.000Z",
+          "decision": "dropped",
+          "reason": "MEA courtesy, bilateral, or non-maritime item; not eastern maritime."
+        },
+        {
+          "post_id": "2121933007078429065",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2121933007078429065",
+          "posted_at": "2026-11-15T11:47:07.000Z",
+          "decision": "dropped",
+          "reason": "Africa courtesy or event; not eastern maritime."
+        },
+        {
+          "post_id": "2121893493190828201",
+          "handle": "MEAIndia",
+          "url": "https://x.com/MEAIndia/status/2121893493190828201",
+          "posted_at": "2026-11-15T09:10:06.000Z",
+          "decision": "dropped",
+          "reason": "Africa courtesy or event; not eastern maritime."
+        }
+      ]
+    }
+  ]
+}
