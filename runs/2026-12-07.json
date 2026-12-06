@@ -1,0 +1,388 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "daily",
+ "window_start": "2026-12-06",
+ "window_end": "2026-12-07",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 1,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-12-05T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 4,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-05T18:30:00Z]",
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-05T18:30:00Z end 2026-12-05T19:44:27.000Z]"
+   ],
+   "posts_returned": 25,
+   "capped": true
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-05T18:30:00Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-05T18:30:00Z end 2026-12-06T12:24:26.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-05T18:30:00Z]",
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-05T18:30:00Z end 2026-12-06T03:29:08.000Z]"
+   ],
+   "posts_returned": 27,
+   "capped": true
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-05T18:30:00Z]",
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-05T18:30:00Z end 2026-12-06T03:08:10.000Z]"
+   ],
+   "posts_returned": 27,
+   "capped": true
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 3,
+   "capped": false
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR \"SSN\") (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 19,
+   "capped": false
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-05T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 24,
+   "capped": false
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 6,
+   "capped": false
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 1,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-12-05T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2129530373604553047",
+   "url": "https://x.com/indiannavy/status/2129530373604553047",
+   "handle": "indiannavy",
+   "posted_at": "2026-12-06T10:56:20.000Z",
+   "text": "Augmenting Diving Operations capabilities, DSC A21, 𝘁𝗵𝗲 𝘀𝗲𝗰𝗼𝗻𝗱 𝗶𝗻𝗱𝗶𝗴𝗲𝗻𝗼𝘂𝘀𝗹𝘆 𝗯𝘂𝗶𝗹𝘁 𝗗𝗶𝘃𝗶𝗻𝗴 𝗦𝘂𝗽𝗽𝗼𝗿𝘁 𝗖𝗿𝗮𝗳𝘁, is all set to join the #IndianNavy.\n\nThe ship's crest marked by a Sea Horse symbolises agility, protection, precision and mastery of the underwater realm.\n\nIts proud motto “उर्मिणाम् अधः, कर्तव्यस्य परः” (𝗕𝗲𝗻𝗲𝗮𝘁𝗵 𝘁𝗵𝗲 𝘄𝗮𝘃𝗲𝘀, 𝗕𝗲𝘆𝗼𝗻𝗱 𝘁𝗵𝗲 𝗺𝗶𝘀𝘀𝗶𝗼𝗻) captures the spirit of the Diving Support Craft and her crew's resolve to face the depths fearlessly, support divers in challenging underwater missions, and uphold the Navy's commitment to securing and mastering the underwater domain with skill, courage, and unity.\n\n@IN_WNC",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The Navy said Diving Support Craft DSC A21, the second indigenously built DSC, is set to join the fleet; the post tags Western Naval Command.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129390366554198473",
+   "url": "https://x.com/c_aashish/status/2129390366554198473",
+   "handle": "c_aashish",
+   "posted_at": "2026-12-06T01:40:00.000Z",
+   "text": "US naval vessel completes voyage repairs at L&amp;T’s Kattupalli shipyard near Chennai\n\nhttps://t.co/0fa3w2d30o",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "A US naval vessel completed voyage repairs at L&T's Kattupalli shipyard near Chennai.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "actor": "US Navy",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129595914486755505",
+   "url": "https://x.com/IndianDefenceT/status/2129595914486755505",
+   "handle": "IndianDefenceT",
+   "posted_at": "2026-12-06T15:16:46.000Z",
+   "text": "The Centre has approved ₹14,700 crore (approximately $1.5 billion) for the development of infrastructure on Great Nicobar Island, marking a major step towards strengthening connectivity and boosting strategic infrastructure in the region.\n\n#GreatNicobarIsland #InfrastructureDevelopment #MakeInIndia #AndamanAndNicobar #IndiaDevelopment",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The post reports Centre approval of Rs 14,700 crore for infrastructure on Great Nicobar Island, framed as connectivity and strategic infrastructure.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E2",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "great_nicobar_dual_use",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129589698985418902",
+   "url": "https://x.com/InstituteSOSCI/status/2129589698985418902",
+   "handle": "InstituteSOSCI",
+   "posted_at": "2026-12-06T14:52:04.000Z",
+   "text": "Adani signed a concession to modernise two berths at India's Paradip port, designed to add 18m tonnes of annual dry bulk capacity. https://t.co/dQnes815VK",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Adani signed a concession to modernise two berths at Paradip port, adding a reported 18m tonnes of annual dry bulk capacity.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129566642221003254",
+   "url": "https://x.com/NJ_Sa_Thee_Sh/status/2129566642221003254",
+   "handle": "NJ_Sa_Thee_Sh",
+   "posted_at": "2026-12-06T13:20:27.000Z",
+   "text": "Cabinet approves development of the Second Container Terminal at Kamarajar Port Limited under PPP Mode\n\nhttps://t.co/faSegkIhMh\n\nvia NaMo App https://t.co/QUtzMo80Xw",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The Cabinet approved a Second Container Terminal at Kamarajar Port under PPP mode.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129552399161299296",
+   "url": "https://x.com/NetramDefence/status/2129552399161299296",
+   "handle": "NetramDefence",
+   "posted_at": "2026-12-06T12:23:51.000Z",
+   "text": "PHILIPPINES AMBASSADOR CONFIRMS INDIA HAS OFFERED THE TEJAS AND THE AKASH\n• Josel Francisco Ignacio, the Philippine ambassador to India, confirmed the offers in an interview published on 4 December 2026\n• Ignacio: \"To support the BrahMos ecosystem, you need systems like Akash to defend those batteries and positions\"\n• No purchase agreement for either the Tejas or the Akash has been announced, and Manila has confirmed no decision\n• The Philippines was BrahMos's first export customer, signing in January 2022 for three coastal defence batteries worth about $375 million\n• A follow-on BrahMos order is under discussion. Reuters reported in November that it could cover about five more batteries and close to 60 missiles, at $700 to $800 million. It is not yet a binding contract\n• The sixth India-Philippines Joint Defence Cooperation Committee met in New Delhi on 30 November 2026\n• The Ministry of Defence said the meeting covered joint research, co-development and co-production\n• Ignacio also said Land Bank of the Philippines is looking at piloting a UPI project\n@DefenceMinIndia @SpokespersonMoD @MEAIndia @HQ_IDS_India\n#Philippines #Tejas #Akash #BrahMos #DefenceExports #AatmanirbharBharat",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The Philippine ambassador confirmed India's offer of Tejas and Akash to protect BrahMos coastal batteries; no purchase agreement announced; a follow-on BrahMos order is under discussion.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "asean_at_sea",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129451244863344783",
+   "url": "https://x.com/LuharQA/status/2129451244863344783",
+   "handle": "LuharQA",
+   "posted_at": "2026-12-06T05:41:54.000Z",
+   "text": "🇮🇳 INDIA'S NUCLEAR SUB YARD IS BUSY: 2 S5 SSBNs BUILDING, FIRST SSN HULL REPORTEDLY STARTED\n\n⚠️ VERIFICATION STATUS: S5 construction is widely reported. The start of the first Project-77 SSN hull is reported by one source, citing the Navy chief's briefing. No official MoD or Navy release yet.\n\n📌 WHAT: Two next-gen S5 nuclear ballistic missile subs (SSBNs) are under construction. Construction of the first Project-77 nuclear attack sub (SSN) hull has reportedly begun\n🏢 WHO: Ship Building Centre (SBC), Visakhapatnam, under the Navy's ATV programme\n📅 WHEN: Reported after the Navy chief's pre-Navy Day briefing, 2 Dec 2026\n\n🎯 WHAT IS THIS?\nIndia builds two kinds of nuclear submarines:\n• SSBN: hides at sea carrying nuclear missiles. It's India's second-strike deterrent\n• SSN: a nuclear-powered \"hunter-killer\" that tracks enemy subs and ships with torpedoes and cruise missiles\nIndia has built SSBNs before (the Arihant class). An Indian-designed SSN would be a first.\n\n⚙️ TECH SPECS (reported, not official)\n• S5 SSBN: about 13,500 t, roughly twice the Arihant class, with up to 12 long-range missiles\n• Project-77 SSN: 6 planned, 2 cleared by the CCS in Oct 2024 at about ₹40,000 cr\n• P-77 size: reports range from 6,000+ t to about 10,000 t\n• Reactor power, speed and depth: not published\n\n🔧 HOW IT WORKS\nHull sections are fabricated (L&T at Hazira has built hulls before), then joined and fitted out inside SBC's covered halls in Vizag. The reactor is integrated, and the boat is launched for harbour and sea trials.\n\n⚛️ WORKING PRINCIPLE\nA small nuclear reactor heats water into steam that drives a turbine and the propeller. It needs no air, so the sub can stay submerged for months, limited only by food and crew. That's the big edge over diesel subs, which must surface or snorkel.\n\n✅ PROS\n• SSNs give the Navy long-range, fast, hidden hunters\n• Bigger S5 boats strengthen the sea leg of India's nuclear triad\n• Built in India, keeping secret technology at home\n\n❌ CONS\n• Very expensive and slow. The Arihant took years from laying down to commissioning\n• Reactor and quieting technology are among the hardest to master\n• Very little official information is released\n\n🇮🇳 WHY IT MATTERS FOR INDIA\nChina's navy is growing fast and already operates many nuclear subs. India has no SSN in service right now. An Indian SSN line would close that gap without depending on leases from abroad.\n\n🧠 OUR ANALYSIS\nIf the P-77 hull really has started, it's earlier than the 2028 keel-laying date reported in April. That's a big step. But starting fabrication doesn't prove the design is fully frozen. We'll call it confirmed when the Navy or MoD says so.\n\n❓ WHAT WE DON'T KNOW\n• Official confirmation of the P-77 hull start\n• Final size and reactor of the P-77\n• Launch and delivery dates for S5 and P-77\n• How much of the design is complete\n\n#Project77 #S5SSBN #IndianNavy #NuclearSubmarine #Aatmanirbhar #DefencewithIndia",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "An unofficial account reports two S5 SSBNs under construction and a reported start of the first Project-77 SSN hull at SBC Visakhapatnam; it notes no official confirmation.",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129425054622757152",
+   "url": "https://x.com/hcikl/status/2129425054622757152",
+   "handle": "hcikl",
+   "posted_at": "2026-12-06T03:57:50.000Z",
+   "text": "Graduation Ceremony at PUSPAHANAS.\n\nFive officers from the Indian Armed Forces successfully completed their graduation with distinction from National Resilience College (NRC), Malaysian Armed Forces Defence College (MAFDC) and Malaysian Armed Forces Staff College (MAFSC) at Puspahanas, Putrajaya. \n\nGp Capt Amit Hari Kulkarni of Indian Air Force was adjudged as the Best Overall International Course Participant of MAFDC.\n\nGeneral Tan Sri Malek Razak bin Sulaiman, Chief of Defence Forces, Malaysia 🇲🇾 presided over the ceremony and handed over the awards and certificates to the officers. Regular and reciprocal participation by the Officers from both the countries has strengthened the mutual trust, knowledge sharing, defence cooperation and a shared commitment towards India🇮🇳 Malaysia🇲🇾 friendship.\n\n#IndianDiplomacy \n#IndiaMalaysiaRelations\n#IndiaMalaysiaDefenceCooperation \n\n@hcikl\n@MEAIndia\n@PIB_India @SpokespersonMoD @HQ_IDS_India\n@adgpi\n@IAF_MCC\n@MINDEFMalaysia\n@MalaysiaMFA\n@puspahanas\n@MarkasATM\n@NST_Online\n@DDNewslive",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Five Indian Armed Forces officers graduated from Malaysian Armed Forces defence and staff colleges at Puspahanas; the High Commission cites reciprocal participation.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "Joint",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "DSC A21 set to join (tagged Western Naval Command) but no commissioning with homeport command stated in window."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "No Indian port call with theatre detail reported in window."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No DAC approval by service reported in window."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "Only a Malaysia staff-college graduation (ASEAN) in window; no exercise by partner region."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "No post compared eastern and western yard orders."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "Paradip and Kamarajar capacity items reported, but no east-coast throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "No post listed IFC-IOR liaison officer counts in window."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "No post gave Army or Air Force maritime support share."
+  }
+ ]
+}
