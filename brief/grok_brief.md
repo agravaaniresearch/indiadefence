@@ -35,7 +35,7 @@ Run one batch per line. Cap each query at 25 posts and set `capped` to true when
 | SVC | Army and Air Force approvals and exercises; set `denominator_only` for items with no maritime role |
 
 ## Handles
-Start from `@indiannavy`, `@SpokespersonMoD`, `@PIB_India` and `@MEAIndia`. Confirm each on X before use. Add command, yard and partner handles only after confirming them, and list every handle used in `queries`.
+Start from `@indiannavy`, `@SpokespersonMoD` and `@MEAIndia`. Confirm each on X before use. Add command, yard and partner handles only after confirming them, and list every handle used in `queries`.
 
 ## Tagging
 Your layer and cost grade are proposals; they are confirmed at essay stage.
