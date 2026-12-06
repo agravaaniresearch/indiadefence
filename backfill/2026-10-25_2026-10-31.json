@@ -1,0 +1,768 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "backfill",
+ "window_start": "2026-10-25",
+ "window_end": "2026-10-31",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-27T05:29:15.000Z]"
+   ],
+   "posts_returned": 28,
+   "capped": true
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]"
+   ],
+   "posts_returned": 18,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-30T21:36:08.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T07:53:43.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-30T11:50:23.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-30T17:29:54.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-25T14:08:27.000Z]"
+   ],
+   "posts_returned": 27,
+   "capped": true
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR \"SSN\") (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR \"SSN\") (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-30T08:01:58.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T05:17:05.000Z]"
+   ],
+   "posts_returned": 63,
+   "capped": true
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-10-24T18:30:00Z end 2026-10-30T02:46:52.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "from:indiannavy [start 2026-10-24T18:30:00Z end 2026-10-26T11:00:53.000Z]"
+   ],
+   "posts_returned": 30,
+   "capped": true
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]"
+   ],
+   "posts_returned": 19,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-10-24T18:30:00Z end 2026-10-31T18:30:00Z]",
+    "from:MEAIndia [start 2026-10-24T18:30:00Z end 2026-10-29T11:16:58.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2116112357168713918",
+   "url": "https://x.com/indiannavy/status/2116112357168713918",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-30T10:17:56.000Z",
+   "text": "A Rafale Marine aircraft successfully landed onboard #IndianNavy's indigenous Aircraft Carrier #INSVikrant on its maiden attempt on 29 Oct 26.\n\nThe ongoing trials  mark the first steps towards operationalisation of the aircraft in the #IndianNavy. https://t.co/gIZ0h3nl80",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-29",
+   "summary": "A Rafale Marine aircraft landed on INS Vikrant on its maiden attempt on 29 Oct, the first step towards operationalising the aircraft in the Navy.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116051121701806348",
+   "url": "https://x.com/indiannavy/status/2116051121701806348",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-30T06:14:36.000Z",
+   "text": "🇮🇳🤝🇱🇰 #BridgesofFriendship\n#1TS Departs Colombo\nConducts PASSEX at Sea\n\nShips of the #IndianNavy’s First Training Squadron - #INSTir, #INSSujata and #ICGSSarathi - departed Colombo on 29 Oct 26, continuing their long-range training deployment.\n\nThe port call featured  reciprocal training visits and community outreach and culminated in a #PASSEX with SLNS Nandimithra at sea.\n\nhttps://t.co/oiH9yDe1nC\n\n@srilanka_navy @IN_HQSNC\n@SpokespersonMoD \n@IndiaCoastGuard @IndiainSL",
+   "quoted_text": "The #IndianNavy’s First Training Squadron, comprising #INSTir, #INSSujata and #ICGSSarathi, concluded its port call at #Malé, #Maldives, on 24 Oct 26.\n\nThe engagement featured professional engagements with the #MNDF and community outreach initiatives, including a blood donation camp. @MNDF_Official \n\nThe port call culminated on a high note with a #PASSEX with Maldives Coast Guard Ship Imaduddin.\n\n🇮🇳-🇲🇻#BridgesOfFriendship \n#IndianOceanRegion\n\n@SpokespersonMoD @HCIMaldives",
+   "thread_text": [],
+   "event_date": "2026-10-29",
+   "summary": "The First Training Squadron (INS Tir, INS Sujata, ICGS Sarathi) left Colombo on 29 Oct after a port call and a PASSEX with SLNS Nandimithra.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E3",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [
+    "Coast Guard"
+   ],
+   "gap_or_flag": "port_visit_cadence",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": {
+    "date_in": null,
+    "date_out": "2026-10-29",
+    "ship": "INS Tir, INS Sujata, ICGS Sarathi",
+    "ship_class": null,
+    "parent_command": null,
+    "host_port": "Colombo",
+    "country": "Sri Lanka",
+    "grouping": "First Training Squadron (1TS)",
+    "activity": "Reciprocal training visits, community outreach, PASSEX with SLNS Nandimithra",
+    "firsts": null,
+    "partner_presence": "Sri Lanka Navy"
+   },
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115424329664286853",
+   "url": "https://x.com/indiannavy/status/2115424329664286853",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-28T12:43:57.000Z",
+   "text": "🇮🇳🤝🇰🇷 \n𝗛𝗲𝗹𝗹𝗼, 𝗕𝘂𝘀𝗮𝗻! 안녕하세요, 부산!\n\nIndigenously designed and built stealth frigate #INSSahyadri arrived at Busan Naval Harbour, Republic of Korea, on 26 Oct 26 for the #IndianNavy–#RoKN Bilateral Exercise.\n\nThe harbour phase will feature cross-deck visits, joint training and sporting events, followed by coordinated maritime operations at sea with ROKS Munmu the Great.\n\n#BridgesofFriendship\n@ROK_Navy @SpokespersonMoD\n@IndiainROK @IN_EasternFleet\n\nhttps://t.co/ZdM2s6oD7x",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-26",
+   "summary": "Stealth frigate INS Sahyadri arrived at Busan on 26 Oct for the Indian Navy-RoKN bilateral exercise, with a harbour phase and sea operations with ROKS Munmu the Great.",
+   "pillars": [
+    "P1",
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "port_visit_cadence",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": {
+    "date_in": "2026-10-26",
+    "date_out": null,
+    "ship": "INS Sahyadri",
+    "ship_class": "stealth frigate",
+    "parent_command": null,
+    "host_port": "Busan Naval Harbour",
+    "country": "South Korea",
+    "grouping": null,
+    "activity": "Indian Navy-RoKN bilateral exercise: cross-deck visits, joint training, sporting events, coordinated operations at sea",
+    "firsts": null,
+    "partner_presence": "ROKS Munmu the Great"
+   },
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115404744302960954",
+   "url": "https://x.com/indiannavy/status/2115404744302960954",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-28T11:26:08.000Z",
+   "text": "Launching of first Sullage Barge (Yard 142), Keel Laying of third Sullage Barge (Yard 144) and Keel Laying first Bottom Opening Dumb Barge (Yard148) being built by #MSME Shipyard, M/s Suryadipta Projects Pvt Ltd, Thane, for #IndianNavy, was held on 26 Oct 26 at Thane with RAdm Kapil Mehta, ACWP&A as Chief Guest. \n\nThese Barges are indigenously designed and built under relevant Naval Rules and Regulations of Indian Register of Shipping (IRS) and will aid in operations of #IndianNavy's platforms and compliance to MARPOL regulations. \n\nProud flag bearer of @makeinindia and #AatmanirbharBharat initiative of Government of India (GoI), these barges also highlight Indian Navy’s commitment towards MSMEs.\n \n@SpokespersonMoD \n@minmsme",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-26",
+   "summary": "An MSME yard at Thane launched the first sullage barge and laid keels for two more barges for the Navy on 26 Oct.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115109689906381149",
+   "url": "https://x.com/indiannavy/status/2115109689906381149",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-27T15:53:41.000Z",
+   "text": "𝗦𝗲𝗻𝘁𝗶𝗻𝗲𝗹𝘀 𝗼𝗳 𝘁𝗵𝗲 𝗦𝗲𝗮𝘀!\n\nYard 1283, being constructed under Next Generation Offshore Patrol Vessel (NGOPV) project, was launched at M/s GSL, Goa on 27 Oct 26 by Smt Sandeepa Sahay in the presence of Shri Vishvajit Sahay, Secretary  (Defence Finance).\n\nThe construction of NGOPVs is concurrently being undertaken at two shipyards - @goashipyardltd & @OfficialGRSE. \n\n#INSSrishti #IndianNavy #AatmaNirbharBharat #MaritimePower\n\n@SpokespersonMoD \n@DefProdnIndia",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-27",
+   "summary": "NGOPV Yard 1283 (Srishti) was launched at GSL Goa on 27 Oct; the Navy notes NGOPVs are being built at both GSL and GRSE.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115068601262809305",
+   "url": "https://x.com/indiannavy/status/2115068601262809305",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-27T13:10:25.000Z",
+   "text": "𝗧𝗵𝗿𝗲𝗲 𝗱𝗲𝗰𝗮𝗱𝗲𝘀 𝗼𝗳 𝘁𝗿𝘂𝘀𝘁. 𝗔 𝗽𝗮𝗿𝘁𝗻𝗲𝗿𝘀𝗵𝗶𝗽 𝘀𝘁𝗿𝗲𝗻𝗴𝘁𝗵𝗲𝗻𝗲𝗱 𝗮𝘁 𝘀𝗲𝗮\n\n🇮🇳⚓🇸🇬 #BridgesofFriendship\n\nThe 33rd edition of #SIMBEX2026 concluded with the Sea Phase off Visakhapatnam, involving #INSNilgiri, #INSKamorta, #RSSSupreme and naval aviation assets. \n\nThe exercise further strengthened bilateral ties between the #IndianNavy and the #RSN through professional engagements and coordinated operations.\n\n#MAHASAGAR\n#Interoperability  \n\n@IN_EasternFleet @mindefsg",
+   "quoted_text": "𝙎𝙚𝙡𝙖𝙢𝙖𝙩 𝘿𝙖𝙩𝙖𝙣𝙜, #RSSSupreme, to #Visakhapatnam -  the City of Destiny! \n🇮🇳⚓🇸🇬\n\nRepublic of Singapore Navy Ship #RSSSupreme arrived in Visakhapatnam on 21 Oct 26 for the 33rd edition of #SIMBEX2026, hosted by the #IndianNavy from 21–26 Oct 26. \n\nThe exercise commenced with an Opening Ceremony onboard #INSNilgiri and #INSKamorta.\n\nThe ceremony was attended by the Chief Staff Officer (Operations) of the Eastern Naval Command, the Fleet Commander of the Republic of Singapore Navy, and other senior officers from both Navies.\n\nFirst conducted in 1994 as Exercise Lion King, #SIMBEX has evolved into a key maritime engagement between the two Navies. \n\n#BridgesOfFriendship \n#MAHASAGAR \n#Interoperability\n\n@SpokespersonMoD\n@mindefsg\n@IN_HQENC",
+   "thread_text": [],
+   "event_date": null,
+   "summary": "SIMBEX 2026 (33rd edition) concluded with a sea phase off Visakhapatnam involving INS Nilgiri, INS Kamorta and RSS Supreme.",
+   "pillars": [
+    "P1",
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "asean_at_sea",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115682617224048741",
+   "url": "https://x.com/SpokespersonMoD/status/2115682617224048741",
+   "handle": "SpokespersonMoD",
+   "posted_at": "2026-10-29T05:50:18.000Z",
+   "text": "Raksha Mantri Shri @rajnathsingh held bilateral talks with South Korean Minister of National Defense Mr Kang Shin-chul on the sidelines of the 13th #ADMMPlus in Cebu, Philippines.\n\nBoth sides discussed co-development of military technologies, enhanced defence industry collaboration and strengthening maritime security for a free, open & inclusive Indo-Pacific.\n\nRead here: https://t.co/DqhfC2zvXF\n\n@indembmanila \n@MEAIndia",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The Defence Minister and South Korea's defence minister discussed military technology co-development, defence industry collaboration and maritime security at ADMM-Plus in Cebu.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115478224105050551",
+   "url": "https://x.com/SpokespersonMoD/status/2115478224105050551",
+   "handle": "SpokespersonMoD",
+   "posted_at": "2026-10-28T16:18:06.000Z",
+   "text": "Raksha Mantri Shri @rajnathsingh met Japan’s Minister of Defense Mr Shinjiro Koizumi on the sidelines of #ADMMPlus in Cebu, Philippines. The two leaders reviewed progress in bilateral defence cooperation, including maritime security, naval shipbuilding, air force cooperation and defence industry partnerships. They reaffirmed their shared commitment to strengthening the India-Japan Special Strategic and Global Partnership for a free, open and peaceful Indo-Pacific.\n\nRead here: https://t.co/LcFtO6Ic02",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The Defence Minister and Japan's Defense Minister reviewed cooperation including maritime security and naval shipbuilding at ADMM-Plus in Cebu.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116404058965852277",
+   "url": "https://x.com/MEAIndia/status/2116404058965852277",
+   "handle": "MEAIndia",
+   "posted_at": "2026-10-31T05:37:03.000Z",
+   "text": "India is hosting the BIMSTEC Maritime Security Exercise in Sri Vijaya Puram from 30 October to 3 November 2026, as one of the key initiatives announced by the Hon’ble Prime Minister @narendramodi at the 6th BIMSTEC Summit in Thailand.\n\nInaugurated on 30 October, the exercise comprises three days of Tabletop Exercises, followed by a two-day Harbour Phase, with ships from BIMSTEC member countries participating.\n\nThe exercise translates the shared vision of BIMSTEC leaders into action, reinforcing maritime cooperation, enhancing operational coordination and interoperability, and contributing towards a safe, secure and stable maritime environment in the Bay of Bengal.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-30",
+   "summary": "India is hosting the BIMSTEC Maritime Security Exercise at Sri Vijaya Puram from 30 Oct to 3 Nov, with tabletop and harbour phases and ships from BIMSTEC members.",
+   "pillars": [
+    "P1",
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E2",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116202216625471667",
+   "url": "https://x.com/DefenseNewsIN/status/2116202216625471667",
+   "handle": "DefenseNewsIN",
+   "posted_at": "2026-10-30T16:15:00.000Z",
+   "text": "CCS has cleared a ₹40,000 crore order for 8 Next Generation Corvettes (NGC) 5 to be built by GRSE and 3 by GSL. 🇮🇳⚓\n\nPacking frigate-level punch into a stealthy 3,500-ton hull, each warship features 8 BrahMos supersonic cruise missiles, VL-SRSAM air defense, AESA radar, and a 76mm gun delivering high-speed, distributed lethality across the Indian Ocean by 2030.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The post reports CCS clearance of a Rs 40,000 crore order for eight Next Generation Corvettes, five at GRSE and three at GSL.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116521315641508058",
+   "url": "https://x.com/JAMEELJAMALI29/status/2116521315641508058",
+   "handle": "JAMEELJAMALI29",
+   "posted_at": "2026-10-31T13:22:59.000Z",
+   "text": "INS #SAMARTHAK\nCommissioned 16 Oct 2026 at Karwar, built by L&T Kattupalli with 75%+ indigenous content. The 3,750-tonne Multi-Purpose Vessel (first major warship from a private Indian yard) is designed to:\n\n- Deploy and operate UAVs, USVs & AUVs (tri-domain mothership)\n- Serve as a live trials platform for indigenous weapons & sensors (e.g. #Varunastra , RBU-6000)\n- Free frontline warships from R&D and testing duties\n\nAlso capable of surveillance, target deployment, HADR, and limited MCM/hospital/salvage roles. Length ~107 m, max speed 15 knots, endurance 4,500+ nm.\n\nA practical step toward greater maritime autonomy and private-sector shipbuilding.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-16",
+   "summary": "The post says INS Samarthak, built by L&T Kattupalli, was commissioned at Karwar on 16 Oct.",
+   "pillars": [
+    "P1",
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116403543901176002",
+   "url": "https://x.com/TheRocketMediaX/status/2116403543901176002",
+   "handle": "TheRocketMediaX",
+   "posted_at": "2026-10-31T05:35:00.000Z",
+   "text": "Meet Surya!\n(India's 43,500-Tonne Floating Supply Station)\n\nIndia has launched a massive 43,500-tonne ship designed to keep its warships operating at sea without repeatedly returning to port!\n\n> Named Surya, the first ship of its class\n> Built by Hindustan Shipyard Limited, Visakhapatnam\n> Part of a programme for five Fleet Support Ships\n> Designed with a displacement of approximately 43,500 tonnes\n> Intended to replenish naval warships while at sea\n> Can transfer fuel and essential supplies to other vessels\n> Designed to support extended naval deployments\n> Launched on 6 October 2026\n> Will undergo further outfitting, testing and sea trials\n> Yet to be commissioned into the Indian Navy\n\nWhat makes Surya important?\n\nWarships can operate for extended periods, but their fuel, food and other supplies are limited.\n\nReturning to port for replenishment consumes valuable time and reduces their operational availability.\n\nSurya is designed to solve that problem.\n\nBy transferring essential supplies to naval vessels at sea, it could help Indian warships remain deployed farther from home for longer periods.\n\nAnd Surya is only the beginning.\n\nFour more ships are planned under the programme, strengthening India's ability to sustain naval operations across the Indian Ocean and beyond.\n\nIt may not be a frontline warship. But ships like Surya help keep an entire fleet at sea.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-06",
+   "summary": "The post reports the launch on 6 Oct of Surya, the first of five Fleet Support Ships, at Hindustan Shipyard Visakhapatnam.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116140206231593454",
+   "url": "https://x.com/ExcellencyEnvoy/status/2116140206231593454",
+   "handle": "ExcellencyEnvoy",
+   "posted_at": "2026-10-30T12:08:35.000Z",
+   "text": "India, Japan and Australia defence ministers meet in Cebu to strengthen trilateral defence cooperation and advance Indo-Pacific security! 🇯🇵🇮🇳🇦🇺\nhttps://t.co/M74Pxj7pEx\n@HCICanberra @IndianEmbTokyo @SpokespersonMoD \n#IndiaJapanAustralia #IndoPacific #DefenceCooperation #TrilateralPartnership",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "India, Japan and Australia defence ministers met in Cebu on trilateral defence cooperation.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2114994646350709111",
+   "url": "https://x.com/tggeopolitics/status/2114994646350709111",
+   "handle": "tggeopolitics",
+   "posted_at": "2026-10-27T08:16:33.000Z",
+   "text": "Japan just doubled down on a port that could matter more to Tripura and Assam than to Tokyo.\n\nToday in Tokyo, @trahmanbnp met PM Takaichi at @JPN_PMO. Their joint statement upgrades BIG-B, the Bay of Bengal Industrial Growth Belt, into \"BIG-B for Shared Prosperity\".\n\nThe numbers are big for Dhaka.\nJapan expects up to 1 trillion yen (about $6 bn) of private investment in Bangladesh over 5 years.\nAround 2 lakh jobs.\nThe centre of it all is the Matarbari–Maheshkhali deep-sea port, with power, energy and factories around it.\n\nThere's a security layer too. A defence equipment transfer pact is now in force. Japan is also giving a patrol vessel and 5 patrol boats for coastal security.\n\nSo what's in it for us?\n\nOur Northeast has no coast. Most cargo takes the long road through the Siliguri corridor.\nIn 2023, Kishida stood in Delhi and pitched a Bay of Bengal–Northeast India value chain. Japan has pitched Matarbari as its sea gateway.\n\nDhaka has a new government and it is spreading its bets. I think Japan is the big investor there that Delhi is most comfortable with. Both leaders also spoke of keeping each country's freedom of decision. Small line. Big hint.\n\nMy bet: the port gets busy well before any India–Bangladesh transit deal for it is signed. I don't see that deal by end-2027. But Japan keeps funding roads on our side of the border, so the pipes are ready when politics allows.\n\nWatch for whether the Japanese business delegation both PMs want to send to Dhaka gets an India leg.\n\nhttps://t.co/1yakF5xs3E | FREE UPSC MOCKS | PYQ MOCKS | MAINS ANSWER WRITING\n#Bangladesh #Japan #ActEast #NortheastIndia #BayOfBengal #Geopolitics",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The post reports a Japan-Bangladesh statement centred on Matarbari-Maheshkhali port, a defence equipment transfer pact, and Japanese patrol vessels for Bangladesh, with no India transit deal in place.",
+   "pillars": [
+    "P4",
+    "P6"
+   ],
+   "proposed_layer": "L3",
+   "proposed_cost": "C1",
+   "theatre": "E3",
+   "actor": "Japan",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "japan_defence_transfers",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2114724160199135497",
+   "url": "https://x.com/RinNishimura/status/2114724160199135497",
+   "handle": "RinNishimura",
+   "posted_at": "2026-10-26T14:21:44.000Z",
+   "text": "NHK reported today that the GOJ is finalizing arrangements to export a coastal surveillance radar system to the Philippines, the first completed defense equipment export under the \"official security assistance\" program. \n\nhttps://t.co/mvYy4RhI7s",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The post cites NHK that Japan is finalising export of a coastal surveillance radar system to the Philippines.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "Japan",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "japan_defence_transfers",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115831057157116014",
+   "url": "https://x.com/pnagovph/status/2115831057157116014",
+   "handle": "pnagovph",
+   "posted_at": "2026-10-29T15:40:08.000Z",
+   "text": "PH looking to expand defense ties with India, South Korea  - DND\n\nBy Priam Nepomuceno \n\nMANILA – The Philippines is looking to further expand its defense ties and cooperation with India and South Korea, the Department of National Defense (DND) said on Thursday.\n\nDND, in a news release, said Secretary Gilberto Teodoro Jr. and Indian Minister of Defence Rajnath Singh met at the sidelines of the 13th ASEAN Defence Ministers’ Meeting-Plus (ADMM-Plus) in Cebu on Wednesday and \"reaffirmed their commitment to strengthening bilateral defense cooperation, with maritime security, defense modernization, and military engagements.\"\n\n\"The meeting built on the elevation of Philippines-India bilateral relations to a Strategic Partnership during President Ferdinand R. Marcos Jr.’s state visit to India in August 2025,” the news release said. \n\nDND said Singh emphasized India's continued support for the Association of Southeast Asian Nations (ASEAN) centrality and the ASEAN Outlook on the Indo-Pacific, underscoring the importance of freedom of navigation; as well as the upholding of principles reflected in the United Nations Convention on the Law of the Sea (UNCLOS).\n\nAmong others, the Indian Minister noted the ASEAN-India Year of Maritime Cooperation 2026, the successful conduct of the second ASEAN-India Maritime Exercise and ADMM-Plus Experts’ Working Group on Maritime Security activities, and the progress of the BrahMos missile project under the Armed Forces of the Philippines Modernization Program.\n\n\"Secretary Teodoro expressed appreciation for India's assistance to Filipinos in the Indian Ocean and Persian Gulf and underscored the importance of expanding the Philippine Defense Attaché's Office in India to facilitate broader engagement with India's defense institutions and military services. He also committed to facilitating the deployment of a Philippine liaison officer to India's Information Fusion Centre–Indian Ocean Region to strengthen maritime information-sharing,\" it explained.\n\nTie-up with South Korea \n\nTeodoro also met with new South Korean Minister of National Defense  Shin-chul Kang and expressed optimism about further advancing the countries’ longstanding defense pact. \n\n\"Secretary Teodoro described the Philippines and the Republic of Korea as brother-and-sister countries, underscoring their strong people-to-people ties and robust defense industry cooperation. Minister Kang highlighted the increasing exchanges between the two countries, with Filipinos traveling to Korea and Koreans visiting the Philippines for education, tourism, and other opportunities,\" the DND noted.\n\nThe two defense officials reaffirmed the strength of the Philippines-South Korea defense partnership, particularly in military modernization and defense industry cooperation.\n\nTeodoro cited the participation of Korean-made defense equipment in international military exercises, including the Philippine Air Force’s FA-50 aircraft in Exercise Pitch Black 2026, as examples of the growing operational engagement between the two countries, and expressed interest in further elevating the partnership. \n\n\"Secretary Teodoro likewise called for closer collaboration between the Philippine Marine Corps and the Republic of Korea Marine Corps to enhance deterrence, trust, confidence, and interoperability. He encouraged both services to explore avenues for cooperation, including language training, basic and advanced military instruction, and other exchanges that would strengthen their ability to operate together. Minister Kang underscored the importance of training and education in developing military capabilities and strengthening cooperation between the two defense establishments,\" the news release added. (PNA)",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The Philippine defence department said its Secretary and India's Defence Minister met in Cebu; he committed to deploying a Philippine liaison officer to IFC-IOR.",
+   "pillars": [
+    "P2",
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "ASEAN member",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2114363396863017174",
+   "url": "https://x.com/naralokesh/status/2114363396863017174",
+   "handle": "naralokesh",
+   "posted_at": "2026-10-25T14:28:11.000Z",
+   "text": "Bharat Electronics Limited, a central govt owned Navaratna company, is investing ₹2,500 Cr across 914 acres in Sri Sathya Sai district to build a world-class defence ecosystem in Andhra Pradesh. This will bring high-tech defence manufacturing, 800 quality jobs for our youth and a growing supplier base to Rayalaseema. We said it, and we did it! Watch here: \n\n#CheppaamChestunnaam\n#ChooseSpeedChooseAP",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "The post says BEL is investing Rs 2,500 crore across 914 acres in Sri Sathya Sai district, Andhra Pradesh, for defence manufacturing.",
+   "pillars": [
+    "P7"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2116507856996270154",
+   "url": "https://x.com/tejpape/status/2116507856996270154",
+   "handle": "tejpape",
+   "posted_at": "2026-10-31T12:29:30.000Z",
+   "text": "India's submarines are about to stay underwater much longer, with tech built at home. 🇮🇳🌊\n\n🔹 Indigenous AIP (Air Independent Propulsion) by DRDO\n🔹 Built with L&T at Hazira, Gujarat\n🔹 Setting to Work Phase-2 started Oct 24, 2026\n🔹 Goes to a Kalvari-class submarine in early 2027\n\nLess surfacing means more stealth. Atmanirbhar in the deep.\n\nShould India build more of its own subs?\n\nData: Ministry of Defence (DRDO) via PIB",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-24",
+   "summary": "The post reports DRDO's indigenous AIP, built with L&T at Hazira, began Setting to Work Phase-2 on 24 Oct, for a Kalvari-class submarine in early 2027.",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "marine_propulsion",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": {
+    "code": "S1",
+    "supplier_country": "India",
+    "single_source": "unknown",
+    "rung": "unknown"
+   },
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2115736184681095188",
+   "url": "https://x.com/PTI_News/status/2115736184681095188",
+   "handle": "PTI_News",
+   "posted_at": "2026-10-29T09:23:09.000Z",
+   "text": "PHOTO | Indian and Indonesian Special Forces conducted joint live-firing drills at Banyuwangi, Indonesia, as part of Exercise GARUDA SHAKTI, covering combat marksmanship, transition firing and sniper firing.\n\n(Source: Indian Army) https://t.co/6Ax62PHDWl",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Indian and Indonesian special forces held live-firing drills at Banyuwangi under Exercise Garuda Shakti.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2116533412458811418",
+   "url": "https://x.com/EconomicTimes/status/2116533412458811418",
+   "handle": "EconomicTimes",
+   "posted_at": "2026-10-31T14:11:03.000Z",
+   "text": "Vizhinjam port receives first import container, marks new milestone\nhttps://t.co/5zHY64ByP8",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Vizhinjam port received its first import container.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "Rafale Marine on INS Vikrant and INS Samarthak commissioning at Karwar (16 Oct, outside window) reported; no eastern commissioning with homeport command."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "Port calls recorded at Colombo (1TS) and Busan (INS Sahyadri); results capped, so the theatre count is incomplete."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "A DAC AoN total of Rs 2.12 lakh crore was posted (2115684340185374770) without a per-service split."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "Exercises seen: BIMSTEC MSE, SIMBEX, RoKN bilateral, Garuda Shakti; MALABAR seen only in an unofficial post. Capped results, partial."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "NGC order split (5 GRSE, 3 GSL) and NGOPV twin-yard build reported; no full eastern against western order tally."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "No post gave east-coast port throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "Philippines committed to a liaison officer at IFC-IOR; no total liaison officer count."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "AustraHind showed Navy support to an Army exercise; no Army or Air Force maritime support share."
+  }
+ ]
+}

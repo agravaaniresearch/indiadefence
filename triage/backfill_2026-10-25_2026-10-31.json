@@ -1,0 +1,3804 @@
+{
+ "window_start": "2026-10-25",
+ "window_end": "2026-10-31",
+ "search_start_time": "2026-10-24T18:30:00Z",
+ "note": "PIB_India not queried; PIB-authored posts dropped. Open keyword searches per batch (-is:retweet, lang:en except #IFCIOR/@IFC_IOR) plus unfiltered handle searches; 25-post cap per query; capped queries re-run once on the earlier sub-window. Every returned post listed.",
+ "batches": [
+  {
+   "name": "P1",
+   "posts": [
+    {
+     "post_id": "2116527222962135342",
+     "handle": "WarshipCam",
+     "posted_at": "2026-10-31T13:46:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same BIMSTEC MSE event"
+    },
+    {
+     "post_id": "2116403543901176002",
+     "handle": "TheRocketMediaX",
+     "posted_at": "2026-10-31T05:35:00.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116341887090962890",
+     "handle": "uniindianews",
+     "posted_at": "2026-10-31T01:30:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116299989903417391",
+     "handle": "NotifNews1",
+     "posted_at": "2026-10-30T22:43:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116262905746493901",
+     "handle": "LngTrmInvestor",
+     "posted_at": "2026-10-30T20:16:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116163164148768800",
+     "handle": "Paw_Force",
+     "posted_at": "2026-10-30T13:39:49.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116132371158462696",
+     "handle": "MHSofIndia",
+     "posted_at": "2026-10-30T11:37:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116102914792145269",
+     "handle": "Tinuniversee",
+     "posted_at": "2026-10-30T09:40:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116091092089336305",
+     "handle": "IndiaDefWire",
+     "posted_at": "2026-10-30T08:53:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116083927672918356",
+     "handle": "DailyGuardian1",
+     "posted_at": "2026-10-30T08:24:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116082379601428631",
+     "handle": "sachprat07",
+     "posted_at": "2026-10-30T08:18:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116049466742702168",
+     "handle": "seaandcoast1",
+     "posted_at": "2026-10-30T06:08:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116035273415176665",
+     "handle": "anjn",
+     "posted_at": "2026-10-30T05:11:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116033605998633101",
+     "handle": "DDIndialive",
+     "posted_at": "2026-10-30T05:05:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116030429748957439",
+     "handle": "RakshaSamachar",
+     "posted_at": "2026-10-30T04:52:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116026275295076495",
+     "handle": "ians_india",
+     "posted_at": "2026-10-30T04:35:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116026050048368910",
+     "handle": "anishsingh21",
+     "posted_at": "2026-10-30T04:34:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116024777202909344",
+     "handle": "ANI",
+     "posted_at": "2026-10-30T04:29:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115988839110262987",
+     "handle": "LuharQA",
+     "posted_at": "2026-10-30T02:07:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115846577990590922",
+     "handle": "RakshaSamachar",
+     "posted_at": "2026-10-29T16:41:49.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same BIMSTEC MSE event"
+    },
+    {
+     "post_id": "2115061322895515823",
+     "handle": "NewsIADN",
+     "posted_at": "2026-10-27T12:41:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115053397477109891",
+     "handle": "uniindianews",
+     "posted_at": "2026-10-27T12:10:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115050992572256629",
+     "handle": "PIB_India",
+     "posted_at": "2026-10-27T12:00:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: PIB-authored or PIB retweet (owner rule)"
+    },
+    {
+     "post_id": "2115044942913663189",
+     "handle": "ians_india",
+     "posted_at": "2026-10-27T11:36:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114952544069783886",
+     "handle": "grok",
+     "posted_at": "2026-10-27T05:29:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2114720122124603667",
+     "handle": "RNA_NewsMedia",
+     "posted_at": "2026-10-26T14:05:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114258586260160840",
+     "handle": "Dead_Reckon007",
+     "posted_at": "2026-10-25T07:31:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114200889699525065",
+     "handle": "vijayanttyagi",
+     "posted_at": "2026-10-25T03:42:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "P2",
+   "posts": [
+    {
+     "post_id": "2116373703303086105",
+     "handle": "manishp110500",
+     "posted_at": "2026-10-31T03:36:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116237306520645656",
+     "handle": "grok",
+     "posted_at": "2026-10-30T18:34:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116190073284604401",
+     "handle": "grok",
+     "posted_at": "2026-10-30T15:26:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116179536182120562",
+     "handle": "Chair_DCoCJA",
+     "posted_at": "2026-10-30T14:44:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116170781822513400",
+     "handle": "RanchRecon",
+     "posted_at": "2026-10-30T14:10:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116002923151032354",
+     "handle": "Wangu_News18",
+     "posted_at": "2026-10-30T03:03:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115992556987388273",
+     "handle": "LuharQA",
+     "posted_at": "2026-10-30T02:21:53.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115952426222333981",
+     "handle": "ivyasaa",
+     "posted_at": "2026-10-29T23:42:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115912150594052258",
+     "handle": "WORLDINSIGHTCH",
+     "posted_at": "2026-10-29T21:02:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115831057157116014",
+     "handle": "pnagovph",
+     "posted_at": "2026-10-29T15:40:08.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115273783502344573",
+     "handle": "dundunthetruth",
+     "posted_at": "2026-10-28T02:45:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115166288490135582",
+     "handle": "KOMARMIES",
+     "posted_at": "2026-10-27T19:38:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2114994646350709111",
+     "handle": "tggeopolitics",
+     "posted_at": "2026-10-27T08:16:33.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2114969570054209780",
+     "handle": "Antonio__Capone",
+     "posted_at": "2026-10-27T06:36:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114724160199135497",
+     "handle": "RinNishimura",
+     "posted_at": "2026-10-26T14:21:44.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2114318264750989631",
+     "handle": "AussiePunter32",
+     "posted_at": "2026-10-25T11:28:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114709099464339466",
+     "handle": "avarakai",
+     "posted_at": "2026-10-26T13:21:53.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2114708307005067389",
+     "handle": "avarakai",
+     "posted_at": "2026-10-26T13:18:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    }
+   ]
+  },
+  {
+   "name": "P3",
+   "posts": [
+    {
+     "post_id": "2116575755324793339",
+     "handle": "TransRightsMFer",
+     "posted_at": "2026-10-31T16:59:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116566256551624708",
+     "handle": "HiddenHistoryYT",
+     "posted_at": "2026-10-31T16:21:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116554555571765308",
+     "handle": "Jaizem",
+     "posted_at": "2026-10-31T15:35:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116528547128914219",
+     "handle": "johnspectator",
+     "posted_at": "2026-10-31T13:51:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116521315641508058",
+     "handle": "JAMEELJAMALI29",
+     "posted_at": "2026-10-31T13:22:59.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116518170966343742",
+     "handle": "UPSC_mantra_",
+     "posted_at": "2026-10-31T13:10:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116509389989318775",
+     "handle": "STANISKRAPIVNIK",
+     "posted_at": "2026-10-31T12:35:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116498962702066124",
+     "handle": "NuclearID68",
+     "posted_at": "2026-10-31T11:54:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116496659731624372",
+     "handle": "CdrEricson",
+     "posted_at": "2026-10-31T11:45:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116496600977518960",
+     "handle": "CdrEricson",
+     "posted_at": "2026-10-31T11:44:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116496159955185825",
+     "handle": "CdrEricson",
+     "posted_at": "2026-10-31T11:43:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116491402830021015",
+     "handle": "CdrEricson",
+     "posted_at": "2026-10-31T11:24:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116481195177611702",
+     "handle": "Defense785",
+     "posted_at": "2026-10-31T10:43:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116439921942741265",
+     "handle": "City_equity",
+     "posted_at": "2026-10-31T07:59:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116420243576754305",
+     "handle": "JAMEELJAMALI29",
+     "posted_at": "2026-10-31T06:41:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116405230619464161",
+     "handle": "InfraAddaofWB",
+     "posted_at": "2026-10-31T05:41:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116403543901176002",
+     "handle": "TheRocketMediaX",
+     "posted_at": "2026-10-31T05:35:00.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116403182662513064",
+     "handle": "tWarSignal",
+     "posted_at": "2026-10-31T05:33:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116400868568580246",
+     "handle": "mikshakouo",
+     "posted_at": "2026-10-31T05:24:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116393616889503944",
+     "handle": "tanay_rai29210",
+     "posted_at": "2026-10-31T04:55:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116388576204034270",
+     "handle": "adi_9111",
+     "posted_at": "2026-10-31T04:35:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116367898541498865",
+     "handle": "akilanos9",
+     "posted_at": "2026-10-31T03:13:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116359912057974817",
+     "handle": "A_Damned_mk2",
+     "posted_at": "2026-10-31T02:41:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116350815690707094",
+     "handle": "JSMoto2026",
+     "posted_at": "2026-10-31T02:05:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116283035343540481",
+     "handle": "BoreSightX",
+     "posted_at": "2026-10-30T21:36:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116262905746493901",
+     "handle": "LngTrmInvestor",
+     "posted_at": "2026-10-30T20:16:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116258958038155510",
+     "handle": "ConflictHurts",
+     "posted_at": "2026-10-30T20:00:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116235125860061463",
+     "handle": "Antonio__Capone",
+     "posted_at": "2026-10-30T18:25:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116212691429953764",
+     "handle": "Rx100rohan",
+     "posted_at": "2026-10-30T16:56:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116211847296610630",
+     "handle": "Stevelid",
+     "posted_at": "2026-10-30T16:53:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116207072941617484",
+     "handle": "surfpassage",
+     "posted_at": "2026-10-30T16:34:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116202216625471667",
+     "handle": "DefenseNewsIN",
+     "posted_at": "2026-10-30T16:15:00.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116189634090709075",
+     "handle": "ObligationWatch",
+     "posted_at": "2026-10-30T15:25:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116188580980937212",
+     "handle": "adi_9111",
+     "posted_at": "2026-10-30T15:20:49.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116184603845419191",
+     "handle": "CdrEricson",
+     "posted_at": "2026-10-30T15:05:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116184408046899591",
+     "handle": "TheBengalIndex",
+     "posted_at": "2026-10-30T15:04:14.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116179258284634338",
+     "handle": "NetramDefence",
+     "posted_at": "2026-10-30T14:43:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116176767660462552",
+     "handle": "Schrodinger1299",
+     "posted_at": "2026-10-30T14:33:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116168730078278038",
+     "handle": "360Money_India",
+     "posted_at": "2026-10-30T14:01:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116167343646838958",
+     "handle": "Gray_2410",
+     "posted_at": "2026-10-30T13:56:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116165722623840600",
+     "handle": "SemarSentinel",
+     "posted_at": "2026-10-30T13:49:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116162211710120325",
+     "handle": "Normal_2610",
+     "posted_at": "2026-10-30T13:36:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116156959988621623",
+     "handle": "grok",
+     "posted_at": "2026-10-30T13:15:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116151390166987090",
+     "handle": "and_msme",
+     "posted_at": "2026-10-30T12:53:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116150646445613204",
+     "handle": "ObligationWatch",
+     "posted_at": "2026-10-30T12:50:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116145580900761783",
+     "handle": "thedefencewatch",
+     "posted_at": "2026-10-30T12:29:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116142093156618272",
+     "handle": "NDTVProfit",
+     "posted_at": "2026-10-30T12:16:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116138063277760808",
+     "handle": "SwarajyaMag",
+     "posted_at": "2026-10-30T12:00:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116135921850679308",
+     "handle": "jeet8m1",
+     "posted_at": "2026-10-30T11:51:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116134045805633551",
+     "handle": "UncutupdatesIN",
+     "posted_at": "2026-10-30T11:44:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "P4",
+   "posts": [
+    {
+     "post_id": "2116549950083359187",
+     "handle": "grok",
+     "posted_at": "2026-10-31T15:16:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116549550286741917",
+     "handle": "KamarajarPort",
+     "posted_at": "2026-10-31T15:15:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116539871250850196",
+     "handle": "SMPort_Kolkata",
+     "posted_at": "2026-10-31T14:36:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116533361103802425",
+     "handle": "PIB_ShipMin",
+     "posted_at": "2026-10-31T14:10:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: PIB-authored or PIB retweet (owner rule)"
+    },
+    {
+     "post_id": "2116517847644217349",
+     "handle": "IRTSassociation",
+     "posted_at": "2026-10-31T13:09:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116512268284510261",
+     "handle": "PolyMart5",
+     "posted_at": "2026-10-31T12:47:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116500816945348958",
+     "handle": "RARIPortBlair",
+     "posted_at": "2026-10-31T12:01:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116499622139203958",
+     "handle": "mohitjariwala25",
+     "posted_at": "2026-10-31T11:56:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116489683119267875",
+     "handle": "pankajsekh",
+     "posted_at": "2026-10-31T11:17:17.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116485833801036183",
+     "handle": "pankajsekh",
+     "posted_at": "2026-10-31T11:01:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116484500494713086",
+     "handle": "PariVibes",
+     "posted_at": "2026-10-31T10:56:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116483478514733253",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T10:52:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116482950523240953",
+     "handle": "PariVibes",
+     "posted_at": "2026-10-31T10:50:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116482853383053739",
+     "handle": "vptIndia",
+     "posted_at": "2026-10-31T10:50:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116479399398944814",
+     "handle": "SMPort_Kolkata",
+     "posted_at": "2026-10-31T10:36:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116477714148561141",
+     "handle": "SMPort_Kolkata",
+     "posted_at": "2026-10-31T10:29:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116470282957345150",
+     "handle": "Lanka_Wildlife",
+     "posted_at": "2026-10-31T10:00:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116463243132543309",
+     "handle": "vptIndia",
+     "posted_at": "2026-10-31T09:32:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116453137775215063",
+     "handle": "vptIndia",
+     "posted_at": "2026-10-31T08:52:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116449188557033523",
+     "handle": "vptIndia",
+     "posted_at": "2026-10-31T08:36:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116449077407932570",
+     "handle": "vptIndia",
+     "posted_at": "2026-10-31T08:35:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116445692684378518",
+     "handle": "vptIndia",
+     "posted_at": "2026-10-31T08:22:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116441958872715627",
+     "handle": "grok",
+     "posted_at": "2026-10-31T08:07:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116441212395933973",
+     "handle": "SahilSkppsd",
+     "posted_at": "2026-10-31T08:04:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116438454854885798",
+     "handle": "loktantra_exe",
+     "posted_at": "2026-10-31T07:53:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116432391279677670",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T07:29:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116431809940709796",
+     "handle": "saritac1308",
+     "posted_at": "2026-10-31T07:27:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116431742387232874",
+     "handle": "GalibRamiz",
+     "posted_at": "2026-10-31T07:27:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116431540666449956",
+     "handle": "GalibRamiz",
+     "posted_at": "2026-10-31T07:26:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116430308103115233",
+     "handle": "JulfikkarAM",
+     "posted_at": "2026-10-31T07:21:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116429263922720973",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T07:17:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116423853270290563",
+     "handle": "grok",
+     "posted_at": "2026-10-31T06:55:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116419554901631096",
+     "handle": "JulfikkarAM",
+     "posted_at": "2026-10-31T06:38:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116417660191969484",
+     "handle": "JulfikkarAM",
+     "posted_at": "2026-10-31T06:31:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116416231494291769",
+     "handle": "maru_gujarat",
+     "posted_at": "2026-10-31T06:25:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116414984867742166",
+     "handle": "sarkarinokrii",
+     "posted_at": "2026-10-31T06:20:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116410733596692776",
+     "handle": "JulfikkarAM",
+     "posted_at": "2026-10-31T06:03:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116410315332370900",
+     "handle": "JulfikkarAM",
+     "posted_at": "2026-10-31T06:01:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116410207903662261",
+     "handle": "JulfikkarAM",
+     "posted_at": "2026-10-31T06:01:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116405551630635292",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T05:42:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116390737034236325",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T04:44:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116388633444053077",
+     "handle": "JumlaInspector",
+     "posted_at": "2026-10-31T04:35:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116387864313475128",
+     "handle": "nnojha",
+     "posted_at": "2026-10-31T04:32:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116372090135925145",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T03:30:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116371947802230964",
+     "handle": "AaryavartaPutra",
+     "posted_at": "2026-10-31T03:29:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116326788272193701",
+     "handle": "paradipport",
+     "posted_at": "2026-10-31T00:30:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116266389489037647",
+     "handle": "paradipport",
+     "posted_at": "2026-10-30T20:30:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116255501659025697",
+     "handle": "kolcal033",
+     "posted_at": "2026-10-30T19:46:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116237448829182315",
+     "handle": "paradipport",
+     "posted_at": "2026-10-30T18:35:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116218679146971196",
+     "handle": "wb_IndianOil",
+     "posted_at": "2026-10-30T17:20:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "P5",
+   "posts": [
+    {
+     "post_id": "2116529451723096542",
+     "handle": "ArakanBaynews",
+     "posted_at": "2026-10-31T13:55:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116467210797690923",
+     "handle": "DMGEnglish",
+     "posted_at": "2026-10-31T09:47:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116453507989643687",
+     "handle": "MoeSatKhinn",
+     "posted_at": "2026-10-31T08:53:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116453390326943796",
+     "handle": "DMGEnglish",
+     "posted_at": "2026-10-31T08:53:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116442786786644414",
+     "handle": "Rupambjp",
+     "posted_at": "2026-10-31T08:10:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116421749801988147",
+     "handle": "MyanmarEye2026",
+     "posted_at": "2026-10-31T06:47:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116420976548393118",
+     "handle": "Freelancejou333",
+     "posted_at": "2026-10-31T06:44:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116390212301693292",
+     "handle": "Ayush90588474",
+     "posted_at": "2026-10-31T04:42:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116373449446936577",
+     "handle": "ChownaMeinBJP",
+     "posted_at": "2026-10-31T03:35:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116362566398362045",
+     "handle": "Pijush_hazarika",
+     "posted_at": "2026-10-31T02:52:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116227784716714305",
+     "handle": "BluntladVB",
+     "posted_at": "2026-10-30T17:56:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116227768317055430",
+     "handle": "BluntladVB",
+     "posted_at": "2026-10-30T17:56:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116227749086134542",
+     "handle": "BluntladVB",
+     "posted_at": "2026-10-30T17:56:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116214869271986203",
+     "handle": "ArakanBaynews",
+     "posted_at": "2026-10-30T17:05:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116209330731253960",
+     "handle": "ArakanBaynews",
+     "posted_at": "2026-10-30T16:43:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116205211895378062",
+     "handle": "AKMediaLiveNew1",
+     "posted_at": "2026-10-30T16:26:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116194101582504061",
+     "handle": "AKMediaLiveNew1",
+     "posted_at": "2026-10-30T15:42:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116191183290687741",
+     "handle": "AKMediaLiveNew1",
+     "posted_at": "2026-10-30T15:31:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116171109074719221",
+     "handle": "waslnew",
+     "posted_at": "2026-10-30T14:11:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116167899652235291",
+     "handle": "monzurmoin",
+     "posted_at": "2026-10-30T13:58:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116138400797307339",
+     "handle": "naingnaingaung",
+     "posted_at": "2026-10-30T12:01:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116138197109686473",
+     "handle": "naingnaingaung",
+     "posted_at": "2026-10-30T12:00:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116137619021279703",
+     "handle": "naingnaingaung",
+     "posted_at": "2026-10-30T11:58:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116137371565801792",
+     "handle": "naingnaingaung",
+     "posted_at": "2026-10-30T11:57:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116135624885297473",
+     "handle": "irclass",
+     "posted_at": "2026-10-30T11:50:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116106549001335099",
+     "handle": "Rohingyari76487",
+     "posted_at": "2026-10-30T09:54:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116070098691870798",
+     "handle": "DMGEnglish",
+     "posted_at": "2026-10-30T07:30:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116055362193285358",
+     "handle": "Freelancejou333",
+     "posted_at": "2026-10-30T06:31:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116027959371010465",
+     "handle": "DMGEnglish",
+     "posted_at": "2026-10-30T04:42:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116015867570098337",
+     "handle": "ThiriReports",
+     "posted_at": "2026-10-30T03:54:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116015604272672800",
+     "handle": "SuSuMonmedia",
+     "posted_at": "2026-10-30T03:53:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115850790220808687",
+     "handle": "theoprinse",
+     "posted_at": "2026-10-29T16:58:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115848945528393792",
+     "handle": "MahmudZUllah",
+     "posted_at": "2026-10-29T16:51:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115799595917980128",
+     "handle": "MgTinHlun",
+     "posted_at": "2026-10-29T13:35:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115796153942041024",
+     "handle": "RRANforRohingya",
+     "posted_at": "2026-10-29T13:21:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115789162414739847",
+     "handle": "ArakanBaynews",
+     "posted_at": "2026-10-29T12:53:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115784034290659716",
+     "handle": "DerekTonkinUK",
+     "posted_at": "2026-10-29T12:33:17.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115755914011848995",
+     "handle": "RohingyaMonitor",
+     "posted_at": "2026-10-29T10:41:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115735586267140581",
+     "handle": "IrrawaddyNews",
+     "posted_at": "2026-10-29T09:20:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115730631527186846",
+     "handle": "rosalmansadek49",
+     "posted_at": "2026-10-29T09:01:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115727029811208298",
+     "handle": "Hashim533",
+     "posted_at": "2026-10-29T08:46:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115720857029124134",
+     "handle": "IWAI_ShipMin",
+     "posted_at": "2026-10-29T08:22:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115712822026047814",
+     "handle": "rosalmansadek49",
+     "posted_at": "2026-10-29T07:50:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115669404310552962",
+     "handle": "NarinjaraN",
+     "posted_at": "2026-10-29T04:57:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115641187478712515",
+     "handle": "bnanewsenglish",
+     "posted_at": "2026-10-29T03:05:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115488583180222661",
+     "handle": "AKMediaLiveNew1",
+     "posted_at": "2026-10-28T16:59:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115460479565091317",
+     "handle": "bnionline1",
+     "posted_at": "2026-10-28T15:07:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115444659283759129",
+     "handle": "ArakanBaynews",
+     "posted_at": "2026-10-28T14:04:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115409187866042459",
+     "handle": "IrrawaddyNews",
+     "posted_at": "2026-10-28T11:43:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115403975109582866",
+     "handle": "KunajakSom43826",
+     "posted_at": "2026-10-28T11:23:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    }
+   ]
+  },
+  {
+   "name": "P6",
+   "posts": [
+    {
+     "post_id": "2116557879096594936",
+     "handle": "siddhantvm",
+     "posted_at": "2026-10-31T15:48:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116532004011508100",
+     "handle": "myindmakers",
+     "posted_at": "2026-10-31T14:05:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same BIMSTEC MSE event"
+    },
+    {
+     "post_id": "2116530759570006153",
+     "handle": "HarithaPusarla",
+     "posted_at": "2026-10-31T14:00:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same BIMSTEC MSE event"
+    },
+    {
+     "post_id": "2116499899495960875",
+     "handle": "NetramDefence",
+     "posted_at": "2026-10-31T11:57:53.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same BIMSTEC MSE event"
+    },
+    {
+     "post_id": "2116499622139203958",
+     "handle": "mohitjariwala25",
+     "posted_at": "2026-10-31T11:56:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116494753529475336",
+     "handle": "momofullplate",
+     "posted_at": "2026-10-31T11:37:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116458031667953859",
+     "handle": "grok",
+     "posted_at": "2026-10-31T09:11:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116445396180537463",
+     "handle": "lakshaymehta08",
+     "posted_at": "2026-10-31T08:21:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116440373908082798",
+     "handle": "IndiaInSaoTome",
+     "posted_at": "2026-10-31T08:01:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116423567722385442",
+     "handle": "AbhigyanP29713",
+     "posted_at": "2026-10-31T06:54:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116412379496087954",
+     "handle": "Warfront_2630",
+     "posted_at": "2026-10-31T06:10:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116402210045305043",
+     "handle": "timesofindia",
+     "posted_at": "2026-10-31T05:29:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116381641111445839",
+     "handle": "Heelosir128506",
+     "posted_at": "2026-10-31T04:07:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116375113671344474",
+     "handle": "manishp110500",
+     "posted_at": "2026-10-31T03:42:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: unofficial study-guide post on MALABAR; no official post in returned results to confirm details"
+    },
+    {
+     "post_id": "2116373258467729502",
+     "handle": "manishp110500",
+     "posted_at": "2026-10-31T03:34:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: unofficial study-guide post (kept official 2115682617224048741)"
+    },
+    {
+     "post_id": "2116369693682586073",
+     "handle": "Girlfromountain",
+     "posted_at": "2026-10-31T03:20:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116364075597017254",
+     "handle": "HiroGallery",
+     "posted_at": "2026-10-31T02:58:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116347209524637895",
+     "handle": "nepalimeow",
+     "posted_at": "2026-10-31T01:51:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116341890832359721",
+     "handle": "raisinadialogue",
+     "posted_at": "2026-10-31T01:30:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116251132658094397",
+     "handle": "ashking1008",
+     "posted_at": "2026-10-30T19:29:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116242252326686964",
+     "handle": "sahil__2121",
+     "posted_at": "2026-10-30T18:54:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116239760524271824",
+     "handle": "hunteraura360",
+     "posted_at": "2026-10-30T18:44:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116236835404079487",
+     "handle": "ChoudharyA58845",
+     "posted_at": "2026-10-30T18:32:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116222797294780632",
+     "handle": "grok",
+     "posted_at": "2026-10-30T17:36:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116221064946786797",
+     "handle": "Midnite_EM",
+     "posted_at": "2026-10-30T17:29:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116195825886101701",
+     "handle": "pradeepjha015",
+     "posted_at": "2026-10-30T15:49:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116189787896103354",
+     "handle": "mygovindia",
+     "posted_at": "2026-10-30T15:25:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116188458742112716",
+     "handle": "tusharneypepe",
+     "posted_at": "2026-10-30T15:20:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116182263339929710",
+     "handle": "Golusak6",
+     "posted_at": "2026-10-30T14:55:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116180408136315240",
+     "handle": "beatsinbrief",
+     "posted_at": "2026-10-30T14:48:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116163400913068487",
+     "handle": "NetramDefence",
+     "posted_at": "2026-10-30T13:40:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116147877126812082",
+     "handle": "brentdsadler",
+     "posted_at": "2026-10-30T12:39:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116145426797899940",
+     "handle": "CelestialE91857",
+     "posted_at": "2026-10-30T12:29:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116140206231593454",
+     "handle": "ExcellencyEnvoy",
+     "posted_at": "2026-10-30T12:08:35.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116129222158934477",
+     "handle": "anil7kishan",
+     "posted_at": "2026-10-30T11:24:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116100398042014161",
+     "handle": "ashok12386745",
+     "posted_at": "2026-10-30T09:30:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116077250332197376",
+     "handle": "Notjustheadline",
+     "posted_at": "2026-10-30T07:58:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116072109168373912",
+     "handle": "Rahul150634",
+     "posted_at": "2026-10-30T07:38:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116071903878127881",
+     "handle": "ExamNews247",
+     "posted_at": "2026-10-30T07:37:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116023708674650576",
+     "handle": "Ranjeet36477649",
+     "posted_at": "2026-10-30T04:25:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116022366048293113",
+     "handle": "grok",
+     "posted_at": "2026-10-30T04:20:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116018377592578203",
+     "handle": "themarksmanIND",
+     "posted_at": "2026-10-30T04:04:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116017922812645729",
+     "handle": "themarksmanIND",
+     "posted_at": "2026-10-30T04:02:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116014320303866289",
+     "handle": "SanjivRanjanJh1",
+     "posted_at": "2026-10-30T03:48:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116012680343670839",
+     "handle": "rishi171256",
+     "posted_at": "2026-10-30T03:41:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: shipbuilding invitation; C1 with no gap tag"
+    },
+    {
+     "post_id": "2116003055095455827",
+     "handle": "manishp110500",
+     "posted_at": "2026-10-30T03:03:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: unofficial study-guide post on SIMBEX contradicting official location (kept 2115068601262809305)"
+    },
+    {
+     "post_id": "2115998398524596377",
+     "handle": "LuharQA",
+     "posted_at": "2026-10-30T02:45:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: aggregator account on delegation visit; C1 with weak sourcing"
+    },
+    {
+     "post_id": "2115988039180976480",
+     "handle": "LuharQA",
+     "posted_at": "2026-10-30T02:03:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: MCMV explainer; ask is not newly reported and no theatre stated"
+    },
+    {
+     "post_id": "2115964713465172322",
+     "handle": "Nizibizizbig",
+     "posted_at": "2026-10-30T00:31:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115879368967037216",
+     "handle": "sharmaaseem87",
+     "posted_at": "2026-10-29T18:52:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "P7",
+   "posts": [
+    {
+     "post_id": "2116470251697193184",
+     "handle": "MorningBriefUS",
+     "posted_at": "2026-10-31T10:00:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116467829885288834",
+     "handle": "GoTiger72715",
+     "posted_at": "2026-10-31T09:50:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116418666367779004",
+     "handle": "Zest328117",
+     "posted_at": "2026-10-31T06:35:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: HSL-Kakinada MoU; C1 with no gap tag"
+    },
+    {
+     "post_id": "2116178801101353239",
+     "handle": "XBriefDaising",
+     "posted_at": "2026-10-30T14:41:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116162561330778336",
+     "handle": "karthiss",
+     "posted_at": "2026-10-30T13:37:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116139516302090750",
+     "handle": "KPLTrader",
+     "posted_at": "2026-10-30T12:05:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115895279174164978",
+     "handle": "AndhraXpress",
+     "posted_at": "2026-10-29T19:55:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115801292820135941",
+     "handle": "AndhraVault",
+     "posted_at": "2026-10-29T13:41:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115635896095813947",
+     "handle": "Zest328117",
+     "posted_at": "2026-10-29T02:44:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115455973481648509",
+     "handle": "Omnimon18",
+     "posted_at": "2026-10-28T14:49:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115404251551969646",
+     "handle": "Stock_Precision",
+     "posted_at": "2026-10-28T11:24:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115367986181648446",
+     "handle": "IndianTechGaze",
+     "posted_at": "2026-10-28T09:00:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115053290560127246",
+     "handle": "myAlerts_in",
+     "posted_at": "2026-10-27T12:09:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114995636294848720",
+     "handle": "wegro_app",
+     "posted_at": "2026-10-27T08:20:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114696720437449159",
+     "handle": "TodayCryptoRj",
+     "posted_at": "2026-10-26T12:32:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114690984890220764",
+     "handle": "VISDigital",
+     "posted_at": "2026-10-26T12:09:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114685857718554702",
+     "handle": "Zest328117",
+     "posted_at": "2026-10-26T11:49:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114683522501988529",
+     "handle": "JAMEELJAMALI29",
+     "posted_at": "2026-10-26T11:40:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114678436178637133",
+     "handle": "NLokesh_Squad",
+     "posted_at": "2026-10-26T11:20:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114662441623916591",
+     "handle": "INDIANREALESTAE",
+     "posted_at": "2026-10-26T10:16:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114544204777210004",
+     "handle": "LuharQA",
+     "posted_at": "2026-10-26T02:26:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114531972210958398",
+     "handle": "verummultum",
+     "posted_at": "2026-10-26T01:38:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2114523393051787414",
+     "handle": "HiroGallery",
+     "posted_at": "2026-10-26T01:03:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114363396863017174",
+     "handle": "naralokesh",
+     "posted_at": "2026-10-25T14:28:11.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2114358429880025473",
+     "handle": "fuelmeupcc",
+     "posted_at": "2026-10-25T14:08:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2114337846521975291",
+     "handle": "iJasbirKarhana",
+     "posted_at": "2026-10-25T12:46:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114184682397131117",
+     "handle": "nijadhav",
+     "posted_at": "2026-10-25T02:38:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    }
+   ]
+  },
+  {
+   "name": "P8",
+   "posts": [
+    {
+     "post_id": "2116592365909803159",
+     "handle": "Shrimaan",
+     "posted_at": "2026-10-31T18:05:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116587184497033721",
+     "handle": "sappho2000",
+     "posted_at": "2026-10-31T17:44:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116576974504415527",
+     "handle": "laxdotsh",
+     "posted_at": "2026-10-31T17:04:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116511217548177413",
+     "handle": "I_am_with_cbn",
+     "posted_at": "2026-10-31T12:42:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116509389989318775",
+     "handle": "STANISKRAPIVNIK",
+     "posted_at": "2026-10-31T12:35:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116507856996270154",
+     "handle": "tejpape",
+     "posted_at": "2026-10-31T12:29:30.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116505715942559784",
+     "handle": "grok",
+     "posted_at": "2026-10-31T12:21:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116420243576754305",
+     "handle": "JAMEELJAMALI29",
+     "posted_at": "2026-10-31T06:41:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116408792476745960",
+     "handle": "grok",
+     "posted_at": "2026-10-31T05:55:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116405390288048444",
+     "handle": "grok",
+     "posted_at": "2026-10-31T05:42:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116380351992082852",
+     "handle": "MRCPune",
+     "posted_at": "2026-10-31T04:02:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116338940626268562",
+     "handle": "gaze_observer",
+     "posted_at": "2026-10-31T01:18:17.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116330120915071356",
+     "handle": "DunnBilly87734",
+     "posted_at": "2026-10-31T00:43:14.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116293417575850234",
+     "handle": "psk90_ai",
+     "posted_at": "2026-10-30T22:17:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116262905746493901",
+     "handle": "LngTrmInvestor",
+     "posted_at": "2026-10-30T20:16:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116185392164811192",
+     "handle": "Rajkulheri",
+     "posted_at": "2026-10-30T15:08:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116177583448707548",
+     "handle": "Rajkulheri",
+     "posted_at": "2026-10-30T14:37:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116176644125913142",
+     "handle": "phoenix_sigma",
+     "posted_at": "2026-10-30T14:33:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116161492265640247",
+     "handle": "Darshanj101",
+     "posted_at": "2026-10-30T13:33:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116152914825937181",
+     "handle": "nileshkurhade",
+     "posted_at": "2026-10-30T12:59:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116101801900408906",
+     "handle": "grok",
+     "posted_at": "2026-10-30T09:35:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116092637518205054",
+     "handle": "grok",
+     "posted_at": "2026-10-30T08:59:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116083436146635028",
+     "handle": "DunnBilly87734",
+     "posted_at": "2026-10-30T08:23:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116082379601428631",
+     "handle": "sachprat07",
+     "posted_at": "2026-10-30T08:18:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116078142863643105",
+     "handle": "stockscannerin",
+     "posted_at": "2026-10-30T08:01:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116074423493247390",
+     "handle": "financeweek101",
+     "posted_at": "2026-10-30T07:47:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116066346572423289",
+     "handle": "RakshaUni",
+     "posted_at": "2026-10-30T07:15:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: academic seminar on undersea cables; not a cable, landing or repair-ship report"
+    },
+    {
+     "post_id": "2116058897165222042",
+     "handle": "grok",
+     "posted_at": "2026-10-30T06:45:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116048771742069221",
+     "handle": "grok",
+     "posted_at": "2026-10-30T06:05:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116041112536355291",
+     "handle": "StockEntire",
+     "posted_at": "2026-10-30T05:34:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116033838962946507",
+     "handle": "Satvik_Pen",
+     "posted_at": "2026-10-30T05:05:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116025693129875762",
+     "handle": "WealthGenius_",
+     "posted_at": "2026-10-30T04:33:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116018996462104663",
+     "handle": "Priyans51704691",
+     "posted_at": "2026-10-30T04:06:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115981852561563909",
+     "handle": "_sbisecurities",
+     "posted_at": "2026-10-30T01:39:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115973055235452963",
+     "handle": "Ignis_Rex",
+     "posted_at": "2026-10-30T01:04:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115955502870134976",
+     "handle": "RecordGBA",
+     "posted_at": "2026-10-29T23:54:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115908993273229733",
+     "handle": "jonsnow1110",
+     "posted_at": "2026-10-29T20:49:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115850881711341644",
+     "handle": "ChartNavigators",
+     "posted_at": "2026-10-29T16:58:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115827640393465942",
+     "handle": "Finkhoj",
+     "posted_at": "2026-10-29T15:26:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115824731513651373",
+     "handle": "UncensoredNair",
+     "posted_at": "2026-10-29T15:15:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115800279748645120",
+     "handle": "jezzaica",
+     "posted_at": "2026-10-29T13:37:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115792111257911727",
+     "handle": "Darshanj101",
+     "posted_at": "2026-10-29T13:05:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115791283436286050",
+     "handle": "grok",
+     "posted_at": "2026-10-29T13:02:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115788957896360173",
+     "handle": "nileshkurhade",
+     "posted_at": "2026-10-29T12:52:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115776774629949632",
+     "handle": "XrkHg48233",
+     "posted_at": "2026-10-29T12:04:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115701265237963025",
+     "handle": "usa_stride",
+     "posted_at": "2026-10-29T07:04:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115696623233995103",
+     "handle": "Priyans51704691",
+     "posted_at": "2026-10-29T06:45:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115660604346413187",
+     "handle": "angeloinchina",
+     "posted_at": "2026-10-29T04:22:49.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115657724918894996",
+     "handle": "MRCPune",
+     "posted_at": "2026-10-29T04:11:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115648697598095602",
+     "handle": "bullish_india",
+     "posted_at": "2026-10-29T03:35:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "W",
+   "posts": [
+    {
+     "post_id": "2116521315641508058",
+     "handle": "JAMEELJAMALI29",
+     "posted_at": "2026-10-31T13:22:59.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116518689734603063",
+     "handle": "UPSC_mantra_",
+     "posted_at": "2026-10-31T13:12:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116518170966343742",
+     "handle": "UPSC_mantra_",
+     "posted_at": "2026-10-31T13:10:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116460309439508978",
+     "handle": "i3masterminds",
+     "posted_at": "2026-10-31T09:20:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116437276309815749",
+     "handle": "MHSofIndia",
+     "posted_at": "2026-10-31T07:49:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116082379601428631",
+     "handle": "sachprat07",
+     "posted_at": "2026-10-30T08:18:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116050854407221438",
+     "handle": "ai_EquiSense",
+     "posted_at": "2026-10-30T06:13:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116036794026438663",
+     "handle": "ai_EquiSense",
+     "posted_at": "2026-10-30T05:17:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114688674252156980",
+     "handle": "stratlearning",
+     "posted_at": "2026-10-26T12:00:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114345911795200341",
+     "handle": "NetramDefence",
+     "posted_at": "2026-10-25T13:18:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2114258586260160840",
+     "handle": "Dead_Reckon007",
+     "posted_at": "2026-10-25T07:31:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114228745246847105",
+     "handle": "pointponder",
+     "posted_at": "2026-10-25T05:33:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114200889699525065",
+     "handle": "vijayanttyagi",
+     "posted_at": "2026-10-25T03:42:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116585190776766832",
+     "handle": "the_hindu",
+     "posted_at": "2026-10-31T17:36:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116584484363735277",
+     "handle": "goaspeaksin",
+     "posted_at": "2026-10-31T17:33:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116540095767396859",
+     "handle": "GreatKerala1",
+     "posted_at": "2026-10-31T14:37:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116538511935615364",
+     "handle": "FinanceFlashNow",
+     "posted_at": "2026-10-31T14:31:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116533412458811418",
+     "handle": "EconomicTimes",
+     "posted_at": "2026-10-31T14:11:03.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116525243028402487",
+     "handle": "thetribunechd",
+     "posted_at": "2026-10-31T13:38:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116518774031749331",
+     "handle": "the_hindu",
+     "posted_at": "2026-10-31T13:12:53.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116508894906466399",
+     "handle": "seawatch_intl",
+     "posted_at": "2026-10-31T12:33:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116504888339550225",
+     "handle": "Civil_India_",
+     "posted_at": "2026-10-31T12:17:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116499622139203958",
+     "handle": "mohitjariwala25",
+     "posted_at": "2026-10-31T11:56:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116495847638872311",
+     "handle": "TheFederal_News",
+     "posted_at": "2026-10-31T11:41:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116493431027724708",
+     "handle": "TheFederal_News",
+     "posted_at": "2026-10-31T11:32:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116492954500288732",
+     "handle": "goaspeaksin",
+     "posted_at": "2026-10-31T11:30:17.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116488600821076190",
+     "handle": "NarolaRoy",
+     "posted_at": "2026-10-31T11:12:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116469270477770924",
+     "handle": "AvronMoneytalks",
+     "posted_at": "2026-10-31T09:56:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116450411427320265",
+     "handle": "r69shabh",
+     "posted_at": "2026-10-31T08:41:14.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate NGC order coverage (kept 2116202216625471667)"
+    },
+    {
+     "post_id": "2116440527423836593",
+     "handle": "grok",
+     "posted_at": "2026-10-31T08:01:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116439921942741265",
+     "handle": "City_equity",
+     "posted_at": "2026-10-31T07:59:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116439850232553563",
+     "handle": "grok",
+     "posted_at": "2026-10-31T07:59:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116420243576754305",
+     "handle": "JAMEELJAMALI29",
+     "posted_at": "2026-10-31T06:41:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116405230619464161",
+     "handle": "InfraAddaofWB",
+     "posted_at": "2026-10-31T05:41:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116403182662513064",
+     "handle": "tWarSignal",
+     "posted_at": "2026-10-31T05:33:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116399035150152134",
+     "handle": "SanewsSikkim",
+     "posted_at": "2026-10-31T05:17:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116396297318183164",
+     "handle": "gssudharsan",
+     "posted_at": "2026-10-31T05:06:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116390670806249557",
+     "handle": "TheSouthfirst",
+     "posted_at": "2026-10-31T04:43:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116385130835247569",
+     "handle": "FinTaxCoach",
+     "posted_at": "2026-10-31T04:21:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116371194710724760",
+     "handle": "ShridhantS",
+     "posted_at": "2026-10-31T03:26:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116367898541498865",
+     "handle": "akilanos9",
+     "posted_at": "2026-10-31T03:13:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116262905746493901",
+     "handle": "LngTrmInvestor",
+     "posted_at": "2026-10-30T20:16:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116184408046899591",
+     "handle": "TheBengalIndex",
+     "posted_at": "2026-10-30T15:04:14.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116179258284634338",
+     "handle": "NetramDefence",
+     "posted_at": "2026-10-30T14:43:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116162211710120325",
+     "handle": "Normal_2610",
+     "posted_at": "2026-10-30T13:36:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116160446122340737",
+     "handle": "Dhananjay4INC",
+     "posted_at": "2026-10-30T13:29:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116159334606623145",
+     "handle": "Dhananjay4INC",
+     "posted_at": "2026-10-30T13:24:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116156959988621623",
+     "handle": "grok",
+     "posted_at": "2026-10-30T13:15:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116154864502002047",
+     "handle": "Dhananjay4INC",
+     "posted_at": "2026-10-30T13:06:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116150396922327072",
+     "handle": "ArmyMilitaryHD",
+     "posted_at": "2026-10-30T12:49:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116147296232788276",
+     "handle": "LiveLawIndia",
+     "posted_at": "2026-10-30T12:36:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116142093156618272",
+     "handle": "NDTVProfit",
+     "posted_at": "2026-10-30T12:16:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116139877691789442",
+     "handle": "cjwasright",
+     "posted_at": "2026-10-30T12:07:17.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116139475516678196",
+     "handle": "India_Policy",
+     "posted_at": "2026-10-30T12:05:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116138063277760808",
+     "handle": "SwarajyaMag",
+     "posted_at": "2026-10-30T12:00:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116137588260299156",
+     "handle": "India_Policy",
+     "posted_at": "2026-10-30T11:58:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116134045805633551",
+     "handle": "UncutupdatesIN",
+     "posted_at": "2026-10-30T11:44:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116131677252866300",
+     "handle": "pbhushan1",
+     "posted_at": "2026-10-30T11:34:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116122425729733076",
+     "handle": "samtrivandrum",
+     "posted_at": "2026-10-30T10:57:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116117521166409792",
+     "handle": "praveengavit11",
+     "posted_at": "2026-10-30T10:38:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116116109208543556",
+     "handle": "bitturohtak",
+     "posted_at": "2026-10-30T10:32:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "SVC",
+   "posts": [
+    {
+     "post_id": "2116566367784808635",
+     "handle": "NaveenkSakinala",
+     "posted_at": "2026-10-31T16:22:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116502390279221494",
+     "handle": "IndianEmbJkt",
+     "posted_at": "2026-10-31T12:07:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116502057234600389",
+     "handle": "IndianEmbJkt",
+     "posted_at": "2026-10-31T12:06:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116500397858902402",
+     "handle": "SouthAsiaIntel",
+     "posted_at": "2026-10-31T11:59:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116482646104842290",
+     "handle": "EyeDefence",
+     "posted_at": "2026-10-31T10:49:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116464791351185811",
+     "handle": "DefenceNewsOfIN",
+     "posted_at": "2026-10-31T09:38:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116451371016913038",
+     "handle": "ANI",
+     "posted_at": "2026-10-31T08:45:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: AustraHind Navy support to Army exercise; C1 with no gap tag (noted in V10)"
+    },
+    {
+     "post_id": "2116438414925217972",
+     "handle": "SilentFrameM",
+     "posted_at": "2026-10-31T07:53:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116425190510899696",
+     "handle": "IndianEmbJkt",
+     "posted_at": "2026-10-31T07:01:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116422753599603197",
+     "handle": "Sentinel_Assam",
+     "posted_at": "2026-10-31T06:51:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116416931087651003",
+     "handle": "VyomPallav",
+     "posted_at": "2026-10-31T06:28:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116416353662120116",
+     "handle": "defenceattnews",
+     "posted_at": "2026-10-31T06:25:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116413099540627709",
+     "handle": "ReviewVayu",
+     "posted_at": "2026-10-31T06:12:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116399693043245393",
+     "handle": "GarudEyeIntel",
+     "posted_at": "2026-10-31T05:19:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116392959595913656",
+     "handle": "Nightshade00077",
+     "posted_at": "2026-10-31T04:52:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116363803516641550",
+     "handle": "DefenceSahil",
+     "posted_at": "2026-10-31T02:57:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116325064245490036",
+     "handle": "CISFAirport",
+     "posted_at": "2026-10-31T00:23:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116186251892318404",
+     "handle": "ForcesVeer",
+     "posted_at": "2026-10-30T15:11:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116174464857579917",
+     "handle": "92security",
+     "posted_at": "2026-10-30T14:24:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116135654447071601",
+     "handle": "BharatKaDevansh",
+     "posted_at": "2026-10-30T11:50:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116129921747574792",
+     "handle": "grok",
+     "posted_at": "2026-10-30T11:27:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116096662871724398",
+     "handle": "joydeepghosh",
+     "posted_at": "2026-10-30T09:15:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116022024695099790",
+     "handle": "latestainews01",
+     "posted_at": "2026-10-30T04:18:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116001696921112957",
+     "handle": "RakshaSamachar",
+     "posted_at": "2026-10-30T02:58:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115998842567250208",
+     "handle": "LuharQA",
+     "posted_at": "2026-10-30T02:46:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: Air Force tanker deal, no theatre stated"
+    },
+    {
+     "post_id": "2115916010540749008",
+     "handle": "grok",
+     "posted_at": "2026-10-29T21:17:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115893050962739516",
+     "handle": "ognatiiigmailc1",
+     "posted_at": "2026-10-29T19:46:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115825117892882518",
+     "handle": "ToxicOffence",
+     "posted_at": "2026-10-29T15:16:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115815920438321620",
+     "handle": "IndianDefenceT",
+     "posted_at": "2026-10-29T14:40:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115807162492703045",
+     "handle": "IndianDefenceT",
+     "posted_at": "2026-10-29T14:05:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115806811332739442",
+     "handle": "grok",
+     "posted_at": "2026-10-29T14:03:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115803769032294734",
+     "handle": "Aero_Vajraf0jw",
+     "posted_at": "2026-10-29T13:51:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115800091747570041",
+     "handle": "ReviewVayu",
+     "posted_at": "2026-10-29T13:37:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115752235284250873",
+     "handle": "Griezmenace",
+     "posted_at": "2026-10-29T10:26:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115740795785625873",
+     "handle": "ReviewVayu",
+     "posted_at": "2026-10-29T09:41:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115736184681095188",
+     "handle": "PTI_News",
+     "posted_at": "2026-10-29T09:23:09.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115725604481900770",
+     "handle": "grok",
+     "posted_at": "2026-10-29T08:41:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115716734917427437",
+     "handle": "Zest328117",
+     "posted_at": "2026-10-29T08:05:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115710706066829773",
+     "handle": "JawanRameshY",
+     "posted_at": "2026-10-29T07:41:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115708454874546290",
+     "handle": "RealAirPower1",
+     "posted_at": "2026-10-29T07:32:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115706488358633515",
+     "handle": "RakshaSamachar",
+     "posted_at": "2026-10-29T07:25:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115684340185374770",
+     "handle": "jaywankhadejrw",
+     "posted_at": "2026-10-29T05:57:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: DAC AoN total with no theatre or service split (noted in V3)"
+    },
+    {
+     "post_id": "2115657028761010470",
+     "handle": "shivendrasb",
+     "posted_at": "2026-10-29T04:08:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115639326130504183",
+     "handle": "joydeepghosh",
+     "posted_at": "2026-10-29T02:58:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115601422058230255",
+     "handle": "grok",
+     "posted_at": "2026-10-29T00:27:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115487171868266806",
+     "handle": "dillipmahapatra",
+     "posted_at": "2026-10-28T16:53:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115356149281386850",
+     "handle": "CISFAirport",
+     "posted_at": "2026-10-28T08:13:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115332845883293852",
+     "handle": "grok",
+     "posted_at": "2026-10-28T06:40:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115304240046608527",
+     "handle": "themarksmanIND",
+     "posted_at": "2026-10-28T04:46:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: Air Force VVIP helicopter plan, no theatre stated"
+    },
+    {
+     "post_id": "2115297764758405295",
+     "handle": "HimjaParekh",
+     "posted_at": "2026-10-28T04:21:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "official-indiannavy",
+   "posts": [
+    {
+     "post_id": "2116570221037445178",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-31T16:37:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116526500501680319",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-31T13:43:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: INS Kesari water-ingress incident report; no cost grade applies under the C1 rule"
+    },
+    {
+     "post_id": "2116497070907666540",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-31T11:46:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116485258824880157",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-31T10:59:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: retweet of same BIMSTEC MSE event"
+    },
+    {
+     "post_id": "2116476435783409993",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-31T10:24:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same BIMSTEC MSE event as kept 2116404058965852277"
+    },
+    {
+     "post_id": "2116382805504692359",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-31T04:12:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116141067225706595",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-30T12:12:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: Mauritius port call (Africa, out of scope)"
+    },
+    {
+     "post_id": "2116112357168713918",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-30T10:17:56.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116051121701806348",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-30T06:14:36.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115823172029419928",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-29T15:08:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115769648209956878",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-29T11:36:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115749071688253924",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-29T10:14:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115735527861506405",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-29T09:20:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: Oman staff talks (West Asia, out of scope)"
+    },
+    {
+     "post_id": "2115646157930238452",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-29T03:25:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115424329664286853",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-28T12:43:57.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115404744302960954",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-28T11:26:08.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115109715198042450",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T15:53:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2115109689906381149",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T15:53:41.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115068601262809305",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T13:10:25.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115047710680338660",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T11:47:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115020459540713622",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T09:59:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: same 1TS Colombo port call as kept 2116051121701806348"
+    },
+    {
+     "post_id": "2115017659448434876",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T09:47:59.000Z",
+     "decision": "dropped",
+     "reason": "dropped: Sea Vigil planning conference; C1 with no gap tag"
+    },
+    {
+     "post_id": "2114920410781450594",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-27T03:21:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114740926182719954",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-26T15:28:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114673615241392387",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-26T11:00:53.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114662834856444037",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-26T10:18:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114649023454081406",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-26T09:23:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114571503278899604",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-26T04:15:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: Maldives leg (W theatre) carried as quoted text in kept 2116051121701806348"
+    },
+    {
+     "post_id": "2114286749656764522",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-25T09:23:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114247335584948430",
+     "handle": "indiannavy",
+     "posted_at": "2026-10-25T06:47:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "posts": [
+    {
+     "post_id": "2116429380410851656",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-31T07:17:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116145271445008518",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-30T12:28:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116139337742209129",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-30T12:05:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: reply or commentary with no new reported event"
+    },
+    {
+     "post_id": "2116139322558624232",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-30T12:05:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116079016558174276",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-30T08:05:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115809477622632463",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-29T14:14:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115682617224048741",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-29T05:50:18.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115478224105050551",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-28T16:18:06.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2115318269238497648",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-28T05:42:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115304680960192584",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-28T04:48:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115115739875357079",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-27T16:17:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115086511834333276",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-27T14:21:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114740622603223160",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-26T15:27:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114704768396620209",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-26T13:04:40.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114622157632446515",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-26T07:36:24.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114621303236005967",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-26T07:33:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114620484180725868",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-26T07:29:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114229373947511181",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-25T05:35:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114198870142091512",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-10-25T03:34:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "official-MEAIndia",
+   "posts": [
+    {
+     "post_id": "2116591977844412797",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T18:03:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116587162095489233",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T17:44:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116587147063107609",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T17:44:34.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116579284198543662",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T17:13:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116579215667826983",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T17:13:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116524367203201232",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T13:35:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116495229536932154",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T11:39:19.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116415426083316114",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T06:22:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116415414913859827",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T06:22:10.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116415268360729067",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T06:21:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116404058965852277",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T05:37:03.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2116403116723806385",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T05:33:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate MEA post of same BIMSTEC MSE"
+    },
+    {
+     "post_id": "2116366320904355933",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T03:07:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116324670249312351",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T00:21:35.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116324656466776157",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T00:21:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116324642172588047",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T00:21:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116324629845598285",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T00:21:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116324612862832797",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T00:21:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116324595750027772",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-31T00:21:17.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116216535048200473",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-30T17:11:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116185004632064296",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-30T15:06:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2116172268481249571",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-30T14:16:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115823899887964475",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-29T15:11:42.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115779887315448022",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-29T12:16:49.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115764828090540054",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-29T11:16:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115487407659425856",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T16:54:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115486926908322170",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T16:52:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115486864358735960",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T16:52:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115461084991926502",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T15:10:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115445641669411133",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T14:08:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115398718132531346",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T11:02:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115398622678487106",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T11:01:48.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115398604781388123",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T11:01:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115394807745089870",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T10:46:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115362083353321693",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T08:36:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115362060674687301",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T08:36:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115265555817246941",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-28T02:13:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115118032876167284",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T16:26:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115110184175706314",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T15:55:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115110103233998941",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T15:55:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115107220811857938",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T15:43:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115091025064804434",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T14:39:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115058956309872765",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T12:32:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115039073618591883",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T11:13:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115038950964563973",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T11:12:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115038838854930669",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T11:12:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115038313900019731",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T11:10:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2115014716833538133",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T09:36:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114969011175997720",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T06:34:41.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    },
+    {
+     "post_id": "2114968815226548459",
+     "handle": "MEAIndia",
+     "posted_at": "2026-10-27T06:33:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, or outside eastern scope)"
+    }
+   ]
+  }
+ ]
+}
