@@ -1,0 +1,532 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "daily",
+ "window_start": "2026-12-07",
+ "window_end": "2026-12-08",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 4,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-06T18:30:00Z end 2026-12-07T13:22:46.000Z]"
+   ],
+   "posts_returned": 41,
+   "capped": true
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-06T18:30:00Z end 2026-12-07T07:44:24.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-06T18:30:00Z end 2026-12-07T01:22:40.000Z]"
+   ],
+   "posts_returned": 26,
+   "capped": true
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-06T18:30:00Z end 2026-12-06T19:10:21.000Z]"
+   ],
+   "posts_returned": 29,
+   "capped": true
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 8,
+   "capped": false
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 24,
+   "capped": false
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-06T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-06T18:30:00Z end 2026-12-07T08:52:15.000Z]"
+   ],
+   "posts_returned": 38,
+   "capped": true
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 7,
+   "capped": false
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 15,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-12-06T18:30:00Z]"
+   ],
+   "posts_returned": 9,
+   "capped": false
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2129862262085267594",
+   "url": "https://x.com/AndhraVault/status/2129862262085267594",
+   "handle": "AndhraVault",
+   "posted_at": "2026-12-07T08:55:08.000Z",
+   "text": "🚨Andhra Pradesh is moving forward with a proposed defence manufacturing facility by Bharat Dynamics Limited (BDL) at Donakonda in Prakasam district.\n\nA DRDO team recently inspected the proposed site and urged district authorities to facilitate the handover of 1,400 acres within a month. The government has released an initial ₹20 crore to APIIC towards land purchase.\n\n🔹Land requirement: 1,400 acres\n🔹Proposed investment: ₹1,200 crore\n🔹Planned facilities: Propellant production centre and weapon system integration unit\n🔹Project timeline: Proposed completion in 48 months, in two phases\n🔹Land allocation: 1,200 acres for the industrial facility and 200 acres for a staff township\n\nThe project could generate direct and indirect employment while strengthening Andhra Pradesh's position in India's defence manufacturing ecosystem.\n\n#AndhraPradesh #Defence #Manufacturing",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports a proposed BDL defence facility at Donakonda, Andhra Pradesh (1,400 acres, Rs 1,200 crore proposed, Rs 20 crore released for land) with propellant and weapon-integration units.",
+   "pillars": [
+    "P7"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129920039885427199",
+   "url": "https://x.com/np_nationpress/status/2129920039885427199",
+   "handle": "np_nationpress",
+   "posted_at": "2026-12-07T12:44:44.000Z",
+   "text": "CMO Odisha flags ₹981.96 crore Paradip berth upgrade\n\nThe Chief Minister's Office of Odisha said a ₹981.96 crore project will mechanise two berths at Paradip Port to boost cargo capacity.\n\nhttps://t.co/iHRn11pUDM https://t.co/uVwOG7XZ27",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports Odisha CMO flagging a Rs 981.96 crore project to mechanise two berths at Paradip Port to raise cargo capacity.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130044112250482718",
+   "url": "https://x.com/cslcochin/status/2130044112250482718",
+   "handle": "cslcochin",
+   "posted_at": "2026-12-07T20:57:45.000Z",
+   "text": "CSL had the honour of welcoming H.E. Mr. Lee Seong-ho, Ambassador of the Republic of Korea to India, by Mr Jose VJ, CMD, CSL at it's Kochi facility. \n\nThe visit provided an opportunity to acknowledge the longstanding Indo-Korean partnership & #reaffirmed the importance of strengthening bilateral cooperation in the maritime, shipbuilding & training sectors.\n\nCSL under @shipmin_india remains committed to fostering international partnerships, leveraging technological capabilities & contributing to India’s growing maritime ambitions through collaboration with global maritime stakeholders.\n\n#CSL #IndiaKoreaRelations #MaritimeCooperation #Shipbuilding #Training #GlobalPartnerships #MaritimeIndia",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Cochin Shipyard hosted the Republic of Korea Ambassador at Kochi; both sides reaffirmed cooperation in maritime, shipbuilding and training.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "South Korea",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129871655627542867",
+   "url": "https://x.com/BJPSCMorcha/status/2129871655627542867",
+   "handle": "BJPSCMorcha",
+   "posted_at": "2026-12-07T09:32:28.000Z",
+   "text": "A major boost to India’s indigenous defence manufacturing capabilities! 🇮🇳\n\nAssam is set to host Northeast India’s first defence manufacturing facility at Tulsibari, Rangia, backed by an initial investment of ₹50 crore.\n\nOnce fully operational, the facility is projected to manufacture annually:\n• 5,000 rapidly deployable prefabricated structures\n• 300 underground bunkers and protective structures\n• 100 counter-drone systems\n• 1,500 drones\n\nThe project is also expected to generate up to 500 jobs and create opportunities for local industries and MSMEs.\n\nUnder the visionary leadership of PM Shri @narendramodi ji, India is advancing towards self-reliance in defence manufacturing, strengthening its capabilities while opening new avenues of industrial growth in the Northeast.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports a defence manufacturing facility at Tulsibari, Rangia, Assam with an initial Rs 50 crore investment, described as Northeast India's first.",
+   "pillars": [
+    "P7"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E5",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129762243923628347",
+   "url": "https://x.com/LuharQA/status/2129762243923628347",
+   "handle": "LuharQA",
+   "posted_at": "2026-12-07T02:17:42.000Z",
+   "text": "🇮🇳 NAVY GETS 2ND DIVING SUPPORT CRAFT: DSC A21\n\n📌 WHAT: DSC A21, second of five Diving Support Craft, delivered to the Indian Navy\n🏢 WHO: Built by Titagarh Rail Systems Ltd (TRSL), Kolkata, through its naval arm TNSL\n📅 WHEN: Delivered 20 Nov 2026 at Naval Dockyard, Mumbai\n\n🎯 https://t.co/cSViFifkJe",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-11-20",
+   "summary": "Post reports DSC A21, second of five Diving Support Craft, built by Titagarh Rail Systems (Kolkata) through TNSL and delivered to the Navy at Naval Dockyard, Mumbai on 20 Nov 2026: an eastern-yard build delivered on the western seaboard.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130027615012696148",
+   "url": "https://x.com/dillipmahapatra/status/2130027615012696148",
+   "handle": "dillipmahapatra",
+   "posted_at": "2026-12-07T19:52:12.000Z",
+   "text": "The Kharga Corps of the Indian Army’s Western Command conducted a joint exercise with an Apache attack helicopter squadron of the Indian Air Force, showcasing enhanced joint training, seamless inter service coordination and integrated execution of multi domain operations. https://t.co/aDbwkIjE7P",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Army Western Command's Kharga Corps held a joint exercise with an IAF Apache squadron; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [
+    "Air Force"
+   ],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2129814029065719957",
+   "url": "https://x.com/DelhiDiplomacy/status/2129814029065719957",
+   "handle": "DelhiDiplomacy",
+   "posted_at": "2026-12-07T05:43:29.000Z",
+   "text": "At Tirupati, Modi told police chiefs to build a 10-year roadmap: AI voice-clone fraud, undersea cable security, economic crimes, a drug-free India by 2029. Shah wants a pan-India CCTV grid and PRAHAAR down to police stations. #NationalSecurity",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports the PM, at a police chiefs' meeting in Tirupati, listed undersea cable security among items for a 10-year roadmap.",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "submarine_cables",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129918493277737118",
+   "url": "https://x.com/RakshaSamachar/status/2129918493277737118",
+   "handle": "RakshaSamachar",
+   "posted_at": "2026-12-07T12:38:35.000Z",
+   "text": "🔥 Exercise Rudra Shakti: Indian Army Demonstrates Combat Capabilities Before 32 Countries\nThe Indian Army's Black Mace Brigade held a major combat demonstration at the Pokhran firing range in Rajasthan, showcasing its integrated firepower and battlefield manoeuvres before foreign defence journalists from 32 countries.\nThe demonstration featured indigenous next-generation military equipment, precision strikes and coordinated combat capabilities, highlighting the growing role of homegrown technologies in India's military preparedness.\nThe exercise reflects the Army's focus on combining indigenous defence systems, operational integration and technological innovation to strengthen its future combat capabilities.\n#ExerciseRudraShakti #IndianArmy #BlackMaceBrigade #Pokhran #MilitaryFirepower #DefenceTechnology #Indigenisation #IndianDefence #RakshaSamachar @adgpi @IaSouthern",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Army Black Mace Brigade held Exercise Rudra Shakti demonstration at Pokhran before journalists from 32 countries; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2129814086636777752",
+   "url": "https://x.com/alllaboveboard/status/2129814086636777752",
+   "handle": "alllaboveboard",
+   "posted_at": "2026-12-07T05:43:42.000Z",
+   "text": "Yogayatan Ports-Man Infraconstruction set to win ₹698 crore dry bulk cargo handling contract at Paradip Port https://t.co/PDt6gqqsTw",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports Yogayatan Ports-Man Infraconstruction is set to win a Rs 698 crore dry bulk cargo handling contract at Paradip Port.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129846803650822555",
+   "url": "https://x.com/hdhingraclicks/status/2129846803650822555",
+   "handle": "hdhingraclicks",
+   "posted_at": "2026-12-07T07:53:43.000Z",
+   "text": "A formidable presence on the tarmac  🇮🇳\n\nSu-30MKI of the Indian Air Force, captured during Exercise Veer Guardian 2026 at Air Force Station Jodhpur.\n\n#IndianAirForce #sukhoi #exveergaurdian https://t.co/jQlCtxHUb5",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post shows an IAF Su-30MKI during Exercise Veer Guardian 2026 at Air Force Station Jodhpur; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Air Force",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2129960176853942364",
+   "url": "https://x.com/vocpa_tuticorin/status/2129960176853942364",
+   "handle": "vocpa_tuticorin",
+   "posted_at": "2026-12-07T15:24:13.000Z",
+   "text": "A week of growth, global partnerships and operational milestones at V.O. Chidambaranar Port Authority!\n\nFrom recording 22.35% growth in cargo traffic during November 2026 and achieving the fastest-ever handling of 30 MMT of cargo to setting a new single-day cargo handling record, the week marked significant progress in the Port’s operational performance.\n\nThe week also witnessed strengthened India–South Korea maritime ties through high-level engagements with the Korean Ambassador and industry representatives, discussions on investment opportunities and the proposed Shipbuilding Cluster at Tuticorin. Further initiatives included collaboration with CBIC on technology-driven cargo inspection, skill development and employment generation under the Port’s CSR programme, and safety workshops across port operations.\n\nThe Port also continued its focus on employee well-being, health awareness, workplace safety and inclusive development through various initiatives.\n\nWatch this week’s highlights for a glimpse of the key developments and achievements at VOC Port.\n\n@PMOIndia\n@sarbanandsonwal\n@Shantanu_bjp\n@shipmin_india\n@susanta35\n\n#VOCPort #MaritimeIndia #PortLedDevelopment #MaritimeGrowth #ViksitBharat2047",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "V.O. Chidambaranar Port (Tuticorin) weekly update reports 22.35% November cargo growth and engagements with the Korean Ambassador and industry on investment and a proposed Tuticorin shipbuilding cluster.",
+   "pillars": [
+    "P6",
+    "P4"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E1",
+   "actor": "South Korea",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129880961403990234",
+   "url": "https://x.com/RakshaSamachar/status/2129880961403990234",
+   "handle": "RakshaSamachar",
+   "posted_at": "2026-12-07T10:09:27.000Z",
+   "text": "🇮🇳 Indian Navy to Commission Indigenous Diving Support Craft A21 on December 8...\nThe Indian Navy will commission Diving Support Craft (DSC) A21 in Mumbai on 8 December 2026 under the aegis of the Western Naval Command.\nIndigenously designed and constructed, the vessel will be formally inducted into the Navy in the presence of Vice Admiral Sanjay Vatsayan, Flag Officer Commanding-in-Chief, Western Naval Command.\nThe commissioning marks another addition to the Indian Navy's fleet of indigenously developed vessels.\n#IndianNavy #DSCA21 #DivingSupportCraft #AatmanirbharBharat #MakeInIndia #IndigenousShipbuilding #WesternNavalCommand #IndianDefence #DefenceNews",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "Post reports the Navy will commission Diving Support Craft DSC A21 in Mumbai on 8 Dec 2026 under Western Naval Command.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2129917224706080892",
+   "url": "https://x.com/MazagonDockLtd/status/2129917224706080892",
+   "handle": "MazagonDockLtd",
+   "posted_at": "2026-12-07T12:33:32.000Z",
+   "text": "MDL had the privilege of welcoming a distinguished French parliamentary delegation led by @J_M_Jacques , Chairman of the National Defence and Armed Forces Committee of the French National Assembly.\n\nThe delegation interacted with Capt. Jagmohan, IN (Retd.), Chairman &amp; Managing https://t.co/YiIiEGqIru",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Mazagon Dock hosted a French parliamentary delegation led by the chair of the French National Assembly's defence committee.",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "Other",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "DSC A21 commissioning under Western Naval Command announced for 8 Dec; no eastern commissioning by homeport command in window."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "No Indian Navy port call with theatre detail reported in window."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No DAC approval by service reported in window."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "Exercise Veer Guardian 2026 seen without partner detail in the post; no maritime exercise by partner region in window."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "DSC A21 (Kolkata-built, delivered Mumbai) is one east-west data point; no post compared eastern and western yard orders."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "Paradip berth and V.O. Chidambaranar cargo growth reported, but no east-coast throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "Undersea cable security mentioned at national level; no post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "No post listed IFC-IOR liaison officer counts in window."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "Army and Air Force exercises seen as denominator only; no post gave a maritime support share."
+  }
+ ]
+}
