@@ -1,0 +1,474 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "daily",
+ "window_start": "2026-12-08",
+ "window_end": "2026-12-09",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 16,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-12-07T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 7,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-07T18:30:00Z]",
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-07T18:30:00Z end 2026-12-07T18:58:00.000Z]"
+   ],
+   "posts_returned": 26,
+   "capped": true
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-07T18:30:00Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-07T18:30:00Z end 2026-12-08T08:30:00.000Z]"
+   ],
+   "posts_returned": 39,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 7,
+   "capped": false
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 24,
+   "capped": false
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 7,
+   "capped": false
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-07T18:30:00Z]",
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-07T18:30:00Z end 2026-12-08T08:13:27.000Z]"
+   ],
+   "posts_returned": 44,
+   "capped": true
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-07T18:30:00Z]",
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-07T18:30:00Z end 2026-12-08T07:35:20.000Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-07T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-07T18:30:00Z end 2026-12-08T06:15:00.000Z]"
+   ],
+   "posts_returned": 83,
+   "capped": true
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 18,
+   "capped": false
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-12-07T18:30:00Z]"
+   ],
+   "posts_returned": 19,
+   "capped": false
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2130011487909658764",
+   "url": "https://x.com/Notjustheadline/status/2130011487909658764",
+   "handle": "Notjustheadline",
+   "posted_at": "2026-12-07T18:48:07.000Z",
+   "text": "🚨 Indian Navy Deploys 20 Warships in Arabian Sea: India Emerges as a Key Guardian of Maritime Security and Global Trade\n\nIndia's deployment of nearly 20 warships in the Arabian Sea under Operation Urja Suraksha reflects its growing maritime strength amid escalating tensions in https://t.co/r64o9YEgqA",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports nearly 20 Indian warships deployed in the Arabian Sea under Operation Urja Suraksha (western control).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C4",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130173644076966341",
+   "url": "https://x.com/DcmContainers/status/2130173644076966341",
+   "handle": "DcmContainers",
+   "posted_at": "2026-12-08T05:32:28.000Z",
+   "text": "India’s container infrastructure is expanding. The approved second container terminal at Kamarajar Port is planned to add 2 million TEUs of annual handling capacity. More capacity brings new questions around equipment and cargo flows. #Ports",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports an approved second container terminal at Kamarajar Port planned to add 2 million TEUs of annual capacity.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130256365868478927",
+   "url": "https://x.com/CSDR_India/status/2130256365868478927",
+   "handle": "CSDR_India",
+   "posted_at": "2026-12-08T11:01:10.000Z",
+   "text": "🚨New Report🚨\n\nRead our latest report, \"Selling Without Strings\nIndia’s Defense Exports and Defense Diplomacy in Southeast Asia\" by @Gaurav_SNI \n\n🔗https://t.co/uusfLTdqI9\n\n🔺India has now sold BrahMos missiles to the Philippines, Vietnam, and Indonesia, about $1.63 billion in https://t.co/j56M0heMTh",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "CSDR report post states India has sold BrahMos to the Philippines, Vietnam and Indonesia, about $1.63 billion, as part of defence exports to Southeast Asia.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "asean_at_sea",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": "CSDR report 'Selling Without Strings: India's Defense Exports and Defense Diplomacy in Southeast Asia'",
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130265749063360548",
+   "url": "https://x.com/indiannavy/status/2130265749063360548",
+   "handle": "indiannavy",
+   "posted_at": "2026-12-08T11:38:27.000Z",
+   "text": "Another proud moment for India’s maritime strength!\n\nThe #IndianNavy proudly commissioned the second Diving Support Craft, DSC A21, at Naval Dockyard, Mumbai today. The Ceremony was presided over by VAdm Sanjay Vatsayan, #FOCINC #WNC, and conducted by RAdm Vidhyadhar Harke, #FOMA.\n\nA Catamaran-hull ship fitted with state-of-the-art Diving Equipment - the vessel would play a vital role in undertaking critical diving missions in coastal waters including underwater repairs, inspections & harbour clearances.\n \nBuilt indigenously by M/s Titagarh Rail Systems Limited, DSC A21 also represents India’s growing maritime strength, niche engineering capabilities, rapid rise of nation’s private sector and the potential of #AatmanirbharBharat. \n\nDetails\nhttps://t.co/aBn1KphypV\n\n@IN_WNC @IN_HQMNA",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "Navy commissioned DSC A21, second Diving Support Craft, at Naval Dockyard Mumbai under Western Naval Command; built by Titagarh Rail Systems; for coastal diving, underwater repair and harbour clearance.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130282499507151106",
+   "url": "https://x.com/IndiaInNepal/status/2130282499507151106",
+   "handle": "IndiaInNepal",
+   "posted_at": "2026-12-08T12:45:01.000Z",
+   "text": "The 20th edition of India-Nepal Joint Military Exercise ‘Surya Kiran’ concluded today at Saljhandi (Nepal) after two weeks of intensive joint training.  It served to enhance mutual coordination, operational synergy and interoperability in areas such as counter terrorism and https://t.co/aYWf581roi",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "20th India-Nepal joint military exercise Surya Kiran concluded at Saljhandi, Nepal; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2130285209103016288",
+   "url": "https://x.com/skynewsagra/status/2130285209103016288",
+   "handle": "skynewsagra",
+   "posted_at": "2026-12-08T12:55:47.000Z",
+   "text": "NELLIE, ASSAM, INDIA: MUSLIM CLASHES WITH POLICE OFFICERS OVER THE PROPOSED DEFENCE PARK, WHICH INCLUDES TATA SEMICONDUCTOR FACTORY\n\nTuesday, 8th December 2026 https://t.co/x9WBpQjzPZ",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "Post reports clashes with police at Nellie, Assam over the proposed Defence Park, which it says includes a Tata semiconductor factory.",
+   "pillars": [
+    "P7"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E5",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "ne_chips_defence",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130302780187541812",
+   "url": "https://x.com/infradex_india/status/2130302780187541812",
+   "handle": "infradex_india",
+   "posted_at": "2026-12-08T14:05:36.000Z",
+   "text": "🚨 BIG PUSH FOR GREAT NICOBAR! 🇮🇳\n\nUnion Cabinet approves ₹14,700 crore for common infrastructure of the proposed 149.6 sq km greenfield township, supporting India's ambitious plan to develop the island into a major strategic, commercial and maritime hub.\n\n#GreatNicobarProject https://t.co/HWtIwCZq1G",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports Union Cabinet approval of Rs 14,700 crore for common infrastructure of the proposed 149.6 sq km Great Nicobar greenfield township, described as a strategic, commercial and maritime hub.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E2",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "great_nicobar_dual_use",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130324724819615847",
+   "url": "https://x.com/timesofindia/status/2130324724819615847",
+   "handle": "timesofindia",
+   "posted_at": "2026-12-08T15:32:48.000Z",
+   "text": "The Philippines wants more BrahMos missiles from India — and this time, it wants them on its warships!\n\nAfter acquiring India's land-based BrahMos coastal missile systems, Manila is now seeking the naval variant to strengthen its maritime defences amid escalating tensions with China in the South China Sea.\n\nWith an original $375 million deal already underway and a potential follow-on deal worth up to $800 million reportedly under discussion, the India-Philippines defence partnership is entering a bigger phase.\n\nCan ship-launched BrahMos give the Philippines a stronger deterrent against China's naval might? And could this deal open the door for India's defence exports across Southeast Asia?\n\nWATCH THE FULL STORY HERE - https://t.co/8If8Ii6vSw\n\n@prasadaditi  \n\n#brahmos #philippines #china #southchinasea #india #indiannavy #manila #brahmosmissile #navalbrahmos #indopacific #chinaphilippines #maritimesecurity #indiaphilippines #timesaxis #toi",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports the Philippines seeking the ship-launched BrahMos variant after its land-based coastal systems ($375 million deal), with a follow-on of up to $800 million reportedly under discussion.",
+   "pillars": [
+    "P6",
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "ASEAN member",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "asean_at_sea",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130339834615250984",
+   "url": "https://x.com/PTI_News/status/2130339834615250984",
+   "handle": "PTI_News",
+   "posted_at": "2026-12-08T16:32:51.000Z",
+   "text": "STORY | IAF begins 6-day flying exercise at Uttarakhand's Chinyalisaur airstrip\n\nSix-day 'North India Hills Training Flying Exercise' by the Indian Air Force (IAF) has commenced at the strategically vital Chinyalisaur airstrip located near the India-China border in Uttarkashi https://t.co/ncAqmkeytw",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "IAF began a six-day North India Hills Training Flying Exercise at Chinyalisaur airstrip, Uttarkashi; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Air Force",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2130349888131264620",
+   "url": "https://x.com/Resonant_News/status/2130349888131264620",
+   "handle": "Resonant_News",
+   "posted_at": "2026-12-08T17:12:47.000Z",
+   "text": "🚨 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: The Cabinet clears major infrastructure development for Great Nicobar Island.\n\n🇮🇳 || The project will boost troop mobility, military deployment and rapid logistics in a strategically vital region.\n\n🛰️ Great Nicobar lies close to the Malacca Strait, one of the world’s most important maritime chokepoints.\n\n🚚 Improved infrastructure will enable faster movement of personnel, equipment and supplies.\n\n⚓ The development strengthens India’s forward posture across the eastern maritime approaches.\n\n🛡️ Enhanced logistics capacity supports operational readiness and regional security.\n\n⚡ Great Nicobar is emerging as a critical node in India’s strategic maritime architecture.\n\n📍 @ResonantNews",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports Cabinet clearance of major infrastructure for Great Nicobar, framed as supporting troop mobility, military deployment and logistics near the Malacca Strait.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E2",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "great_nicobar_dual_use",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130393208945619053",
+   "url": "https://x.com/Netra_Assam/status/2130393208945619053",
+   "handle": "Netra_Assam",
+   "posted_at": "2026-12-08T20:04:56.000Z",
+   "text": "Nellie: Condemn the stones. Publish the records.\n\nOn 8 December, a protest over land for the proposed Defence Park turned violent at Bhogdoba Habi, near Nellie. Police personnel and officials were reportedly attacked, and vehicles vandalised.\n\nAttacking officials is a crime. It demands impartial and lawful action.\n\nBut the violence did not create the land question. It exposed it.\n\nWhat is on record:\n\n🔸On 3 November, the Assam Cabinet approved approximately 6,000 bighas for a proposed Defence Park.\n\n🔸Government says the land belongs to it. Residents claim they have cultivated it for generations and paid land revenue, despite having no pattas.\n\n🔸Minister Pijush Hazarika has reportedly said that consultations were held over three months, with 100–150 people attending meetings, and that villagers agreed to vacate. Around 273 households are reportedly affected.\n\n🔸Fifteen-day eviction notices were reportedly served on the day of the confrontation.\n\nWhat remains to be publicly established:\n\n1. Plot-wise land ownership and revenue records.\n2. A verified list of all affected households.\n3. The legal basis and applicable provisions for the eviction notices.\n4. A transparent compensation and rehabilitation plan.\n\nAttendance at meetings is not proof of consent from every affected household. Nor does the absence of a patta automatically extinguish every claim arising from long-standing occupation.\n\nDefence manufacturing can create opportunities for Assam. But development must follow due process, respect lawful rights and provide transparency to those affected.\n\n@himantabiswa @CMOfficeAssam: Will the government publish the land records, legal basis for eviction and rehabilitation plan before proceeding further?\n\n@sharmasupriya @sardesairajdeep @SankarshanT @KDscribe\n#Assam #Bhogdoba #Nellie",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "Post reports a violent protest at Bhogdoba near Nellie, Assam over land for a proposed Defence Park (about 6,000 bighas approved by Assam Cabinet on 3 Nov; about 273 households reportedly affected) and asks for land records and a rehabilitation plan.",
+   "pillars": [
+    "P7"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E5",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "civil_military_friction",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "DSC A21 commissioned under Western Naval Command (Mumbai); no eastern commissioning by homeport command in window."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "No Indian Navy port call with theatre detail reported in window."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No DAC approval by service reported in window."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "India-Nepal Surya Kiran (land) seen; no maritime exercise by partner region in window."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "No post compared eastern and western yard orders."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "Paradip PCI coal growth (19%) and rail rake plans, Haldia container record and Kamarajar terminal approval seen, but no east-coast throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "No post listed IFC-IOR liaison officer counts in window."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "IAF and Army exercises seen as denominator only; no post gave a maritime support share."
+  }
+ ]
+}

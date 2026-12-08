@@ -1,0 +1,1000 @@
+[... earlier output omitted: 1027 lines, 40351 characters dropped from the start ...]
+     "posted_at": "2026-12-08T12:03:53.000Z",
+     "decision": "dropped",
+     "reason": "dropped: PIB-authored/quoted: excluded by owner rule"
+    },
+    {
+     "post_id": "2130262710827061339",
+     "handle": "Science_nuts",
+     "posted_at": "2026-12-08T11:26:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130249711663862248",
+     "handle": "News9Tweets",
+     "posted_at": "2026-12-08T10:34:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130249123567923607",
+     "handle": "AkashvaniAIR",
+     "posted_at": "2026-12-08T10:32:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130233959665807427",
+     "handle": "genesis_chaos",
+     "posted_at": "2026-12-08T09:32:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130218008765448204",
+     "handle": "sanjeev__kapoor",
+     "posted_at": "2026-12-08T08:28:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130214160185315419",
+     "handle": "firststarhana",
+     "posted_at": "2026-12-08T08:13:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130207399558402251",
+     "handle": "africatechbrief",
+     "posted_at": "2026-12-08T07:46:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130196714049212653",
+     "handle": "khusi5626",
+     "posted_at": "2026-12-08T07:04:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130187023722156428",
+     "handle": "Indsamachar",
+     "posted_at": "2026-12-08T06:25:38.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130180202349416766",
+     "handle": "airnewsalerts",
+     "posted_at": "2026-12-08T05:58:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130178500892176502",
+     "handle": "NewsIADN",
+     "posted_at": "2026-12-08T05:51:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130174833493434610",
+     "handle": "ayushkm14",
+     "posted_at": "2026-12-08T05:37:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130162523265732623",
+     "handle": "MazagonDockLtd",
+     "posted_at": "2026-12-08T04:48:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130157954699604072",
+     "handle": "shorfoundation",
+     "posted_at": "2026-12-08T04:30:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130143919216468047",
+     "handle": "TheNS_Sai",
+     "posted_at": "2026-12-08T03:34:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130142830869827955",
+     "handle": "DSAlert",
+     "posted_at": "2026-12-08T03:30:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130142829951238417",
+     "handle": "newztrendzmedia",
+     "posted_at": "2026-12-08T03:30:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130142084804018541",
+     "handle": "OurYouthOrg",
+     "posted_at": "2026-12-08T03:27:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130124500000006527",
+     "handle": "Arun_Golaya",
+     "posted_at": "2026-12-08T02:17:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130114471477821446",
+     "handle": "DeepaSharma132",
+     "posted_at": "2026-12-08T01:37:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130020027718086723",
+     "handle": "matthewrquan",
+     "posted_at": "2026-12-07T19:22:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130019397632983515",
+     "handle": "matthewrquan",
+     "posted_at": "2026-12-07T19:19:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130012394839798073",
+     "handle": "KishNeil007",
+     "posted_at": "2026-12-07T18:51:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130009927947375075",
+     "handle": "Arindam_And_I",
+     "posted_at": "2026-12-07T18:41:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    }
+   ]
+  },
+  {
+   "name": "W",
+   "posts": [
+    {
+     "post_id": "2130416109195251892",
+     "handle": "AvinashKS14",
+     "posted_at": "2026-12-08T21:35:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130381940406792382",
+     "handle": "MAHESHDAGA",
+     "posted_at": "2026-12-08T19:20:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130377992232693957",
+     "handle": "PresOfPakistan",
+     "posted_at": "2026-12-08T19:04:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130305623074255267",
+     "handle": "wegro_app",
+     "posted_at": "2026-12-08T14:16:54.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130299981118787641",
+     "handle": "wegro_app",
+     "posted_at": "2026-12-08T13:54:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130296968610296158",
+     "handle": "DDNewslive",
+     "posted_at": "2026-12-08T13:42:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130296358502539390",
+     "handle": "RNA_NewsMedia",
+     "posted_at": "2026-12-08T13:40:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130283151603945576",
+     "handle": "uniindianews",
+     "posted_at": "2026-12-08T12:47:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130281365962883464",
+     "handle": "NewsIADN",
+     "posted_at": "2026-12-08T12:40:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130279826544275738",
+     "handle": "SudarshanNewsNE",
+     "posted_at": "2026-12-08T12:34:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130268884884504942",
+     "handle": "defnewsofficial",
+     "posted_at": "2026-12-08T11:50:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130259398799106508",
+     "handle": "VyomPallav",
+     "posted_at": "2026-12-08T11:13:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130249965624803609",
+     "handle": "IndiaWarRoom_",
+     "posted_at": "2026-12-08T10:35:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130234688820367630",
+     "handle": "DDIndialive",
+     "posted_at": "2026-12-08T09:35:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130218850163864028",
+     "handle": "airnewsalerts",
+     "posted_at": "2026-12-08T08:32:06.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130215302533361958",
+     "handle": "DDIndialive",
+     "posted_at": "2026-12-08T08:18:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130188998094225808",
+     "handle": "the_news_21",
+     "posted_at": "2026-12-08T06:33:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130172410045550630",
+     "handle": "TheDailyPioneer",
+     "posted_at": "2026-12-08T05:27:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130172262284456046",
+     "handle": "dillipmahapatra",
+     "posted_at": "2026-12-08T05:26:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130166243131019689",
+     "handle": "mathrubhumieng",
+     "posted_at": "2026-12-08T05:03:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130162551975710749",
+     "handle": "ians_india",
+     "posted_at": "2026-12-08T04:48:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130160671115636975",
+     "handle": "ians_india",
+     "posted_at": "2026-12-08T04:40:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130160393930834277",
+     "handle": "PTI_News",
+     "posted_at": "2026-12-08T04:39:49.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130154347745181711",
+     "handle": "ians_india",
+     "posted_at": "2026-12-08T04:15:47.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130148673225121920",
+     "handle": "ians_india",
+     "posted_at": "2026-12-08T03:53:14.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130113489926779381",
+     "handle": "sana_ahmed4hme",
+     "posted_at": "2026-12-08T01:33:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130355862107557906",
+     "handle": "RobinFrancis",
+     "posted_at": "2026-12-08T17:36:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130355541423620565",
+     "handle": "RobinFrancis",
+     "posted_at": "2026-12-08T17:35:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130317204780650786",
+     "handle": "it_is_ananyaaa",
+     "posted_at": "2026-12-08T15:02:55.000Z",
+     "decision": "dropped",
+     "reason": "dropped: port throughput or operations data point with no cost grade; noted in missing_readings V7"
+    },
+    {
+     "post_id": "2130315225153081424",
+     "handle": "NewsIADN",
+     "posted_at": "2026-12-08T14:55:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130263630629532001",
+     "handle": "_saritathakur",
+     "posted_at": "2026-12-08T11:30:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: port throughput or operations data point with no cost grade; noted in missing_readings V7"
+    },
+    {
+     "post_id": "2130252913377431585",
+     "handle": "Nilima_Jaihind",
+     "posted_at": "2026-12-08T10:47:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130239154076484054",
+     "handle": "Hri0shi_ta0",
+     "posted_at": "2026-12-08T09:52:46.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130238973679214658",
+     "handle": "grok",
+     "posted_at": "2026-12-08T09:52:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130234232253665663",
+     "handle": "Aelith_01",
+     "posted_at": "2026-12-08T09:33:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130233690542477493",
+     "handle": "skynewsagra",
+     "posted_at": "2026-12-08T09:31:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130228454906056834",
+     "handle": "PreetiYada85206",
+     "posted_at": "2026-12-08T09:10:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130228138181378199",
+     "handle": "OmprakP3015",
+     "posted_at": "2026-12-08T09:09:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130224726102425725",
+     "handle": "CircleofSanatan",
+     "posted_at": "2026-12-08T08:55:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130214159317192912",
+     "handle": "Arunkr750",
+     "posted_at": "2026-12-08T08:13:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130202600217956526",
+     "handle": "ShwetaSing1wdc",
+     "posted_at": "2026-12-08T07:27:31.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130200028379795745",
+     "handle": "Arunk750",
+     "posted_at": "2026-12-08T07:17:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130196518489498075",
+     "handle": "grok",
+     "posted_at": "2026-12-08T07:03:21.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130194542695739458",
+     "handle": "DeenaDeviIND",
+     "posted_at": "2026-12-08T06:55:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130193156805431807",
+     "handle": "orfonline",
+     "posted_at": "2026-12-08T06:50:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: port throughput or operations data point with no cost grade; noted in missing_readings V7"
+    },
+    {
+     "post_id": "2130192911463743658",
+     "handle": "nidhin31313",
+     "posted_at": "2026-12-08T06:49:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130187889916989760",
+     "handle": "sehnayy",
+     "posted_at": "2026-12-08T06:29:04.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130186423835992149",
+     "handle": "Wakanda4vr",
+     "posted_at": "2026-12-08T06:23:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130186102409764961",
+     "handle": "Arunk750",
+     "posted_at": "2026-12-08T06:21:58.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130184348821262814",
+     "handle": "ORFKolkata",
+     "posted_at": "2026-12-08T06:15:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: port throughput or operations data point with no cost grade; noted in missing_readings V7"
+    },
+    {
+     "post_id": "2130181329706754174",
+     "handle": "Shivi678",
+     "posted_at": "2026-12-08T06:03:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130178017230233806",
+     "handle": "anil_248",
+     "posted_at": "2026-12-08T05:49:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130175002612056367",
+     "handle": "abhishek815716",
+     "posted_at": "2026-12-08T05:37:52.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130171048721268843",
+     "handle": "scorprian",
+     "posted_at": "2026-12-08T05:22:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130168099068686786",
+     "handle": "harshagujaratan",
+     "posted_at": "2026-12-08T05:10:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130162862127759374",
+     "handle": "Gurukulam2024",
+     "posted_at": "2026-12-08T04:49:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130159871643521028",
+     "handle": "Sheetal83879466",
+     "posted_at": "2026-12-08T04:37:44.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130151235131154502",
+     "handle": "jadiarahul",
+     "posted_at": "2026-12-08T04:03:25.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130150703742279948",
+     "handle": "HSunny75",
+     "posted_at": "2026-12-08T04:01:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130148928519913921",
+     "handle": "ag_arpit1",
+     "posted_at": "2026-12-08T03:54:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130141881376100789",
+     "handle": "Prashan65353108",
+     "posted_at": "2026-12-08T03:26:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130138111892193766",
+     "handle": "yogeshrdxreal",
+     "posted_at": "2026-12-08T03:11:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130124577913397377",
+     "handle": "FekuBuster",
+     "posted_at": "2026-12-08T02:17:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130114791767175210",
+     "handle": "badalta_bharat0",
+     "posted_at": "2026-12-08T01:38:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130113978118316269",
+     "handle": "badalta_bharat0",
+     "posted_at": "2026-12-08T01:35:22.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130060143853519323",
+     "handle": "MonaPatelT",
+     "posted_at": "2026-12-07T22:01:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130029890070270401",
+     "handle": "TBCNewsAction",
+     "posted_at": "2026-12-07T20:01:14.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130013852201087203",
+     "handle": "AdvAshutoshBJP",
+     "posted_at": "2026-12-07T18:57:30.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    }
+   ]
+  },
+  {
+   "name": "SVC",
+   "posts": [
+    {
+     "post_id": "2130355094155850001",
+     "handle": "nitinwelde",
+     "posted_at": "2026-12-08T17:33:29.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130352260165325160",
+     "handle": "Congress_HaiHum",
+     "posted_at": "2026-12-08T17:22:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130347291714412983",
+     "handle": "KishNeil007",
+     "posted_at": "2026-12-08T17:02:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130339834615250984",
+     "handle": "PTI_News",
+     "posted_at": "2026-12-08T16:32:51.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2130323284822839684",
+     "handle": "AugadhBhudeva",
+     "posted_at": "2026-12-08T15:27:05.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130315925467668666",
+     "handle": "RakshaSamachar",
+     "posted_at": "2026-12-08T14:57:50.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130315117040746507",
+     "handle": "trunk_news",
+     "posted_at": "2026-12-08T14:54:37.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130312308761006391",
+     "handle": "WIONews",
+     "posted_at": "2026-12-08T14:43:28.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130282499507151106",
+     "handle": "IndiaInNepal",
+     "posted_at": "2026-12-08T12:45:01.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2130278284781146227",
+     "handle": "xBharat",
+     "posted_at": "2026-12-08T12:28:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130248620549243200",
+     "handle": "NepaliArmyHQ",
+     "posted_at": "2026-12-08T10:30:23.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130218323443114333",
+     "handle": "elitepredatorss",
+     "posted_at": "2026-12-08T08:30:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130172100292100239",
+     "handle": "AsyncRishabh",
+     "posted_at": "2026-12-08T05:26:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130169654303961531",
+     "handle": "SouthAsiaIntel",
+     "posted_at": "2026-12-08T05:16:36.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130143968650498343",
+     "handle": "ApophisTB",
+     "posted_at": "2026-12-08T03:34:32.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130042828583489673",
+     "handle": "AzadPak1947",
+     "posted_at": "2026-12-07T20:52:39.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130030066885337255",
+     "handle": "Bharatdecode_",
+     "posted_at": "2026-12-07T20:01:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: off-scope or no qualifying event (keyword noise, commentary, non-maritime, West Asia/Africa, or outside eastern scope)"
+    },
+    {
+     "post_id": "2130027615012696148",
+     "handle": "dillipmahapatra",
+     "posted_at": "2026-12-07T19:52:12.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate: already in earlier run/backfill file"
+    }
+   ]
+  },
+  {
+   "name": "official-indiannavy",
+   "posts": [
+    {
+     "post_id": "2130265749063360548",
+     "handle": "indiannavy",
+     "posted_at": "2026-12-08T11:38:27.000Z",
+     "decision": "kept",
+     "reason": "kept: in-scope item recorded in run file"
+    },
+    {
+     "post_id": "2130223998231531687",
+     "handle": "indiannavy",
+     "posted_at": "2026-12-08T08:52:33.000Z",
+     "decision": "dropped",
+     "reason": "dropped: commemorative (Submarine Day / INS Kalvari anniversary), no new event"
+    },
+    {
+     "post_id": "2130129016455909614",
+     "handle": "indiannavy",
+     "posted_at": "2026-12-08T02:35:08.000Z",
+     "decision": "dropped",
+     "reason": "dropped: duplicate coverage of DSC A21 commissioning already recorded"
+    },
+    {
+     "post_id": "2130114899221311782",
+     "handle": "indiannavy",
+     "posted_at": "2026-12-08T01:39:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    }
+   ]
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "posts": [
+    {
+     "post_id": "2130340113020547428",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-12-08T16:33:57.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130286484653797604",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-12-08T13:00:51.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130285520660173222",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-12-08T12:57:01.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130282786745643028",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-12-08T12:46:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130153460201144632",
+     "handle": "SpokespersonMoD",
+     "posted_at": "2026-12-08T04:12:15.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    }
+   ]
+  },
+  {
+   "name": "official-MEAIndia",
+   "posts": [
+    {
+     "post_id": "2130346431211061372",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T16:59:03.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130343001293717579",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T16:45:26.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130328161439412255",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T15:46:27.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130327085575188615",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T15:42:11.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130320254874321098",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T15:15:02.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130316498850005424",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T15:00:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130311474073715029",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T14:40:09.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130297577568608606",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T13:44:56.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130280820057448560",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T12:38:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130275953326846103",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T12:19:00.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130268842308087811",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T11:50:45.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130267983150985576",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T11:47:20.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130257610808967678",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T11:06:07.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130237001555116228",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T09:44:13.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130232229913854227",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T09:25:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130208074074054838",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T07:49:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130203793828811009",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T07:32:16.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130168569166278914",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T05:12:18.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    },
+    {
+     "post_id": "2130156345374683205",
+     "handle": "MEAIndia",
+     "posted_at": "2026-12-08T04:23:43.000Z",
+     "decision": "dropped",
+     "reason": "dropped: official post with no eastern maritime content"
+    }
+   ]
+  }
+ ]
+}
