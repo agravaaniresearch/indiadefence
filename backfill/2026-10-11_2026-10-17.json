@@ -1,0 +1,726 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "backfill",
+ "window_start": "2026-10-11",
+ "window_end": "2026-10-17",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]"
+   ],
+   "posts_returned": 11,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]"
+   ],
+   "posts_returned": 21,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-16T17:59:15.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-16T16:04:13.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-16T05:03:31.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-14T12:57:13.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]"
+   ],
+   "posts_returned": 8,
+   "capped": false
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-15T15:32:40.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-16T15:07:38.000Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-16T05:01:00.000Z]"
+   ],
+   "posts_returned": 100,
+   "capped": true
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-10-10T18:30:00Z end 2026-10-15T06:15:34.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]"
+   ],
+   "posts_returned": 21,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "from:SpokespersonMoD [start 2026-10-10T18:30:00Z end 2026-10-13T14:16:38.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-10-10T18:30:00Z end 2026-10-17T18:30:00Z]",
+    "from:MEAIndia [start 2026-10-10T18:30:00Z end 2026-10-14T13:03:44.000Z]"
+   ],
+   "posts_returned": 50,
+   "capped": true
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2109207776270647748",
+   "url": "https://x.com/indiannavy/status/2109207776270647748",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-11T09:01:35.000Z",
+   "text": "🇮🇳⚓🇷🇺 #BridgesofFriendship\n#INDRA2026\n\n#IndianNavy’s indigenous stealth frigate #INSSahyadri arrived at Vladivostok, Russia, to participate in bilateral exercise #INDRA2026, scheduled from 13-18 Oct 26. The exercise aims to enhance maritime cooperation and interoperability between the Indian Navy and the Russian Federation Navy (RuFN).\n\nThe exercise will comprise professional interactions and operational engagements in harbour and at sea, strengthening mutual understanding and enhancing coordination in addressing shared maritime challenges.\n\nThe deployment is in consonance with India’s vision of #MAHASAGAR and builds upon the momentum of the 23rd India–Russia Annual Summit held in Dec 2025, further deepening the longstanding bonds of friendship and maritime partnership between the two nations.\n\n@IN_EasternFleet @IndEmbMoscow \n@SpokespersonMoD \n\nhttps://t.co/1xxlxvULmf",
+   "quoted_text": "Vladivostok warmly welcomes the Indian Navy ship Sahyadri.\n\nA ceremonial welcome by Russian Navy marked the ship’s arrival in the city, reflecting the spirit of friendship and maritime camaraderie between India and Russia.\n\n@MEAIndia @PMOIndia @IndEmbMoscow @sjaishankaroffc @indiannavy @vkumar1969",
+   "thread_text": [],
+   "event_date": "2026-10-11",
+   "summary": "Navy reports stealth frigate INS Sahyadri arrived at Vladivostok, Russia for bilateral exercise INDRA 2026 (13-18 Oct) with the Russian Federation Navy.",
+   "pillars": [
+    "P1",
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "port_visit_cadence",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": {
+    "date_in": "2026-10-11",
+    "date_out": null,
+    "ship": "INS Sahyadri",
+    "ship_class": null,
+    "parent_command": null,
+    "host_port": "Vladivostok",
+    "country": "Russia",
+    "grouping": null,
+    "activity": "Bilateral exercise INDRA 2026 (13-18 Oct 26)",
+    "firsts": null,
+    "partner_presence": "Russian Federation Navy"
+   },
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2109503302907949445",
+   "url": "https://x.com/pacific_reports/status/2109503302907949445",
+   "handle": "pacific_reports",
+   "posted_at": "2026-10-12T04:35:54.000Z",
+   "text": "The Philippines is pursuing deeper BrahMos cooperation with India, including technical support, maintenance and potential local production, although co-development remains unconfirmed.\n#indopacificreport #Philippines #India #BrahMos #DefenseCooperation https://t.co/AZGamXhrBk",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports the Philippines pursuing deeper BrahMos cooperation with India, including technical support, maintenance and potential local production; co-development unconfirmed.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "ASEAN member",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "asean_at_sea",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2109967193769451563",
+   "url": "https://x.com/indiannavy/status/2109967193769451563",
+   "handle": "indiannavy",
+   "posted_at": "2026-10-13T11:19:14.000Z",
+   "text": "A new milestone in indigenous warship construction!\n\nThe #IndianNavy is set to commission #Samarthak at Naval Base, Karwar, on 16 Oct 26. Built by @larsentoubro under the #MakeInIndia initiative, she is the first of four Multi-Purpose Vessels being inducted into the Navy.\n\nDesigned for maritime surveillance & patrol, 𝙎𝙖𝙢𝙖𝙧𝙩𝙝𝙖𝙠 will also support a range of missions, including LIMO, trials, autonomous systems operations and HADR, strengthening the Navy’s operational versatility and self-reliance.\n\n🔗 Read more\nhttps://t.co/1Qgo98upjt\n\n#AatmanirbharBharat \n\n@SpokespersonMoD",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-16",
+   "summary": "Navy announces commissioning of Samarthak, first of four Multi-Purpose Vessels built by L&T, at Naval Base Karwar on 16 Oct 26 for surveillance, trials, autonomous systems and HADR.",
+   "pillars": [
+    "P1",
+    "P3"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110057614499557853",
+   "url": "https://x.com/Indemb_Muscat/status/2110057614499557853",
+   "handle": "Indemb_Muscat",
+   "posted_at": "2026-10-13T17:18:32.000Z",
+   "text": "The second edition of multinational air exercise “Tarang Shakti”, hosted by the Indian Air Force in Jodhpur, India, concluded on 12 October 2026.\n\nThe exercise embodied India's deepening defence cooperation and military engagement, with air forces of 40 countries participating in a remarkable demonstration of cohesion, competence  and camaraderie. \n\nWe thank the Royal Air Force of Oman for its participation in Tarang Shakti 26. \n\nBlue Skies and Happy Landings !\n\n#TarangShakti26 #PowerInPartnership #IndiaOmanFriendship\n\n@IndianAirforce_ @MG_MOD_OMAN",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-12",
+   "summary": "Indian embassy reports multinational air exercise Tarang Shakti (2nd edition) hosted by the IAF in Jodhpur concluded on 12 Oct 2026; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Air Force",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2110167864879857668",
+   "url": "https://x.com/atla_kouhou_en/status/2110167864879857668",
+   "handle": "atla_kouhou_en",
+   "posted_at": "2026-10-14T00:36:38.000Z",
+   "text": "On October 13, State Minister of Defense Koyari delivered remarks at the Japan-India Defence Industry Forum, which brought together industry and government representatives from both Japan and India. The Minister noted that Japan and India have been steadily deepening their defence cooperation under their “Special Strategic and Global Partnership” and expressed his expectation for the further advancement of Japan-India defence industrial cooperation.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-13",
+   "summary": "Japan's State Minister of Defense spoke at the Japan-India Defence Industry Forum on 13 Oct, citing deepening defence cooperation and expecting further defence-industrial cooperation.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "Japan",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110195649417486346",
+   "url": "https://x.com/LuharQA/status/2110195649417486346",
+   "handle": "LuharQA",
+   "posted_at": "2026-10-14T02:27:03.000Z",
+   "text": "🇮🇳 INDIA'S SUBMARINE PUSH: P-75I IN FINAL STAGE, 3 MORE SCORPÈNES UNDER CONSIDERATION\n\nWHAT: Defence Secretary Rajesh Kumar Singh says Project-75(I), six new diesel-electric submarines with AIP, is \"at the final stage\" and awaiting a decision by the competent authority. He added that three more Scorpène (Kalvari-class) boats are also under consideration, but that proposal is less advanced.\n\nWHO: The Ministry of Defence, Mazagon Dock (MDL) and Germany's TKMS for P-75I. MDL is reported as the builder for the extra Scorpènes.\n\nWHEN: The Defence Secretary's comments were reported on 1 October 2026.\n\nTHE NUMBERS\nP-75I: reported at over ₹80,000 crore for 6 boats, about $8B.\n3 extra Scorpènes: earlier reports put them at about ₹36,000 crore, about $3.9B, excluding AIP fitment. Nothing has been signed.\nDRDO's indigenous AIP is planned for one existing Scorpène during a mid-life refit, expected around mid-2027.\nAn Indian-made combat system from NPOL is to be fitted across the fleet as boats go in for refit.\n\nWHY IT MATTERS: India's Scorpène line is slowing down and the Navy has few new conventional subs on the way. The extra Scorpènes are being considered because P-75I has taken so long.\n\nWILL THE EXTRA SCORPÈNES GET DRDO'S INDIGENOUS AIP? Not confirmed. DRDO's AIP is set to be tested on one existing Scorpène around mid-2027. Some reports say the new boats may get it too, but the Ministry hasn't said so, and the deal itself is still under consideration.\n\nWHAT WE DON'T KNOW\nWhen the cabinet will approve P-75I, and when the contract will be signed.\n\nWhether the extra Scorpène deal will go ahead.\nThe final AIP, weapons and battery fit of any new boats.\n\n📷 Photo Credit: @indiannavy\n\n#Project75I #Scorpene #IndianNavy #AIP #DRDO #MDL #Submarines #DefencewithIndia",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports the Defence Secretary saying Project-75(I) (six AIP submarines, MDL with TKMS) is at the final stage awaiting a decision, with three more Scorpenes under consideration.",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "navy_unanswered_asks",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110205387962221051",
+   "url": "https://x.com/TheMilObserverr/status/2110205387962221051",
+   "handle": "TheMilObserverr",
+   "posted_at": "2026-10-14T03:05:44.000Z",
+   "text": "India’s New Submarine Hunter: INS Mangrol Joins the Navy. 🇮🇳\n\nThe Indian Navy has commissioned its third Mahe class Anti Submarine Warfare Shallow Water Craft in Mumbai. Built by Cochin Shipyard Limited, INS Mangrol (P82) boasts over 80% indigenous content.\n\nIts sonar, lightweight torpedoes and anti-submarine rockets are designed to detect and counter submarines in shallow coastal waters, where larger warships face operational limitations.\n\nWith Pakistan inducting its first Chinese-built PNS Hangor and planning seven more Hangor-class submarines, these indigenous sub-hunting craft will be important for detecting underwater threats close to India’s coastline.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports the Navy commissioned INS Mangrol (P82), third Mahe-class ASW shallow water craft built by Cochin Shipyard, in Mumbai (western control).",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110222642695586156",
+   "url": "https://x.com/fuelmeupcc/status/2110222642695586156",
+   "handle": "fuelmeupcc",
+   "posted_at": "2026-10-14T04:14:18.000Z",
+   "text": "The Mazagon Dock MoU with NSHIPAP locks in Dugarajapatnam as MDL's anchor shipyard, and the ₹15,000 crore it's putting in is real money against a state estimate of ₹29,254 crore for the yard plus ₹9,513 crore more for the port side. Goa Shipyard's Machilipatnam piece is ₹8,000 crore and it's GSL's first facility outside Goa. The Union Cabinet also cleared a ₹69,725 crore shipbuilding package, which is the tailwind behind all three sites.",
+   "quoted_text": null,
+   "thread_text": [
+    "Andhra Pradesh working on Dugarajapatnam, Machilipatnam and Kakinada Shipbuilding Clusters spread in 5,520 Acres with 2.9 Million Gross Tones Capacity.\n\nDugarajapatnam: 1.2 MGT Capacity - Mazagon Docks\n🔸(2,170 Acres Port &amp; Shipyard) and 1350 Acres Ancillary Park\n\nMachilipatnam: https://t.co/U4qnAG9x3T"
+   ],
+   "event_date": null,
+   "summary": "Post reports a Mazagon Dock MoU with NSHIPAP making Dugarajapatnam (Andhra Pradesh) MDL's anchor shipyard, with Rs 15,000 crore from MDL against a state estimate of Rs 29,254 crore for the yard.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110262811767263349",
+   "url": "https://x.com/SpokespersonMoD/status/2110262811767263349",
+   "handle": "SpokespersonMoD",
+   "posted_at": "2026-10-14T06:53:55.000Z",
+   "text": "Raksha Mantri Shri @rajnathsingh, addressing the 1st ASEAN-India Defence Think Tank Forum in New Delhi on October 14, 2026, called for a peaceful, stable and rule-based Indo-Pacific founded on trust, respect for sovereignty and international law. He highlighted maritime cooperation, self-reliance and co-development as key to strengthening regional security and trusted partnerships.\n\nRead here: https://t.co/6fxZmTsm79",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-14",
+   "summary": "Defence Minister addressed the 1st ASEAN-India Defence Think Tank Forum in New Delhi on 14 Oct 2026, calling for a rule-based Indo-Pacific and highlighting maritime cooperation.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110591867461173310",
+   "url": "https://x.com/JapanJointStaff/status/2110591867461173310",
+   "handle": "JapanJointStaff",
+   "posted_at": "2026-10-15T04:41:28.000Z",
+   "text": "On 6 October, VCSJJS LTG SHIRAKAWA received a courtesy call from Vice Admiral Kochhar, Vice Chief of Naval Staff, India. They exchanged views on further promoting Japan-India defense cooperation and exchanges.🇯🇵🤝🏻🇮🇳\n\nFor more detail, see the below.\nhttps://t.co/W5aQVYFHw3 https://t.co/mHZW0PdBpk",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-06",
+   "summary": "Japan Joint Staff reports the Indian Vice Chief of Naval Staff called on its Vice Chief of Staff on 6 Oct to discuss Japan-India defence cooperation and exchanges.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "Japan",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110679688523968743",
+   "url": "https://x.com/SpokespersonMoD/status/2110679688523968743",
+   "handle": "SpokespersonMoD",
+   "posted_at": "2026-10-15T10:30:26.000Z",
+   "text": "The Ministry of Defence signed contracts worth Rs 4,106 crore on October 15, 2026, for GSAT-7C communication satellite capability for the Indian Air Force and Varunastra Heavy Weight Torpedoes for the @indiannavy. The contracts strengthen operational capabilities and advance Aatmanirbhar Bharat through indigenous defence manufacturing.\n\nRead here: https://t.co/vbNkwNxrEZ",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-15",
+   "summary": "MoD signed contracts worth Rs 4,106 crore on 15 Oct 2026 for GSAT-7C (IAF) and Varunastra heavyweight torpedoes for the Navy; no theatre stated.",
+   "pillars": [
+    "P8",
+    "P3"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [
+    "Air Force"
+   ],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": {
+    "code": "S3",
+    "supplier_country": "India",
+    "single_source": "unknown",
+    "rung": "unknown"
+   },
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2110719979662520682",
+   "url": "https://x.com/MissionAndhra/status/2110719979662520682",
+   "handle": "MissionAndhra",
+   "posted_at": "2026-10-15T13:10:33.000Z",
+   "text": "IAF Announces Suryalanka Training Exercise from December 1 to 24\n\n• The Indian Air Force will conduct operational training for its SAGW units at Suryalanka Air Force Station in Bapatla district from December 1 to 24, in two phases.\n• Training will run daily from 6 AM to 10 PM, with designated coastal and sea areas declared unsafe under the Seaward Artillery Practice Act, 1949.\n• Public access to specified Suryalanka beach areas will be restricted during the notified periods. Residents and visitors are advised to follow official warnings and safety instructions.\n\n#IndianAirForce #Suryalanka #Bapatla #IAFTraining #DefenceNews #AndhraPradesh #CoastalSafety #AirForceStation #PublicSafety #IndiaDefence\n\n@AKNarne @pdsdnn @straightarrow26 \n@talasilavsagar @Aishwaryathiri1 @sreenivas14c\n@das9official",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "IAF to run SAGW unit training at Suryalanka Air Force Station, Bapatla, 1-24 Dec, with coastal and sea areas declared unsafe; air defence training, no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Air Force",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2111057486304391467",
+   "url": "https://x.com/manas_muduli/status/2111057486304391467",
+   "handle": "manas_muduli",
+   "posted_at": "2026-10-16T11:31:40.000Z",
+   "text": "The Phase-I of the Western Dock project at Paradip Port, Odisha has been commissioned by Jindal Paradip Port Ltd (JPPL).\n\n- Total project cost: Rs 3,393 crore\n- Phase-I capacity: 12.5 MTPA\n- Total capacity after Phase-II: 25 MTPA\n- Designed to handle large Capesize vessels https://t.co/5NBiBvXeWw",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Phase-I (12.5 MTPA) of the Western Dock project at Paradip Port commissioned by Jindal Paradip Port Ltd; total cost Rs 3,393 crore, 25 MTPA after Phase-II, for Capesize vessels.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2111087330799034447",
+   "url": "https://x.com/MEAIndia/status/2111087330799034447",
+   "handle": "MEAIndia",
+   "posted_at": "2026-10-16T13:30:16.000Z",
+   "text": "The 4th India-Vietnam Security Dialogue was held in New Delhi on 16 October 2026. It was co-chaired by India's Deputy National Security Advisor, Mr. Pavan Kapoor and Vietnam’s Deputy Minister of Public Security, Senior Lieutenant General Pham The Tung.\n\nBoth sides undertook a comprehensive review covering, inter alia, economic security, maritime engagements, counter-terrorism, emerging technologies and cyber security. They also exchanged views on the regional and global security environment and reaffirmed closer collaboration on issues of mutual interest.",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-16",
+   "summary": "MEA reports the 4th India-Vietnam Security Dialogue in New Delhi on 16 Oct 2026, reviewing economic security, maritime engagements, counter-terrorism, technology and cyber security.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2111137534503973137",
+   "url": "https://x.com/IndiaDefWire/status/2111137534503973137",
+   "handle": "IndiaDefWire",
+   "posted_at": "2026-10-16T16:49:45.000Z",
+   "text": "INS Samarthak, the Indian Navy's first Multi-Purpose Vessel, was commissioned at Naval Base Karwar on Friday, with Vice President C P Radhakrishnan presiding.\n\nBuilt by L&T at Kattupalli, it is the first major warship from an Indian private shipyard, with over 75 percent indigenous content. Its main job: testing new sensors and weapons made by Indian industry.\n\nhttps://t.co/z7EQGYpLV9\n\n@indiannavy @SpokespersonMoD @larsentoubro\n\n#AatmanirbharBharat #IndianNavy",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-16",
+   "summary": "INS Samarthak, first Multi-Purpose Vessel, commissioned at Naval Base Karwar; built by L&T at Kattupalli (east coast), first major warship from an Indian private yard, over 75 percent indigenous.",
+   "pillars": [
+    "P3"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C3",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "yard_seam",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2111359676478881970",
+   "url": "https://x.com/ShubhamPathakIN/status/2111359676478881970",
+   "handle": "ShubhamPathakIN",
+   "posted_at": "2026-10-17T07:32:28.000Z",
+   "text": "Why is MoD taking so long to buy MCMVs for the Indian Navy?\n\nHere is the whole timeline👇\n\n> In 2008, the procurement process began for 8 MCMVs.\n\n> In 2014, the first procurement attempt was cancelled.\n\n> In 2015, Goa Shipyard Limited was nominated to build 12 MCMVs with foreign technological support and for this program, South Korea’s Kangnam Corporation was selected as the technology partner.\n\n> In 2018, negotiations collapsed over cost and technology transfer. The program had to restart all over again.\n\n> In 2019, INS Kozhikode last minesweeper in servicewas decommissioned.\n\n> In 2023, fresh procurement process initiated for 12 MCMVs with deliveries planned between 2030 and 2037.\n\n> In 2025, DAC gave approval to proceed with acquisition of program.\n\nWhere does the programme stand now?\n\nAs of October 2026, there is no publicly confirmed construction contract or induction of new MCMVs.\n\nAlmost 20 years passed since the process started in 2008, yet the Indian Navy is still waiting for its first new MCMV.\n\nHow can we talk about modernising the Indian Navy' fleet when important capability is still missing after all these years?",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post sets out the MCMV procurement timeline for the Navy since 2008, including a cancelled first attempt and Goa Shipyard's 2015 nomination, with the requirement still open.",
+   "pillars": [
+    "P8"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Navy",
+   "supporting_services": [],
+   "gap_or_flag": "navy_unanswered_asks",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2111363248960471382",
+   "url": "https://x.com/IWAI_ShipMin/status/2111363248960471382",
+   "handle": "IWAI_ShipMin",
+   "posted_at": "2026-10-17T07:46:40.000Z",
+   "text": "The launch of MV Major Dhyan Chand in Kolkata, the last of six 50-passenger hybrid-electric catamarans built by HCSL for IWAI, marks a significant milestone for the IWT sector, advancing cleaner, greener &amp; low-emission passenger transport on India’s #InlandWaterways.\n\n@PIBKolkata https://t.co/plgYt7stHf",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "IWAI reports launch in Kolkata of MV Major Dhyan Chand, last of six 50-passenger hybrid-electric catamarans built by HCSL for inland waterways.",
+   "pillars": [
+    "P5"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C3",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2111425245253124344",
+   "url": "https://x.com/AIRNews_Chennai/status/2111425245253124344",
+   "handle": "AIRNews_Chennai",
+   "posted_at": "2026-10-17T11:53:01.000Z",
+   "text": "The 5th edition of the joint military exercise AUSTRAHIND 2026, between the Indian Army and the Australian Army is set to commence, strengthening bilateral defence cooperation and military ties between the two countries.\n\n#AUSTRAHIND2026 | #IndianArmy | #AustralianArmy | #IndiaAustralia | #DefenceCooperation | #AUSTRAHIND \n\n@DefenceMinIndia | @SpokespersonMoD | @MIB_India | @airnewsalerts",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Fifth India-Australia Army exercise AUSTRAHIND 2026 set to commence; no maritime role (denominator).",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2111464417422606809",
+   "url": "https://x.com/ashwinacharya05/status/2111464417422606809",
+   "handle": "ashwinacharya05",
+   "posted_at": "2026-10-17T14:28:40.000Z",
+   "text": "Indigenous Indian Coast Guard hovercraft H-561 and H-562 are seen stationed at Marina Beach in Chennai on Saturday during a technical halt while en route to their home port at Haldia, West Bengal. The hovercraft, recently commissioned in Goa, are making their way along India’s southern and eastern coast, with stops including Vizhinjam in Kerala and Karaikal in Puducherry.  @NewIndianXpress @xpresstn @shibasahu2012 @santwana99 @PrasannaRS2 @IndiaCoastGuard",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-10-17",
+   "summary": "Coast Guard hovercraft H-561 and H-562, commissioned in Goa, made a technical halt at Chennai en route to their home port at Haldia, West Bengal.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C4",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Coast Guard",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "INS Samarthak (L&T Kattupalli-built) and INS Mangrol commissioned on the west coast; no eastern commissioning by homeport command in window."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "INS Sahyadri at Vladivostok (INDRA 2026) only; no other Indian Navy port call with theatre detail in window."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No DAC approval by service in window; MoD contracts (GSAT-7C, Varunastra) seen."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "INDRA 2026 (Russia), Tarang Shakti and AUSTRAHIND seen; no maritime exercise tally by partner region."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "Samarthak (east-built, west-commissioned) and MDL's Dugarajapatnam MoU are east-west data points; no post compared yard orders overall."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "Visakhapatnam Port 50 MMT in 196 days and Paradip Western Dock Phase-I seen, but no east-coast throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "IFC-IOR posted Q3 and September incident counts, but no liaison officer count in window."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "Army and Air Force exercises seen as denominator only; no post gave a maritime support share."
+  }
+ ]
+}
