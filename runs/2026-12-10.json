@@ -1,0 +1,279 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "daily",
+ "window_start": "2026-12-09",
+ "window_end": "2026-12-10",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 6,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-12-08T18:30:00Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 23,
+   "capped": false
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-08T18:30:00Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-08T18:30:00Z end 2026-12-09T14:49:53.000Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-08T18:30:00Z end 2026-12-09T12:07:34.000Z]"
+   ],
+   "posts_returned": 75,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 12,
+   "capped": false
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 21,
+   "capped": false
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 20,
+   "capped": false
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-08T18:30:00Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 43,
+   "capped": false
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 6,
+   "capped": false
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 2,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 3,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-12-08T18:30:00Z]"
+   ],
+   "posts_returned": 12,
+   "capped": false
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2130663037002739859",
+   "url": "https://x.com/IndiaCoastGuard/status/2130663037002739859",
+   "handle": "IndiaCoastGuard",
+   "posted_at": "2026-12-09T13:57:08.000Z",
+   "text": "A New Boost to India's Coastal Security! 🇮🇳\n\nMarking a significant milestone in maritime capability enhancement, #IndianCoastGuard commissioned three indigenously designed Air Cushion Vehicles (ACVs) on 09 December 2026, built by Chowgule Shipyard, #Goa.\n\nACV H-561 and H-562 were commissioned at #Haldia, West Bengal, by IG Iqbal Singh Chauhan, PTM, TM while ACV H-563 was commissioned at #Okha, Gujarat, by IG T Sashi Kumar, TM, COMCG (NW).\n\nCapable of operating across shallow waters, creeks and marshy coastlines, these ACVs will significantly enhance ICG's operational reach, tactical agility and rapid response capabilities, further strengthening coastal vigilance and maritime security.\n\nA proud stride towards #AatmanirbharBharat, this induction underscores India's growing indigenous shipbuilding capabilities and ICG's steadfast resolve to safeguard the nation's maritime frontiers.\n\n#MaritimeSecurity #WeProtect #ACV",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-09",
+   "summary": "Coast Guard commissioned three Chowgule Shipyard (Goa) built air cushion vehicles on 9 December 2026: H-561 and H-562 at Haldia, West Bengal, and H-563 at Okha, Gujarat.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C4",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Coast Guard",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130594888437883314",
+   "url": "https://x.com/SpokespersonMoD/status/2130594888437883314",
+   "handle": "SpokespersonMoD",
+   "posted_at": "2026-12-09T09:26:20.000Z",
+   "text": "The Ministry of Defence has signed a Rs 650 crore contract with @HALHQBLR for procurement, installation & integration of upgraded indigenous Electro Optical Infra-Red (EO/IR) systems on 32 @IndiaCoastGuard Dornier aircraft.\n\nThe advanced system will enhance day/night surveillance, reconnaissance and target acquisition capabilities, reinforcing India’s maritime security and defence self-reliance.\n\nRead here: https://t.co/gZfmOYvHBq",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "MoD signed a Rs 650 crore contract with HAL to procure and integrate upgraded indigenous EO/IR systems on 32 Coast Guard Dornier aircraft; the post names no theatre.",
+   "pillars": [
+    "P2"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "Coast Guard",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": {
+    "code": "S3",
+    "supplier_country": "India",
+    "single_source": "unknown",
+    "rung": "unknown"
+   },
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130676908203606368",
+   "url": "https://x.com/willowwhis22170/status/2130676908203606368",
+   "handle": "willowwhis22170",
+   "posted_at": "2026-12-09T14:52:15.000Z",
+   "text": "Cabinet clears Sagarmala 2.0 with Rs 8,873 Cr over 10 years for ports and maritime links\n\n🟢 Outlay Rs 8,872.85 Cr for FY27 to FY36, targeting about 160 MTPA of added port capacity and 18 island infrastructure projects in Andaman and Lakshadweep\n\n🟡 Financial help of up to 50% of project cost for states, UTs, major ports and other agencies\n\n🟡 Same meeting, as reported by CNBC-TV18: Rs 5,451 Cr for the 3rd and 4th rail line between Gumani and Malda\n\n🟡 A ten-year outlay is a ceiling for funding, not an order book. Project approvals and tenders will show where money goes first\n\nPort and shipping names linked to the theme:\nAdani Ports (ADANIPORTS)\nJSW Infrastructure (JSWINFRA)\nCochin Shipyard (COCHINSHIP)\nMazagon Dock (MAZDOCK)\n\nNames in focus, not recommendations.\n\nSource: Business Standard, Upstox, CNBC-TV18. Not SEBI advice. DYOR.\n#Sagarmala #Cabinet #Ports",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports Cabinet clearance of Sagarmala 2.0 with a Rs 8,872.85 crore outlay for FY27 to FY36, including 18 island infrastructure projects in Andaman and Lakshadweep.",
+   "pillars": [
+    "P4"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E2",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2130562030646247460",
+   "url": "https://x.com/AndhraCommunity/status/2130562030646247460",
+   "handle": "AndhraCommunity",
+   "posted_at": "2026-12-09T07:15:46.000Z",
+   "text": "🚨 Munish Defence Solutions has secured approval from the Andhra Pradesh government for the allotment of over 250 acres of land at Duttalur and Yerukollu villages in Nellore district to establish an integrated defence manufacturing facility.\n\nThe greenfield project will be developed in phases, focusing on ammunition, explosives, small arms, unmanned aerial and ground surveillance systems, strengthening indigenous defence manufacturing capabilities and creating employment opportunities.\n\n#AndhraPradesh #Nellore #DefenceManufacturing",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Post reports Andhra Pradesh approval of over 250 acres in Nellore district for a Munish Defence Solutions integrated defence manufacturing facility.",
+   "pillars": [
+    "P7"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E1",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "No Navy commissioning by homeport command in window; Coast Guard ACVs commissioned at Haldia and Okha."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "No Indian Navy port call with theatre detail reported in window."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No DAC approval by service reported in window; MoD-HAL EO/IR contract was for Coast Guard."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No post gave Navy capital-outlay share."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "No maritime exercise by partner region reported in window."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "No post compared eastern and western yard orders."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "Paradip rail evacuation plans seen, but no east-coast throughput share."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No post identified cable landing stations outside Mumbai."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "No post listed IFC-IOR liaison officer counts in window."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "No post gave Army or Air Force maritime support share."
+  }
+ ]
+}
