@@ -1,0 +1,388 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "daily",
+  "window_start": "2026-12-10",
+  "window_end": "2026-12-11",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 6,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]",
+        "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 3,
+      "capped": false
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]",
+        "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T08:17:30Z] (split after cap)",
+        "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-10T08:17:30Z end 2026-12-10T22:05:00Z] (split after cap)"
+      ],
+      "posts_returned": 30,
+      "capped": true
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]",
+        "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T08:17:30Z] (split after cap)",
+        "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-10T08:17:30Z end 2026-12-10T22:05:00Z] (split after cap)"
+      ],
+      "posts_returned": 50,
+      "capped": true
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 18,
+      "capped": false
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 19,
+      "capped": false
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 17,
+      "capped": false
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]",
+        "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]",
+        "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T08:17:30Z] (split after cap)",
+        "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-10T08:17:30Z end 2026-12-10T22:05:00Z] (split after cap)"
+      ],
+      "posts_returned": 46,
+      "capped": true
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 7,
+      "capped": false
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 1,
+      "capped": false
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]"
+      ],
+      "posts_returned": 2,
+      "capped": false
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia [start 2026-12-09T18:30:00Z end 2026-12-10T22:05:00Z]",
+        "from:MEAIndia [start 2026-12-09T18:30:00Z end 2026-12-10T08:17:30Z] (split after cap)",
+        "from:MEAIndia [start 2026-12-10T08:17:30Z end 2026-12-10T22:05:00Z] (split after cap)"
+      ],
+      "posts_returned": 32,
+      "capped": true
+    }
+  ],
+  "items": [
+    {
+      "post_id": "2131077413446828419",
+      "url": "https://x.com/TheMinuend/status/2131077413446828419",
+      "handle": "TheMinuend",
+      "posted_at": "2026-12-10T17:23:43.000Z",
+      "text": "DMRL has licensed ToT 2 HSLA naval steel plates to Jindal, expanding its defence-steel portfolio to naval shipbuilding plates. DMR 249A (10–20 mm & 21–40 mm) used in surface warship hulls/structures (INS Vikrant, Project 17A frigates, ASW corvettes) https://t.co/yFzH2OMMzT",
+      "quoted_text": "@DRDO_India: Defence Metallurgical Research Laboratory (DMRL), Hyderabad, a premier DRDO laboratory specialising in metallurgy and materials science, has successfully transferred two advanced\nmaterials technologies to M/s Jindal Steel Limited (JSL), Angul. \n\nThe technology transfer marks a significant milestone in strengthening indigenous materials capabilities for strategic defence applications.\n\nThe technologies transferred include DMR 249A Steel Plates (thickness: 10 – 20 mm) and DMR 249A Steel Plates (thickness: 21- 40 mm) for Naval Applications\n\nThese high-performance steel plates meet stringent dimensional, physical, and metallurgical requirements for the construction of naval vessels, offering enhanced reliability and structural\nintegrity.\n\nThe Transfer of Technology (ToT) ceremony was held at DMRL, Hyderabad, on 10 Dec. 2026. During the event, Dr Gopinath K., Outstanding Scientist and Director, DMRL handed over the Licensing Agreements for\nTransfer of Technology (LAToT) documents to representatives of JSL in the presence of Dr R.Balamuralikrishnan, DS and DG(NS&M) through online mode, along with senior officials from DMRL & JSL.\n\nThese technology transfers reaffirm DMRL's commitment to advancing Aatmanirbhar Bharat by enabling\nindigenous production of steel for critical defence materials and contributing to the nation's vision of #ViksitBharat",
+      "thread_text": [],
+      "event_date": "2026-12-10",
+      "summary": "DRDO's DMRL, Hyderabad transferred technology for DMR 249A naval steel plates (10–20 mm and 21–40 mm) to Jindal Steel Limited, Angul, at a ToT ceremony on 10 Dec 2026.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "specialty_steel",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": {
+        "code": "S2",
+        "supplier_country": "India",
+        "single_source": "unknown",
+        "rung": "R4"
+      },
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": "Licensing Agreements for Transfer of Technology (LAToT)",
+      "denominator_only": false
+    },
+    {
+      "post_id": "2131013586625745158",
+      "url": "https://x.com/CNBCTV18Live/status/2131013586625745158",
+      "handle": "CNBCTV18Live",
+      "posted_at": "2026-12-10T13:10:06.000Z",
+      "text": "#JustIn | #WalchandnagarIndustries Enters MoU With US-Based Timken Gears’ Philadelphia Gear To Explore Strategic Collaboration\n\n➡️Collaboration To Focus On Marine Propulsion Gearboxes For Select Future Indian Navy Programmes https://t.co/9xn19ZIOWe",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-12-10",
+      "summary": "Walchandnagar Industries signed an MoU with US-based Timken Gears' Philadelphia Gear to explore collaboration on marine propulsion gearboxes for select future Indian Navy programmes.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "marine_propulsion",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": {
+        "code": "S1",
+        "supplier_country": "United States",
+        "single_source": "unknown",
+        "rung": "unknown"
+      },
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2130923152368955697",
+      "url": "https://x.com/harryminat1/status/2130923152368955697",
+      "handle": "harryminat1",
+      "posted_at": "2026-12-10T07:10:44.000Z",
+      "text": "🇮🇳 Andhra Pradesh Strengthens India’s Defence Manufacturing Base!\nAnadrone Systems begins work on a ₹275-crore Integrated Defence Ammunition Plant in Nellore, spanning 350 acres and expected to generate around 350 jobs.\n#IndianDefence  #MakeInIndia #AatmanirbharBharat",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Anadrone Systems has begun work on a Rs 275 crore integrated defence ammunition plant in Nellore, Andhra Pradesh, spanning 350 acres.",
+      "pillars": [
+        "P7"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C2",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2131054188931305575",
+      "url": "https://x.com/IN_WNC/status/2131054188931305575",
+      "handle": "IN_WNC",
+      "posted_at": "2026-12-10T15:51:26.000Z",
+      "text": "Indian Navy's state-of-the-art P-15B class guided missile stealth destroyer INS Surat made a port call at city of Surat on 09 and 10 Dec 26 as part of the Navy Week activities of the Western Naval Command.\n\nThe ship was opened to visitors and witnessed an overwhelming and enthusiastic response from the people of Surat. The ship was visited by over 4500 visitors, including school children, NCC cadets, teachers, veterans, govt officials and citizens over the two days.\n\nVice Admiral Sanjay Vatsayan, Flag Officer Commanding-in-Chief, Western Naval Command, also hosted eminent persons and city administrators of Surat city onboard the ship. Shri Bhupendra Patel, Hon'ble Chief Minister of Gujarat, graced the occasion as the Chief Guest.\n\nThe Commanding Officer, INS Surat, Capt Sachin Dhir handed over a 38 feet long model of INS Surat to the Commissioner Surat Municipal Corporation, Mr Rajkumar Benival, IAS, in the presence of R Adm Sritanu Guru, FOGNA. The model placed at Dumas Seaface, will cement the association of the ship INS Surat with the city and people of Surat.\n\n#CMOGuj #IndianNavy #WNC #FOCINC #INSSurat #NavyWeek2026 #CommissionerSMC #Surat #DumasSeaface\n\n@CMOGuj\n@SpokespersonMoD\n@HQ_IDS_India\n@indiannavy\n@IndiannavyMedia\n@CommissionerSMC\n@DefPROMumbai",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-12-09",
+      "summary": "P-15B destroyer INS Surat made a Navy Week port call at Surat on 9–10 Dec 2026, hosted by the Western Naval Command.",
+      "pillars": [
+        "P1"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C1",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": "2026-12-09",
+        "date_out": "2026-12-10",
+        "ship": "INS Surat",
+        "ship_class": "P-15B",
+        "parent_command": "Western Naval Command",
+        "host_port": "Surat",
+        "country": "India",
+        "grouping": null,
+        "activity": "Navy Week port call; ship opened to visitors",
+        "firsts": null,
+        "partner_presence": null
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2130902201229041800",
+      "url": "https://x.com/CivilbookP55466/status/2130902201229041800",
+      "handle": "CivilbookP55466",
+      "posted_at": "2026-12-10T05:47:29.000Z",
+      "text": "Machilipatnam is gearing up for a major transformation!\n\n4 projects to watch\n🏗️ Six-Lane Port Connectivity Road – ₹573.77 Cr\n🚢 Goa Shipyard – ₹8,000 Cr proposed facility\n💧 Jal Jeevan Mission – ₹225 Cr\n♻️ Sewage System Revamp – ₹130 Cr\n\n#Machilipatnam #AndhraPradesh https://t.co/z6JUpZ8Zb7",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Post lists a proposed Rs 8,000 crore Goa Shipyard facility at Machilipatnam, Andhra Pradesh, among local projects.",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": "yard_seam",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2131011316081131807",
+      "url": "https://x.com/ians_india/status/2131011316081131807",
+      "handle": "ians_india",
+      "posted_at": "2026-12-10T13:01:04.000Z",
+      "text": "The India-France Army-to-Army Staff Talks, held in New Delhi on 09-10 December 2026, reaffirmed the shared commitment of both Armies to further strengthen bilateral military cooperation in line with the Special Global Strategic Partnership and the Horizon 2047 Roadmap. Discussions focused on enhancing interoperability, expanding joint training, capability development, exchange of operational best practices and cooperation in niche and emerging technologies. Both sides agreed to expand the scope of Exercise SHAKTI to include multi-domain operations. The French delegation also visited Shatrujeet Brigade, facilitating an exchange of operational perspectives and experiences: ADG PI - INDIAN ARMY",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-12-10",
+      "summary": "India-France Army-to-Army Staff Talks in New Delhi on 9–10 Dec 2026 agreed to expand Exercise SHAKTI to multi-domain operations.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C1",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Army",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": true
+    },
+    {
+      "post_id": "2130993554822778968",
+      "url": "https://x.com/NetramDefence/status/2130993554822778968",
+      "handle": "NetramDefence",
+      "posted_at": "2026-12-10T11:50:30.000Z",
+      "text": "KHARGA’S PINE DIVISION TRAINS WITH IAF APACHES\n\nPine Division just ran a joint exercise with an IAF Apache squadron  pure air-ground coordination.\n\nGround troops and Apache crews trained as one team so each knows how the other fights.\n\nKharga has done this before (Gagan Strike-II, 2024).\n\nIAF flies 22 Apaches. Army now has its own six at Jodhpur.\n\n#IndianArmy #IndianAirForce #Apache #KhargaCorps #IndianDefence",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Army's Kharga Corps Pine Division held a joint exercise with an IAF Apache squadron.",
+      "pillars": [
+        "P1"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C1",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Army",
+      "supporting_services": [
+        "Air Force"
+      ],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": true
+    }
+  ],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "No Navy commissioning by homeport command reported in window (DSC A21 already recorded)."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "Only a western Navy Week port call (INS Surat at Surat); no eastern port call with theatre detail."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No DAC approval by service reported in window."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "No Navy capital-outlay share reported."
+    },
+    {
+      "vital_sign": "V5",
+      "note": "No maritime exercise by partner region in window; only India-France Army staff talks (expanding Exercise SHAKTI)."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "Proposed Goa Shipyard facility at Machilipatnam reported; no eastern versus western order totals."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "No east-coast port throughput share reported."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No cable landing station outside Mumbai reported."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "No IFC-IOR liaison officer posting reported."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No Army or Air Force maritime support share reported."
+    }
+  ]
+}
