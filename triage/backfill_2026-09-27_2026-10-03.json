@@ -1,0 +1,3588 @@
+{
+  "window_start": "2026-09-27",
+  "window_end": "2026-10-03",
+  "search_start_time": "2026-09-26T18:30:00Z",
+  "search_end_time": "2026-10-03T18:30:00Z",
+  "note": "PIB_India not queried; PIB-authored, retweeted or quoted posts dropped. Open keyword searches per batch plus unfiltered handle searches; 10 per page, 25-post cap per query; capped queries re-run on two half sub-windows. Every returned post listed once, under its first batch.",
+  "batches": [
+    {
+      "name": "P1",
+      "posts": [
+        {
+          "post_id": "2106095683564712215",
+          "handle": "DefenceSahil",
+          "posted_at": "2026-10-02T18:55:14.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106095397899026649",
+          "handle": "DefenceSahil",
+          "posted_at": "2026-10-02T18:54:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106068300375408661",
+          "handle": "grok",
+          "posted_at": "2026-10-02T17:06:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2105709357791105439",
+          "handle": "IN_HQENC",
+          "posted_at": "2026-10-01T17:20:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105311142830817651",
+          "handle": "MHSofIndia",
+          "posted_at": "2026-09-30T14:57:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105250488962937027",
+          "handle": "Resonant_News",
+          "posted_at": "2026-09-30T10:56:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2105157918341644701",
+          "handle": "BullishBharat",
+          "posted_at": "2026-09-30T04:48:54.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105010178131128493",
+          "handle": "NuclearID68",
+          "posted_at": "2026-09-29T19:01:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2104897127407378628",
+          "handle": "L_TheAnalyst",
+          "posted_at": "2026-09-29T11:32:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104499046740037700",
+          "handle": "MHSofIndia",
+          "posted_at": "2026-09-28T09:10:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "P2",
+      "posts": [
+        {
+          "post_id": "2106210428057444708",
+          "handle": "RoaringBare",
+          "posted_at": "2026-10-03T02:31:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106143897818988830",
+          "handle": "MadMadSecurity",
+          "posted_at": "2026-10-02T22:06:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105693216540446776",
+          "handle": "mrhostyle",
+          "posted_at": "2026-10-01T16:15:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105616422852595791",
+          "handle": "nmfindia",
+          "posted_at": "2026-10-01T11:10:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105343717859058039",
+          "handle": "buymordechaiNFT",
+          "posted_at": "2026-09-30T17:07:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105343337289142673",
+          "handle": "buymordechaiNFT",
+          "posted_at": "2026-09-30T17:05:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105121369985814845",
+          "handle": "jack_kozlowski_",
+          "posted_at": "2026-09-30T02:23:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105118829781369289",
+          "handle": "jack_kozlowski_",
+          "posted_at": "2026-09-30T02:13:34.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105060533330420052",
+          "handle": "Ambroise23968",
+          "posted_at": "2026-09-29T22:21:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104990941509734695",
+          "handle": "GetUSMoving",
+          "posted_at": "2026-09-29T17:45:23.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104905797146644956",
+          "handle": "buymordechaiNFT",
+          "posted_at": "2026-09-29T12:07:03.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104809931631173879",
+          "handle": "tvsaab",
+          "posted_at": "2026-09-29T05:46:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104780742517547366",
+          "handle": "Ron11366",
+          "posted_at": "2026-09-29T03:50:08.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104692637995602095",
+          "handle": "patriotismbrit",
+          "posted_at": "2026-09-28T22:00:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104687320184115530",
+          "handle": "FAB87F",
+          "posted_at": "2026-09-28T21:38:54.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104548030569746577",
+          "handle": "UpendrraRai",
+          "posted_at": "2026-09-28T12:25:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: merchant tanker rescue off Paradip; safety incident, not a capability or posture signal"
+        },
+        {
+          "post_id": "2104502513147728223",
+          "handle": "seaandcoast1",
+          "posted_at": "2026-09-28T09:24:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: merchant tanker rescue off Paradip; safety incident, not a capability or posture signal"
+        },
+        {
+          "post_id": "2104499962117787851",
+          "handle": "DDNewslive",
+          "posted_at": "2026-09-28T09:14:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104494403318620460",
+          "handle": "ANI",
+          "posted_at": "2026-09-28T08:52:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: merchant tanker rescue off Paradip; safety incident, not a capability or posture signal"
+        },
+        {
+          "post_id": "2104434326993608756",
+          "handle": "OlliM888",
+          "posted_at": "2026-09-28T04:53:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104314219717857547",
+          "handle": "melofan544",
+          "posted_at": "2026-09-27T20:56:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104209939220533405",
+          "handle": "l33d5un1t3d1",
+          "posted_at": "2026-09-27T14:01:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104160412291711195",
+          "handle": "njcoast_protect",
+          "posted_at": "2026-09-27T10:45:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104089431611240492",
+          "handle": "OpenEyeComms",
+          "posted_at": "2026-09-27T06:03:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2103976882211332415",
+          "handle": "HiddenHistoryYT",
+          "posted_at": "2026-09-26T22:35:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105690404079472879",
+          "handle": "hukum2082",
+          "posted_at": "2026-10-01T16:04:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105688791466070170",
+          "handle": "IFC_IOR",
+          "posted_at": "2026-10-01T15:58:24.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2105685445074133304",
+          "handle": "IFC_IOR",
+          "posted_at": "2026-10-01T15:45:06.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2105654178362393053",
+          "handle": "avarakai",
+          "posted_at": "2026-10-01T13:40:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105651823562699150",
+          "handle": "avarakai",
+          "posted_at": "2026-10-01T13:31:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105646816444420408",
+          "handle": "avarakai",
+          "posted_at": "2026-10-01T13:11:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105346268285313503",
+          "handle": "indiainzambia",
+          "posted_at": "2026-09-30T17:17:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Africa partner engagement (out of scope)"
+        },
+        {
+          "post_id": "2105306658536858093",
+          "handle": "IFC_IOR",
+          "posted_at": "2026-09-30T14:39:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Africa partner engagement (out of scope)"
+        }
+      ]
+    },
+    {
+      "name": "P3",
+      "posts": [
+        {
+          "post_id": "2106444382778065375",
+          "handle": "RupeezyOfficial",
+          "posted_at": "2026-10-03T18:00:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106434405212598420",
+          "handle": "jacquesfrd89032",
+          "posted_at": "2026-10-03T17:21:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106425918059405550",
+          "handle": "ScottMo70640845",
+          "posted_at": "2026-10-03T16:47:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106381206153801871",
+          "handle": "hsl_vizag",
+          "posted_at": "2026-10-03T13:49:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: countdown announcement for HSL milestones on 6 Oct 2026, which fall in the next window"
+        },
+        {
+          "post_id": "2106322512774619392",
+          "handle": "N4_O13",
+          "posted_at": "2026-10-03T09:56:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106288139069448488",
+          "handle": "LieutenantRusty",
+          "posted_at": "2026-10-03T07:39:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106285625582461125",
+          "handle": "raisinadialogue",
+          "posted_at": "2026-10-03T07:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106190587716120817",
+          "handle": "kolakowj",
+          "posted_at": "2026-10-03T01:12:21.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106152031509528917",
+          "handle": "MCGOPLD17",
+          "posted_at": "2026-10-02T22:39:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106141498005967085",
+          "handle": "StrongerNavy",
+          "posted_at": "2026-10-02T21:57:17.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106140453829575134",
+          "handle": "grok",
+          "posted_at": "2026-10-02T21:53:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2106117097222820108",
+          "handle": "blckneck6205",
+          "posted_at": "2026-10-02T20:20:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106091531665043555",
+          "handle": "CdrEricson",
+          "posted_at": "2026-10-02T18:38:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106046570936643609",
+          "handle": "3DCG_mylife",
+          "posted_at": "2026-10-02T15:40:05.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106044420818980999",
+          "handle": "Merlin_on_X",
+          "posted_at": "2026-10-02T15:31:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106029679056691442",
+          "handle": "SachinDilipAgr3",
+          "posted_at": "2026-10-02T14:32:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106021015083962497",
+          "handle": "velitesgear",
+          "posted_at": "2026-10-02T13:58:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105969795023659437",
+          "handle": "WWIIDispatch",
+          "posted_at": "2026-10-02T10:35:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105953502627508463",
+          "handle": "SWDWilliam",
+          "posted_at": "2026-10-02T09:30:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105937049748652489",
+          "handle": "Satya190792",
+          "posted_at": "2026-10-02T08:24:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105935937956114733",
+          "handle": "kumar190792",
+          "posted_at": "2026-10-02T08:20:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105935065687478422",
+          "handle": "kumar190792",
+          "posted_at": "2026-10-02T08:17:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105923089746038868",
+          "handle": "_TheTathya",
+          "posted_at": "2026-10-02T07:29:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: unconfirmed BrahMos export speculation"
+        },
+        {
+          "post_id": "2105701002439487920",
+          "handle": "DramaWarship",
+          "posted_at": "2026-10-01T16:46:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105695029201084505",
+          "handle": "TopStockAlerts1",
+          "posted_at": "2026-10-01T16:23:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105172017914040565",
+          "handle": "ReHorizon3",
+          "posted_at": "2026-09-30T05:44:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105171317997617244",
+          "handle": "grok",
+          "posted_at": "2026-09-30T05:42:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2105167758790975631",
+          "handle": "xokura_notice",
+          "posted_at": "2026-09-30T05:28:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105145619648016449",
+          "handle": "BLACKTIGER0412",
+          "posted_at": "2026-09-30T04:00:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of HSL JAYA AUV (kept hsl_vizag post)"
+        },
+        {
+          "post_id": "2105110626766860442",
+          "handle": "grok",
+          "posted_at": "2026-09-30T01:40:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2105039924500275253",
+          "handle": "raisinadialogue",
+          "posted_at": "2026-09-29T21:00:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104987427253240241",
+          "handle": "CdrEricson",
+          "posted_at": "2026-09-29T17:31:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104968259250331831",
+          "handle": "grok",
+          "posted_at": "2026-09-29T16:15:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2104948801484284224",
+          "handle": "nirmalkumar421",
+          "posted_at": "2026-09-29T14:57:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104938275714847156",
+          "handle": "hsl_vizag",
+          "posted_at": "2026-09-29T14:16:07.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2104919938041631082",
+          "handle": "Equity_Tiger_IN",
+          "posted_at": "2026-09-29T13:03:15.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104913350446690742",
+          "handle": "PrimeToolings",
+          "posted_at": "2026-09-29T12:37:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104908619636752875",
+          "handle": "HindooMolotov",
+          "posted_at": "2026-09-29T12:18:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104831470598750551",
+          "handle": "Sanatanai07",
+          "posted_at": "2026-09-29T07:11:43.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104796028897722599",
+          "handle": "CISS_Islamabad",
+          "posted_at": "2026-09-29T04:50:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104706791150145940",
+          "handle": "BbishBrian",
+          "posted_at": "2026-09-28T22:56:17.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104704931999735981",
+          "handle": "BbishBrian",
+          "posted_at": "2026-09-28T22:48:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104597061945405796",
+          "handle": "grok",
+          "posted_at": "2026-09-28T15:40:15.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2104568101551661512",
+          "handle": "npxv705",
+          "posted_at": "2026-09-28T13:45:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104533215683756393",
+          "handle": "DenizEmiraa",
+          "posted_at": "2026-09-28T11:26:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104477186195333376",
+          "handle": "navalhistorian",
+          "posted_at": "2026-09-28T07:43:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104476452674548199",
+          "handle": "timesofdefencee",
+          "posted_at": "2026-09-28T07:41:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104441432715022385",
+          "handle": "Kruzbees238",
+          "posted_at": "2026-09-28T05:21:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104423718109823391",
+          "handle": "thyphoidjack",
+          "posted_at": "2026-09-28T04:11:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104406713294336476",
+          "handle": "i_sundog",
+          "posted_at": "2026-09-28T03:03:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "P4",
+      "posts": [
+        {
+          "post_id": "2106430747703677251",
+          "handle": "RickyTBGuy5997",
+          "posted_at": "2026-10-03T17:06:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106407894417625347",
+          "handle": "kiranmsj",
+          "posted_at": "2026-10-03T15:35:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106398155541795296",
+          "handle": "kirti07verma",
+          "posted_at": "2026-10-03T14:57:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2106393973808099785",
+          "handle": "ThePrepAtlas",
+          "posted_at": "2026-10-03T14:40:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106388883546263928",
+          "handle": "SOUMYADEEP63018",
+          "posted_at": "2026-10-03T14:20:19.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106384260261458277",
+          "handle": "Siege4570",
+          "posted_at": "2026-10-03T14:01:57.000Z",
+          "decision": "dropped",
+          "reason": "dropped: offshore mineral block auction, not defence or maritime posture"
+        },
+        {
+          "post_id": "2106373381482492003",
+          "handle": "paradipport",
+          "posted_at": "2026-10-03T13:18:43.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106367539987288438",
+          "handle": "Human_2_0",
+          "posted_at": "2026-10-03T12:55:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106355447506854335",
+          "handle": "MissionAndhra",
+          "posted_at": "2026-10-03T12:07:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106349796604969052",
+          "handle": "c_aashish",
+          "posted_at": "2026-10-03T11:45:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: offshore mineral block auction, not defence or maritime posture"
+        },
+        {
+          "post_id": "2106348391483756922",
+          "handle": "Jairam_Ramesh",
+          "posted_at": "2026-10-03T11:39:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2106344221859066247",
+          "handle": "SMPort_Kolkata",
+          "posted_at": "2026-10-03T11:22:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106324979025674324",
+          "handle": "AndhraNexus",
+          "posted_at": "2026-10-03T10:06:23.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106315257367117925",
+          "handle": "kvparadipport",
+          "posted_at": "2026-10-03T09:27:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106292126833320185",
+          "handle": "MaanikMOfficial",
+          "posted_at": "2026-10-03T07:55:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2106279300161012083",
+          "handle": "IndianTrainFan",
+          "posted_at": "2026-10-03T07:04:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106274711894450190",
+          "handle": "pankajsekh",
+          "posted_at": "2026-10-03T06:46:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2106274308893069406",
+          "handle": "pankajsekh",
+          "posted_at": "2026-10-03T06:45:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2106272537604710718",
+          "handle": "TheUrbanAcres",
+          "posted_at": "2026-10-03T06:38:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106249987965555060",
+          "handle": "debanjanpa3k",
+          "posted_at": "2026-10-03T05:08:24.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106249662651052323",
+          "handle": "debanjanpa3k",
+          "posted_at": "2026-10-03T05:07:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106245356241707504",
+          "handle": "manas_muduli",
+          "posted_at": "2026-10-03T04:49:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106244994914992284",
+          "handle": "ja17fan2003",
+          "posted_at": "2026-10-03T04:48:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106244687627518219",
+          "handle": "TechSadhak",
+          "posted_at": "2026-10-03T04:47:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106244614491676725",
+          "handle": "TechSadhak",
+          "posted_at": "2026-10-03T04:47:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105182763053982052",
+          "handle": "newskarnataka",
+          "posted_at": "2026-09-30T06:27:37.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105178475762213304",
+          "handle": "SHASHANKMUKHERJ",
+          "posted_at": "2026-09-30T06:10:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105177386950218127",
+          "handle": "TheVanguard2026",
+          "posted_at": "2026-09-30T06:06:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105174681481630192",
+          "handle": "SOUMYADEEP63018",
+          "posted_at": "2026-09-30T05:55:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105171750128681383",
+          "handle": "KamarajarPort",
+          "posted_at": "2026-09-30T05:43:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105171224427106566",
+          "handle": "KamarajarPort",
+          "posted_at": "2026-09-30T05:41:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105168859309420906",
+          "handle": "Kkpp5535",
+          "posted_at": "2026-09-30T05:32:22.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105163936706527527",
+          "handle": "RahulMa44820384",
+          "posted_at": "2026-09-30T05:12:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105162618692657165",
+          "handle": "HealerSavage",
+          "posted_at": "2026-09-30T05:07:34.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105162484663636072",
+          "handle": "NH_India",
+          "posted_at": "2026-09-30T05:07:03.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105162413800878416",
+          "handle": "and_ayush",
+          "posted_at": "2026-09-30T05:06:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105162288873566433",
+          "handle": "and_ayush",
+          "posted_at": "2026-09-30T05:06:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105162140781019246",
+          "handle": "and_ayush",
+          "posted_at": "2026-09-30T05:05:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105161329481060674",
+          "handle": "HealerSavage",
+          "posted_at": "2026-09-30T05:02:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105161074068582545",
+          "handle": "paradipport",
+          "posted_at": "2026-09-30T05:01:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105156974954565996",
+          "handle": "PTI_News",
+          "posted_at": "2026-09-30T04:45:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105155040461902144",
+          "handle": "karmanomad",
+          "posted_at": "2026-09-30T04:37:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105150190076506509",
+          "handle": "drnishantadv",
+          "posted_at": "2026-09-30T04:18:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105149738106675660",
+          "handle": "Arun_Golaya",
+          "posted_at": "2026-09-30T04:16:24.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105148406775816292",
+          "handle": "karmanomad",
+          "posted_at": "2026-09-30T04:11:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Great Nicobar environmental or political controversy with no civil-military or dual-use content in the post"
+        },
+        {
+          "post_id": "2105142171213193321",
+          "handle": "DGMA_India",
+          "posted_at": "2026-09-30T03:46:19.000Z",
+          "decision": "dropped",
+          "reason": "dropped: merchant tanker rescue off Paradip; safety incident, not a capability or posture signal"
+        },
+        {
+          "post_id": "2105141640172290451",
+          "handle": "manas_muduli",
+          "posted_at": "2026-09-30T03:44:13.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2105140457055703292",
+          "handle": "Jairam_Ramesh",
+          "posted_at": "2026-09-30T03:39:31.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2105092764539162905",
+          "handle": "paradipport",
+          "posted_at": "2026-09-30T00:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105034193629839590",
+          "handle": "SOUMYADEEP63018",
+          "posted_at": "2026-09-29T20:37:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        }
+      ]
+    },
+    {
+      "name": "P5",
+      "posts": [
+        {
+          "post_id": "2106451384195596322",
+          "handle": "earthquake_org",
+          "posted_at": "2026-10-03T18:28:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106409012526997704",
+          "handle": "ArakanBaynews",
+          "posted_at": "2026-10-03T15:40:18.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106383847260651573",
+          "handle": "FK_fitnessfan",
+          "posted_at": "2026-10-03T14:00:18.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106370096788595177",
+          "handle": "MahmudZUllah",
+          "posted_at": "2026-10-03T13:05:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105992058485739639",
+          "handle": "JCACampbell",
+          "posted_at": "2026-10-02T12:03:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105727823705165946",
+          "handle": "EconomicsofWar",
+          "posted_at": "2026-10-01T18:33:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105564782858473649",
+          "handle": "ArakanBaynews",
+          "posted_at": "2026-10-01T07:45:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105516306225102968",
+          "handle": "Diplomat_APAC",
+          "posted_at": "2026-10-01T04:33:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105502602771235166",
+          "handle": "grok",
+          "posted_at": "2026-10-01T03:38:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2105501819891843569",
+          "handle": "grok",
+          "posted_at": "2026-10-01T03:35:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2105352457174048806",
+          "handle": "AmanChauha27660",
+          "posted_at": "2026-09-30T17:41:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105344426432487516",
+          "handle": "AmanChauha27660",
+          "posted_at": "2026-09-30T17:10:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105327777365025162",
+          "handle": "bnionline1",
+          "posted_at": "2026-09-30T16:03:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105291322542424441",
+          "handle": "SpiritsView",
+          "posted_at": "2026-09-30T13:39:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105238123466928446",
+          "handle": "theupindex",
+          "posted_at": "2026-09-30T10:07:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105236503718924773",
+          "handle": "debanishachom",
+          "posted_at": "2026-09-30T10:01:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105232079546146918",
+          "handle": "ChintanResearch",
+          "posted_at": "2026-09-30T09:43:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105217521830007020",
+          "handle": "AssamWater",
+          "posted_at": "2026-09-30T08:45:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105192833258807767",
+          "handle": "Vismaya9999",
+          "posted_at": "2026-09-30T07:07:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104938165760835836",
+          "handle": "KelleyCurrie",
+          "posted_at": "2026-09-29T14:15:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104877337376596290",
+          "handle": "bnanewsenglish",
+          "posted_at": "2026-09-29T10:13:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104865231063449809",
+          "handle": "AbhilashDas10",
+          "posted_at": "2026-09-29T09:25:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104860665513140630",
+          "handle": "sstrangio",
+          "posted_at": "2026-09-29T09:07:43.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104831039092736402",
+          "handle": "TNortheast",
+          "posted_at": "2026-09-29T07:10:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104810533027533082",
+          "handle": "angshuman_ch",
+          "posted_at": "2026-09-29T05:48:31.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104781787834847702",
+          "handle": "SudarshanNewsNE",
+          "posted_at": "2026-09-29T03:54:17.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104670848137498740",
+          "handle": "roridowan",
+          "posted_at": "2026-09-28T20:33:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104630915049906614",
+          "handle": "roabdumonaf",
+          "posted_at": "2026-09-28T17:54:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104607530924093756",
+          "handle": "venukundala2008",
+          "posted_at": "2026-09-28T16:21:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104581024428478937",
+          "handle": "TextPingAI",
+          "posted_at": "2026-09-28T14:36:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104575755909034307",
+          "handle": "rafiqul37039",
+          "posted_at": "2026-09-28T14:15:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104564035131977943",
+          "handle": "Sentinel_Assam",
+          "posted_at": "2026-09-28T13:29:01.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2104534085075173554",
+          "handle": "DMGEnglish",
+          "posted_at": "2026-09-28T11:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104525972347535717",
+          "handle": "SouthAsiaWire_",
+          "posted_at": "2026-09-28T10:57:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104525579408044342",
+          "handle": "assamtribuneoff",
+          "posted_at": "2026-09-28T10:56:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104515668376719700",
+          "handle": "TextPingAI",
+          "posted_at": "2026-09-28T10:16:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104512030770413887",
+          "handle": "TheNorthBeatIN",
+          "posted_at": "2026-09-28T10:02:22.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104472960694366679",
+          "handle": "simplifyupscpcs",
+          "posted_at": "2026-09-28T07:27:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104444030327341253",
+          "handle": "GogoiAnanya143",
+          "posted_at": "2026-09-28T05:32:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104441859313705092",
+          "handle": "RiyaSaikia143",
+          "posted_at": "2026-09-28T05:23:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104433894301069700",
+          "handle": "assam_news_24",
+          "posted_at": "2026-09-28T04:51:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Dibrugarh-Bangladesh Brahmaputra cargo (kept Sentinel_Assam post)"
+        },
+        {
+          "post_id": "2104239225529061384",
+          "handle": "ians_india",
+          "posted_at": "2026-09-27T15:58:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104103221967142954",
+          "handle": "up_10t_army",
+          "posted_at": "2026-09-27T06:57:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104097495697829981",
+          "handle": "HinduVoice_in",
+          "posted_at": "2026-09-27T06:35:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "P6",
+      "posts": [
+        {
+          "post_id": "2106441271279759586",
+          "handle": "oneviewindia",
+          "posted_at": "2026-10-03T17:48:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106439665788272749",
+          "handle": "Ratu21816Ashish",
+          "posted_at": "2026-10-03T17:42:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106429071873946103",
+          "handle": "raisinadialogue",
+          "posted_at": "2026-10-03T17:00:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106394097208713455",
+          "handle": "ReHorizon3",
+          "posted_at": "2026-10-03T14:41:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106390439196848449",
+          "handle": "nexusasian",
+          "posted_at": "2026-10-03T14:26:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106388996972843308",
+          "handle": "ReHorizon3",
+          "posted_at": "2026-10-03T14:20:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106386539219652713",
+          "handle": "Indsamachar",
+          "posted_at": "2026-10-03T14:11:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106379109643473091",
+          "handle": "airnewsalerts",
+          "posted_at": "2026-10-03T13:41:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106372625173770330",
+          "handle": "USADeardorff",
+          "posted_at": "2026-10-03T13:15:43.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106368681655816555",
+          "handle": "Philippine_Navy",
+          "posted_at": "2026-10-03T13:00:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106273964091990339",
+          "handle": "FORCEmagazine",
+          "posted_at": "2026-10-03T06:43:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106261212656964030",
+          "handle": "TheVicharNeethi",
+          "posted_at": "2026-10-03T05:53:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106247111935230227",
+          "handle": "LuharQA",
+          "posted_at": "2026-10-03T04:56:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: unconfirmed BrahMos export speculation"
+        },
+        {
+          "post_id": "2106198656844255648",
+          "handle": "waheedsheikh101",
+          "posted_at": "2026-10-03T01:44:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106187526331609195",
+          "handle": "Philippine_Navy",
+          "posted_at": "2026-10-03T01:00:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2106166613594558857",
+          "handle": "PacificForum",
+          "posted_at": "2026-10-02T23:37:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106085272039678380",
+          "handle": "_TheTathya",
+          "posted_at": "2026-10-02T18:13:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106076537758101590",
+          "handle": "WorldInsight65",
+          "posted_at": "2026-10-02T17:39:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: unconfirmed BrahMos export speculation"
+        },
+        {
+          "post_id": "2106046943470481793",
+          "handle": "IndianDefenceT",
+          "posted_at": "2026-10-02T15:41:34.000Z",
+          "decision": "dropped",
+          "reason": "dropped: unconfirmed BrahMos export speculation"
+        },
+        {
+          "post_id": "2106045979744960910",
+          "handle": "WindChill_17",
+          "posted_at": "2026-10-02T15:37:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106022861685313595",
+          "handle": "IndianDefenceT",
+          "posted_at": "2026-10-02T14:05:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: unconfirmed BrahMos export speculation"
+        },
+        {
+          "post_id": "2106004478881370225",
+          "handle": "Subash2Dr",
+          "posted_at": "2026-10-02T12:52:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105989658945654822",
+          "handle": "mindefsg",
+          "posted_at": "2026-10-02T11:53:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2105955561254879428",
+          "handle": "AirMedia24",
+          "posted_at": "2026-10-02T09:38:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: air-defence export talks, not maritime"
+        },
+        {
+          "post_id": "2105954534560510150",
+          "handle": "Japejournal",
+          "posted_at": "2026-10-02T09:34:22.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105165673228091806",
+          "handle": "LuharQA",
+          "posted_at": "2026-09-30T05:19:43.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105159814779466156",
+          "handle": "TeLangAndroid",
+          "posted_at": "2026-09-30T04:56:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105122667397603683",
+          "handle": "Murlidhar_Bjp",
+          "posted_at": "2026-09-30T02:28:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105011712533352909",
+          "handle": "BehorizonOrg",
+          "posted_at": "2026-09-29T19:07:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104970712301932812",
+          "handle": "shivamthakur090",
+          "posted_at": "2026-09-29T16:25:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104960226495730064",
+          "handle": "NewsX",
+          "posted_at": "2026-09-29T15:43:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104893409446224131",
+          "handle": "ns_statmapper",
+          "posted_at": "2026-09-29T11:17:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104888212758184425",
+          "handle": "np_nationpress",
+          "posted_at": "2026-09-29T10:57:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2104881242852172044",
+          "handle": "grok",
+          "posted_at": "2026-09-29T10:29:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2104867556800815551",
+          "handle": "defensehere_en",
+          "posted_at": "2026-09-29T09:35:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: air-defence export talks, not maritime"
+        },
+        {
+          "post_id": "2104857463698731406",
+          "handle": "CENJOWS",
+          "posted_at": "2026-09-29T08:55:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104829177237270831",
+          "handle": "OmmcomNews",
+          "posted_at": "2026-09-29T07:02:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2104794555853722073",
+          "handle": "indembmanila",
+          "posted_at": "2026-09-29T04:45:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2104761829071446212",
+          "handle": "balyansushil",
+          "posted_at": "2026-09-29T02:34:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104714975646466167",
+          "handle": "urgentintel",
+          "posted_at": "2026-09-28T23:28:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104710427204825250",
+          "handle": "Climbtoglory10t",
+          "posted_at": "2026-09-28T23:10:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104709899611415023",
+          "handle": "Climbtoglory10t",
+          "posted_at": "2026-09-28T23:08:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104686268521251155",
+          "handle": "indembmanila",
+          "posted_at": "2026-09-28T21:34:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2104677114373079096",
+          "handle": "Climbtoglory10t",
+          "posted_at": "2026-09-28T20:58:21.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104641141752869048",
+          "handle": "vikassinghtbjp",
+          "posted_at": "2026-09-28T18:35:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104636048001372311",
+          "handle": "Omji_Bharat",
+          "posted_at": "2026-09-28T18:15:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104612078988443695",
+          "handle": "ParamitaRoy14",
+          "posted_at": "2026-09-28T16:39:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104532705958658475",
+          "handle": "maihemachandra",
+          "posted_at": "2026-09-28T11:24:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104528363599884559",
+          "handle": "rajatsaha_",
+          "posted_at": "2026-09-28T11:07:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        }
+      ]
+    },
+    {
+      "name": "P7",
+      "posts": [
+        {
+          "post_id": "2105665606251155811",
+          "handle": "ramesh_vd",
+          "posted_at": "2026-10-01T14:26:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105246786113949763",
+          "handle": "abhishekcjain",
+          "posted_at": "2026-09-30T10:42:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104165222529519910",
+          "handle": "ExpressKameswar",
+          "posted_at": "2026-09-27T11:04:17.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "P8",
+      "posts": [
+        {
+          "post_id": "2106374833885872253",
+          "handle": "Lelgurperson",
+          "posted_at": "2026-10-03T13:24:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106092250870722855",
+          "handle": "SubhanJaved911",
+          "posted_at": "2026-10-02T18:41:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106085704434696616",
+          "handle": "SubhanJaved911",
+          "posted_at": "2026-10-02T18:15:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106078131111268431",
+          "handle": "Tar21Operator",
+          "posted_at": "2026-10-02T17:45:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106013220305526808",
+          "handle": "TheMilObserverr",
+          "posted_at": "2026-10-02T13:27:34.000Z",
+          "decision": "dropped",
+          "reason": "dropped: P-75(I) status statement (C1, no gap); western programme"
+        },
+        {
+          "post_id": "2106013216346415196",
+          "handle": "TheMilObserverr",
+          "posted_at": "2026-10-02T13:27:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: P-75(I) status statement (C1, no gap); western programme"
+        },
+        {
+          "post_id": "2105908145768071628",
+          "handle": "Gobullish_ai",
+          "posted_at": "2026-10-02T06:30:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105787874146721860",
+          "handle": "NuclearID68",
+          "posted_at": "2026-10-01T22:32:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: P-75(I) status statement (C1, no gap); western programme"
+        },
+        {
+          "post_id": "2105743067898908876",
+          "handle": "THECONTEXT07",
+          "posted_at": "2026-10-01T19:34:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105741288863862903",
+          "handle": "bhaskarkanungo",
+          "posted_at": "2026-10-01T19:27:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: P-75(I) status statement (C1, no gap); western programme"
+        },
+        {
+          "post_id": "2105648365094805670",
+          "handle": "nileshkurhade",
+          "posted_at": "2026-10-01T13:17:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105617357465141696",
+          "handle": "ANI",
+          "posted_at": "2026-10-01T11:14:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: P-75(I) status statement (C1, no gap); western programme"
+        },
+        {
+          "post_id": "2105597217805337048",
+          "handle": "SathyeshBhat",
+          "posted_at": "2026-10-01T09:54:31.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105507767218057592",
+          "handle": "SuyashSharma8",
+          "posted_at": "2026-10-01T03:59:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105502749576368199",
+          "handle": "LuharQA",
+          "posted_at": "2026-10-01T03:39:08.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of HSL JAYA AUV (kept hsl_vizag post)"
+        },
+        {
+          "post_id": "2105414488081981494",
+          "handle": "WestBengalDiary",
+          "posted_at": "2026-09-30T21:48:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105349462235468193",
+          "handle": "FightTheBigots",
+          "posted_at": "2026-09-30T17:30:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105343142564356556",
+          "handle": "5udhan5hu",
+          "posted_at": "2026-09-30T17:04:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105302066688323630",
+          "handle": "_africabusiness",
+          "posted_at": "2026-09-30T14:21:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105297540086448416",
+          "handle": "KaustubhYeole",
+          "posted_at": "2026-09-30T14:03:42.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105282957623837110",
+          "handle": "nileshkurhade",
+          "posted_at": "2026-09-30T13:05:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105256575623655451",
+          "handle": "and_msme",
+          "posted_at": "2026-09-30T11:20:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105233388500095100",
+          "handle": "HEI",
+          "posted_at": "2026-09-30T09:48:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105192333927153934",
+          "handle": "dkagarwal",
+          "posted_at": "2026-09-30T07:05:39.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105180046206070960",
+          "handle": "Bhartiya9999",
+          "posted_at": "2026-09-30T06:16:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105179585977475148",
+          "handle": "INDOSINTDESK",
+          "posted_at": "2026-09-30T06:15:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105169125039587344",
+          "handle": "BengalLeap",
+          "posted_at": "2026-09-30T05:33:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105160718123143462",
+          "handle": "insidesystems1",
+          "posted_at": "2026-09-30T05:00:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105016520543785082",
+          "handle": "MonThreat",
+          "posted_at": "2026-09-29T19:27:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104940816502550815",
+          "handle": "manas_muduli",
+          "posted_at": "2026-09-29T14:26:13.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104935094419148886",
+          "handle": "nileshkurhade",
+          "posted_at": "2026-09-29T14:03:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104899916892160008",
+          "handle": "Secretariat_in",
+          "posted_at": "2026-09-29T11:43:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104892242226008453",
+          "handle": "blinkcharts_",
+          "posted_at": "2026-09-29T11:13:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104756090353373335",
+          "handle": "JSilverSurfur",
+          "posted_at": "2026-09-29T02:12:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104652426943033387",
+          "handle": "GeoDefenceBrief",
+          "posted_at": "2026-09-28T19:20:15.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104637994523058477",
+          "handle": "TextPingAI",
+          "posted_at": "2026-09-28T18:22:54.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104597659042607178",
+          "handle": "InfiniteTutan",
+          "posted_at": "2026-09-28T15:42:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104584377879724116",
+          "handle": "microcp2mltibgr",
+          "posted_at": "2026-09-28T14:49:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104583070636793951",
+          "handle": "slovak_14",
+          "posted_at": "2026-09-28T14:44:39.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104549544671502562",
+          "handle": "CSDR_India",
+          "posted_at": "2026-09-28T12:31:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104535232066060416",
+          "handle": "WillarShoko",
+          "posted_at": "2026-09-28T11:34:34.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104521061262094390",
+          "handle": "abhishekcjain",
+          "posted_at": "2026-09-28T10:38:15.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104502697236005099",
+          "handle": "Anisulhaque73",
+          "posted_at": "2026-09-28T09:25:17.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104494788284383545",
+          "handle": "sneachq",
+          "posted_at": "2026-09-28T08:53:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104492824339398839",
+          "handle": "MaudhuiHouse",
+          "posted_at": "2026-09-28T08:46:03.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104489739344810152",
+          "handle": "Dhanbindisingh",
+          "posted_at": "2026-09-28T08:33:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104473968782754277",
+          "handle": "BarunBaruah9",
+          "posted_at": "2026-09-28T07:31:08.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "W",
+      "posts": [
+        {
+          "post_id": "2106310030634963165",
+          "handle": "SubhanJaved911",
+          "posted_at": "2026-10-03T09:06:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105168261339828247",
+          "handle": "Jagranjosh",
+          "posted_at": "2026-09-30T05:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105141551001424242",
+          "handle": "mumbaiheritage",
+          "posted_at": "2026-09-30T03:43:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104524194885374100",
+          "handle": "MHSofIndia",
+          "posted_at": "2026-09-28T10:50:42.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106397036019139024",
+          "handle": "georgysthomas",
+          "posted_at": "2026-10-03T14:52:43.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106383784539214075",
+          "handle": "KaarthikeyanBJP",
+          "posted_at": "2026-10-03T14:00:03.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2106320681478602840",
+          "handle": "americakaran",
+          "posted_at": "2026-10-03T09:49:18.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106317099706794407",
+          "handle": "ITLNLive",
+          "posted_at": "2026-10-03T09:35:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106313018716148015",
+          "handle": "blackcat_1iii",
+          "posted_at": "2026-10-03T09:18:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106310148008620356",
+          "handle": "itskhushithakur",
+          "posted_at": "2026-10-03T09:07:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106309662706741456",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T09:05:31.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106309240948437053",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T09:03:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106309138607444170",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T09:03:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106263398824759713",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T06:01:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106260887497740713",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T05:51:42.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106260463688548467",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T05:50:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106259618540433566",
+          "handle": "RautelaBal88868",
+          "posted_at": "2026-10-03T05:46:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106028322157400140",
+          "handle": "pkgupta001",
+          "posted_at": "2026-10-02T14:27:34.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2105955384888541240",
+          "handle": "willowwhis22170",
+          "posted_at": "2026-10-02T09:37:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Mazagon Dock Thoothukudi clarification (kept pkgupta001 post)"
+        },
+        {
+          "post_id": "2105952555184590869",
+          "handle": "ankit_a_g_k",
+          "posted_at": "2026-10-02T09:26:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2105942037245964708",
+          "handle": "KhullarAshutosh",
+          "posted_at": "2026-10-02T08:44:42.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105889814847553572",
+          "handle": "ankit_a_g_k",
+          "posted_at": "2026-10-02T05:17:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105675861689344129",
+          "handle": "agammakkar7",
+          "posted_at": "2026-10-01T15:07:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105669045295190293",
+          "handle": "algotradingdesk",
+          "posted_at": "2026-10-01T14:39:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105659695616897231",
+          "handle": "jagmohanmehta",
+          "posted_at": "2026-10-01T14:02:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105652537340911823",
+          "handle": "algotradingdesk",
+          "posted_at": "2026-10-01T13:34:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105651445257187829",
+          "handle": "remaxwestside",
+          "posted_at": "2026-10-01T13:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105164969792958914",
+          "handle": "mediaindiagroup",
+          "posted_at": "2026-09-30T05:16:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105142701746442431",
+          "handle": "AjmalKarumannil",
+          "posted_at": "2026-09-30T03:48:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105136424538509538",
+          "handle": "naveenhanda1966",
+          "posted_at": "2026-09-30T03:23:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105120890652364841",
+          "handle": "grok",
+          "posted_at": "2026-09-30T02:21:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Grok bot reply, not a primary post"
+        },
+        {
+          "post_id": "2105069243188367855",
+          "handle": "KyleAnzalone_",
+          "posted_at": "2026-09-29T22:56:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104986340916105606",
+          "handle": "Rx100rohan",
+          "posted_at": "2026-09-29T17:27:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104982762385977596",
+          "handle": "SrSkip8",
+          "posted_at": "2026-09-29T17:12:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104948765941739689",
+          "handle": "republic",
+          "posted_at": "2026-09-29T14:57:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104945200883708320",
+          "handle": "americakaran",
+          "posted_at": "2026-09-29T14:43:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104932743381733393",
+          "handle": "IndiaToday",
+          "posted_at": "2026-09-29T13:54:08.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104930026907165020",
+          "handle": "sadist_2003",
+          "posted_at": "2026-09-29T13:43:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104905201803292706",
+          "handle": "cvkrishnan",
+          "posted_at": "2026-09-29T12:04:42.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104886459480297884",
+          "handle": "TrumannNeumann",
+          "posted_at": "2026-09-29T10:50:13.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104886027001418225",
+          "handle": "IndiaToday",
+          "posted_at": "2026-09-29T10:48:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104874948900876782",
+          "handle": "alphaaffairsf2f",
+          "posted_at": "2026-09-29T10:04:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104871121254563920",
+          "handle": "ians_india",
+          "posted_at": "2026-09-29T09:49:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104860298838683743",
+          "handle": "IndiaToday",
+          "posted_at": "2026-09-29T09:06:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104840719689240597",
+          "handle": "study80087",
+          "posted_at": "2026-09-29T07:48:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104822621204525410",
+          "handle": "editozaurus",
+          "posted_at": "2026-09-29T06:36:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104814871917572322",
+          "handle": "ai_EquiSense",
+          "posted_at": "2026-09-29T06:05:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104775676104696182",
+          "handle": "c_aashish",
+          "posted_at": "2026-09-29T03:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104730050650402964",
+          "handle": "KPLTrader",
+          "posted_at": "2026-09-29T00:28:42.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "SVC",
+      "posts": [
+        {
+          "post_id": "2106417144431038605",
+          "handle": "lovish_pandey06",
+          "posted_at": "2026-10-03T16:12:37.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106384193731359181",
+          "handle": "DDNewslive",
+          "posted_at": "2026-10-03T14:01:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106367791788175806",
+          "handle": "DefenceNewsOfIN",
+          "posted_at": "2026-10-03T12:56:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106366154809762163",
+          "handle": "Radio_India_",
+          "posted_at": "2026-10-03T12:50:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106359305939374467",
+          "handle": "AsiaPressAgency",
+          "posted_at": "2026-10-03T12:22:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106354642561163357",
+          "handle": "Tinuniversee",
+          "posted_at": "2026-10-03T12:04:15.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106351956637970620",
+          "handle": "NuclearID68",
+          "posted_at": "2026-10-03T11:53:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106345942282830039",
+          "handle": "BsfAmarprahari",
+          "posted_at": "2026-10-03T11:29:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106334103675224096",
+          "handle": "surishining",
+          "posted_at": "2026-10-03T10:42:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106318564714291236",
+          "handle": "ClarityNewsIN",
+          "posted_at": "2026-10-03T09:40:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106309211986797046",
+          "handle": "Sentinel_Assam",
+          "posted_at": "2026-10-03T09:03:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106300587952464076",
+          "handle": "ians_india",
+          "posted_at": "2026-10-03T08:29:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106298596077580409",
+          "handle": "1Hindu_Sanatani",
+          "posted_at": "2026-10-03T08:21:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106290126980870636",
+          "handle": "adityasvlogs",
+          "posted_at": "2026-10-03T07:47:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106289523542102291",
+          "handle": "insightsbharatn",
+          "posted_at": "2026-10-03T07:45:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106288412680413207",
+          "handle": "EconomicTimes",
+          "posted_at": "2026-10-03T07:41:05.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106285304172978505",
+          "handle": "Topi1465795",
+          "posted_at": "2026-10-03T07:28:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106284804404818344",
+          "handle": "_TheTathya",
+          "posted_at": "2026-10-03T07:26:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106284045814378604",
+          "handle": "Theangleportal",
+          "posted_at": "2026-10-03T07:23:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106280634129997889",
+          "handle": "Arysangwan",
+          "posted_at": "2026-10-03T07:10:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106279285858415000",
+          "handle": "kaskaide1",
+          "posted_at": "2026-10-03T07:04:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106277385444491463",
+          "handle": "tejbal2302",
+          "posted_at": "2026-10-03T06:57:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106273646259957963",
+          "handle": "Kay68Jay",
+          "posted_at": "2026-10-03T06:42:24.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106270525207290322",
+          "handle": "AMPM_Network",
+          "posted_at": "2026-10-03T06:30:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2106268255388352542",
+          "handle": "kalingatv",
+          "posted_at": "2026-10-03T06:20:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2105179168485122387",
+          "handle": "VyomPallav",
+          "posted_at": "2026-09-30T06:13:20.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2105168059090555040",
+          "handle": "DefenceSahil",
+          "posted_at": "2026-09-30T05:29:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2105155624858202500",
+          "handle": "InquisitiveS_",
+          "posted_at": "2026-09-30T04:39:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2105154639985611055",
+          "handle": "Kakashii2O12406",
+          "posted_at": "2026-09-30T04:35:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2105154089919434855",
+          "handle": "RakshaSamachar",
+          "posted_at": "2026-09-30T04:33:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2105153665187152142",
+          "handle": "VairagiUvaaCH",
+          "posted_at": "2026-09-30T04:32:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2105141631867596872",
+          "handle": "Angkailongdi",
+          "posted_at": "2026-09-30T03:44:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of KAZIND-2026 (kept ANI post)"
+        },
+        {
+          "post_id": "2105138606230933557",
+          "handle": "NEWSPOPFFF",
+          "posted_at": "2026-09-30T03:32:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2105115405492908231",
+          "handle": "PRODefRjsthn",
+          "posted_at": "2026-09-30T01:59:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2105088420288893250",
+          "handle": "Rajmalhotrachd",
+          "posted_at": "2026-09-30T00:12:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2105002293422862646",
+          "handle": "shastri_prasad",
+          "posted_at": "2026-09-29T18:30:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: reply or conversational commentary, not a primary report"
+        },
+        {
+          "post_id": "2104981542032568546",
+          "handle": "hdhingraclicks",
+          "posted_at": "2026-09-29T17:08:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2104978444954284206",
+          "handle": "GoVocalForLocal",
+          "posted_at": "2026-09-29T16:55:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2104964686852861971",
+          "handle": "AvinashKS14",
+          "posted_at": "2026-09-29T16:01:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104963683613114580",
+          "handle": "kaidensharmaa",
+          "posted_at": "2026-09-29T15:57:05.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of Exercise Tarang Shakti 2026 (kept SpokespersonMoD post)"
+        },
+        {
+          "post_id": "2104961926623301671",
+          "handle": "BharatKaDevansh",
+          "posted_at": "2026-09-29T15:50:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of KAZIND-2026 (kept ANI post)"
+        },
+        {
+          "post_id": "2104957542460002568",
+          "handle": "IndianDefenceT",
+          "posted_at": "2026-09-29T15:32:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104947210958024711",
+          "handle": "kumarsubodh_",
+          "posted_at": "2026-09-29T14:51:37.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104940137717350556",
+          "handle": "IndianDefenceT",
+          "posted_at": "2026-09-29T14:23:31.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104939998273532138",
+          "handle": "BharatKaDevansh",
+          "posted_at": "2026-09-29T14:22:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104937895148875935",
+          "handle": "uniindianews",
+          "posted_at": "2026-09-29T14:14:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of KAZIND-2026 (kept ANI post)"
+        },
+        {
+          "post_id": "2104936707128717452",
+          "handle": "lovish_pandey06",
+          "posted_at": "2026-09-29T14:09:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104935516114227220",
+          "handle": "manjeetnegilive",
+          "posted_at": "2026-09-29T14:05:09.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104934518151139673",
+          "handle": "IGR_Media",
+          "posted_at": "2026-09-29T14:01:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Army highway landing drill near the land border (pure land-border story)"
+        },
+        {
+          "post_id": "2104934051278704703",
+          "handle": "ANI",
+          "posted_at": "2026-09-29T13:59:20.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        }
+      ]
+    },
+    {
+      "name": "official-indiannavy",
+      "posts": [
+        {
+          "post_id": "2106390423858237535",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-03T14:26:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106376818282660048",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-03T13:32:22.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2106041835034751135",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-02T15:21:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Navy port call or exercise in Europe or Africa, outside the tracked theatres"
+        },
+        {
+          "post_id": "2105650282994790624",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T13:25:23.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Navy port call or exercise in Europe or Africa, outside the tracked theatres"
+        },
+        {
+          "post_id": "2105590097811005703",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T09:26:13.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105590090454258063",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T09:26:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Navy port call or exercise in Europe or Africa, outside the tracked theatres"
+        },
+        {
+          "post_id": "2105561634257424732",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T07:33:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105553271079535055",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T06:59:53.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Africa partner engagement (out of scope)"
+        },
+        {
+          "post_id": "2105524875532320891",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T05:07:03.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105511669569134949",
+          "handle": "indiannavy",
+          "posted_at": "2026-10-01T04:14:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105283789798990022",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T13:09:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: duplicate coverage of AIME 2026 (kept indiannavy post 2106376818282660048)"
+        },
+        {
+          "post_id": "2105274478607343836",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T12:32:04.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105266719984091558",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T12:01:14.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105262737140134167",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T11:45:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105187830444277848",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T06:47:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2105184416809242721",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T06:34:12.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2105145640934346861",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-30T04:00:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104875061752775086",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-29T10:04:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2104872587864015020",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-29T09:55:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2104870169831223419",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-29T09:45:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Navy port call or exercise in Europe or Africa, outside the tracked theatres"
+        },
+        {
+          "post_id": "2104776595743645997",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-29T03:33:39.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104560497303728541",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-28T13:14:58.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2104462291915936012",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-28T06:44:44.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104426670065418388",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-28T04:23:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104206685846016019",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-27T13:49:02.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2104083053891252328",
+          "handle": "indiannavy",
+          "posted_at": "2026-09-27T05:37:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "posts": [
+        {
+          "post_id": "2106448695491477765",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-03T18:17:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106028629000171619",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-02T14:28:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106011536515076352",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-02T13:20:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2106006911271473219",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-02T13:02:30.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2105929855346921661",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-02T07:56:18.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105883647819829667",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-02T04:52:41.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105866597168750666",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-02T03:44:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105705547072970865",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T17:04:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105704207949128174",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T16:59:39.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105703605756137753",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T16:57:16.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105699659863978117",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T16:41:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105623620123075060",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T11:39:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105623617367421022",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T11:39:25.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105623614494306474",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T11:39:24.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105601142629765150",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T10:10:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105578462367142124",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T08:39:59.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Fiji bilateral meetings outside tracked theatres (IFC-IOR visit kept)"
+        },
+        {
+          "post_id": "2105571151384858925",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T08:10:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105569286433751154",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T08:03:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105512284806345195",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T04:17:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105477255678013914",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-10-01T01:57:50.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105286403534045529",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-30T13:19:27.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105285123755344100",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-30T13:14:22.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2105228181993357333",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-30T09:28:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104962203908772244",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-29T15:51:12.000Z",
+          "decision": "kept",
+          "reason": "kept: see backfill/2026-09-27_2026-10-03.json"
+        },
+        {
+          "post_id": "2104898584500199931",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-29T11:38:24.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104874016385430002",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-29T10:00:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: speech or conference statement (C1) with no gap, flag or wording change"
+        },
+        {
+          "post_id": "2104627972498231411",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T17:43:05.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Fiji bilateral meetings outside tracked theatres (IFC-IOR visit kept)"
+        },
+        {
+          "post_id": "2104618645272088786",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T17:06:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104612248232837382",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T16:40:36.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104611503794176216",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T16:37:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104551509526749250",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T12:39:15.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104551340051698054",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T12:38:34.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104537590930227504",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T11:43:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: Fiji bilateral meetings outside tracked theatres (IFC-IOR visit kept)"
+        },
+        {
+          "post_id": "2104528486098694653",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T11:07:45.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104507865100874093",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T09:45:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104451457244377250",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T06:01:40.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104450791440589173",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T05:59:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104437700409622572",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T05:07:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104436983695372355",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T05:04:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104434823737819576",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-28T04:55:35.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104217192095215648",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-27T14:30:47.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104171658064150874",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-27T11:29:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104100862767554841",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-27T06:48:32.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104062353063154084",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-27T04:15:31.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        },
+        {
+          "post_id": "2104048508588486843",
+          "handle": "SpokespersonMoD",
+          "posted_at": "2026-09-27T03:20:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: off-scope or keyword noise (history, non-Indian navy, stock or market post, bot reply, commentary, or non-maritime)"
+        }
+      ]
+    },
+    {
+      "name": "official-MEAIndia",
+      "posts": [
+        {
+          "post_id": "2106330779945259297",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-03T10:29:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2106330627482243258",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-03T10:28:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2106324246238740845",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-03T10:03:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2106297896744439900",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-03T08:18:46.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2106029212125852145",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T14:31:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2105986247324041514",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T11:40:23.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105980140673212525",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T11:16:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105977222511399101",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T11:04:31.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105974113412239670",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T10:52:10.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105971792120787394",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T10:42:56.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105942659840041406",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T08:47:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105853940709638223",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-02T02:54:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2105693882696757337",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T16:18:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2105687651877810459",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T15:53:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105662113318597039",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T14:12:23.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105654967508050110",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T13:44:00.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105654168752894052",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T13:40:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2105607774277341540",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T10:36:28.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2105595557435875379",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T09:47:55.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105572627586978232",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T08:16:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2105567598712930374",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T07:56:49.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105566862864253244",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T07:53:54.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105508359801831696",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T04:01:26.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105508080020869366",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T04:00:19.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2105474431841870054",
+          "handle": "MEAIndia",
+          "posted_at": "2026-10-01T01:46:37.000Z",
+          "decision": "dropped",
+          "reason": "dropped: West Asia or Africa incident or consular post (out of scope)"
+        },
+        {
+          "post_id": "2104994076353610181",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T17:57:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104954434417836385",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T15:20:19.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104954265148309840",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T15:19:39.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104927548706840762",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T13:33:29.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104913298223460784",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T12:36:52.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104752179794112635",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T01:56:38.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104752146822611443",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T01:56:30.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104747521470001659",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-29T01:38:08.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104625437494345884",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-28T17:33:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104621898806206473",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-28T17:18:57.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104606648857923823",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-28T16:18:21.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104548186048393681",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-28T12:26:02.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104194874597847515",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T13:02:06.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104181472198295639",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T12:08:51.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104143963724960084",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T09:39:48.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104110066588938343",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T07:25:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104109834056474940",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T07:24:11.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104109541579477211",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T07:23:01.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104028916382060705",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T02:02:39.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2104028893967729030",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-27T02:02:33.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        },
+        {
+          "post_id": "2103937934168834446",
+          "handle": "MEAIndia",
+          "posted_at": "2026-09-26T20:01:07.000Z",
+          "decision": "dropped",
+          "reason": "dropped: MEA post outside eastern maritime scope"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "schema_version": "0.1",
+  "doctrine_version": "L0-v1.0",
+  "synthetic": false,
+  "mode": "backfill",
+  "window_start": "2026-09-27",
+  "window_end": "2026-10-03",
+  "batches": [
+    {
+      "name": "P1",
+      "queries": [
+        "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]"
+      ],
+      "posts_returned": 10,
+      "capped": false
+    },
+    {
+      "name": "P2",
+      "queries": [
+        "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)",
+        "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]"
+      ],
+      "posts_returned": 33,
+      "capped": true
+    },
+    {
+      "name": "P3",
+      "queries": [
+        "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 50,
+      "capped": true
+    },
+    {
+      "name": "P4",
+      "queries": [
+        "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 50,
+      "capped": true
+    },
+    {
+      "name": "P5",
+      "queries": [
+        "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 44,
+      "capped": true
+    },
+    {
+      "name": "P6",
+      "queries": [
+        "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 50,
+      "capped": true
+    },
+    {
+      "name": "P7",
+      "queries": [
+        "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]"
+      ],
+      "posts_returned": 3,
+      "capped": false
+    },
+    {
+      "name": "P8",
+      "queries": [
+        "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 50,
+      "capped": true
+    },
+    {
+      "name": "W",
+      "queries": [
+        "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 56,
+      "capped": true
+    },
+    {
+      "name": "SVC",
+      "queries": [
+        "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 50,
+      "capped": true
+    },
+    {
+      "name": "official-indiannavy",
+      "queries": [
+        "from:indiannavy [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "from:indiannavy [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "from:indiannavy [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 26,
+      "capped": true
+    },
+    {
+      "name": "official-SpokespersonMoD",
+      "queries": [
+        "from:SpokespersonMoD [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "from:SpokespersonMoD [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "from:SpokespersonMoD [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 45,
+      "capped": true
+    },
+    {
+      "name": "official-MEAIndia",
+      "queries": [
+        "from:MEAIndia [start 2026-09-26T18:30:00Z end 2026-10-03T18:30:00Z]",
+        "from:MEAIndia [start 2026-09-26T18:30:00Z end 2026-09-30T06:30:00Z] (split after cap)",
+        "from:MEAIndia [start 2026-09-30T06:30:00Z end 2026-10-03T18:30:00Z] (split after cap)"
+      ],
+      "posts_returned": 46,
+      "capped": true
+    }
+  ],
+  "items": [
+    {
+      "post_id": "2105688791466070170",
+      "url": "https://x.com/IFC_IOR/status/2105688791466070170",
+      "handle": "IFC_IOR",
+      "posted_at": "2026-10-01T15:58:24.000Z",
+      "text": "A 4-member delegation from Fiji 🇫🇯, led by Mr Mason Smith, Permanent Secretary, Ministry of Defence and Veterans Affairs, visited #IFCIOR.\n\nThe engagement provided an opportunity to exchange perspectives on #Informationsharing and #MDA, with discussions centred on evolving #MARSEC challenges and avenues for strengthening maritime cooperation and collaboration across the #IOR.\n\nThe interaction reaffirmed the enduring bonds of friendship and shared commitment towards a secure, stable and cooperative Indian Ocean Region.\n\n@indiannavy",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "A Fiji defence ministry delegation led by Permanent Secretary Mason Smith visited IFC-IOR for discussions on information sharing and maritime domain awareness.",
+      "pillars": [
+        "P2"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E3",
+      "actor": "Other",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2105685445074133304",
+      "url": "https://x.com/IFC_IOR/status/2105685445074133304",
+      "handle": "IFC_IOR",
+      "posted_at": "2026-10-01T15:45:06.000Z",
+      "text": "A 45-member delegation of the 4th Edition of the International Strategic Outreach Programme (#IN_STEP) visited #IFCIOR.\n\nThe delegation was briefed on #IFCIOR’s role in fostering collaborative Maritime Domain Awareness and information sharing, with discussions focusing on evolving #MARSEC trends, maritime information-sharing mechanisms and the Centre’s contribution towards enhancing Maritime Security across #IOR.\n\n@indiannavy \n\n#BridgesofFriendship",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "A 45-member delegation of the 4th International Strategic Outreach Programme (IN-STEP) visited IFC-IOR and was briefed on its maritime domain awareness role.",
+      "pillars": [
+        "P2"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E3",
+      "actor": "Other",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2104938275714847156",
+      "url": "https://x.com/hsl_vizag/status/2104938275714847156",
+      "handle": "hsl_vizag",
+      "posted_at": "2026-09-29T14:16:07.000Z",
+      "text": "HSL powers India’s maritime edge 🌊\n\nHindustan Shipyard Ltd. will serially produce JAYA — an indigenous AUV from CSIR‑NIO with design support from the Naval Design (Submarine) Group — after a Transfer of Technology signed on CSIR’s 85th Foundation Day in the presence of Union Minister Dr. Jitendra Singh.\n\nWhy it matters:\n- Moves lab innovation to industrial-scale, building sovereign underwater capability.  \n- Strengthens ocean science, surveillance, and national security.  \n- Marks HSL’s shift from traditional shipbuilding to high-tech marine platforms — AUVs, autonomous vessels, subsea systems and lifecycle support.\n\nIndia needs a scientific fleet now. Domestic production of platforms like JAYA is a strategic necessity for research, resource security and maritime sovereignty.\n\n#Atmanirbharta #MakeInIndia #ScientificFleet #AUV #HSL #CSIRNIO #IndianNavy",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Hindustan Shipyard will serially produce the CSIR-NIO JAYA autonomous underwater vehicle after a transfer of technology was signed; value not stated.",
+      "pillars": [
+        "P3",
+        "P8"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C2",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2105141640172290451",
+      "url": "https://x.com/manas_muduli/status/2105141640172290451",
+      "handle": "manas_muduli",
+      "posted_at": "2026-09-30T03:44:13.000Z",
+      "text": "Odisha has given in-principle approval for a Satellite Major Port at Bahuda Estuary in Ganjam. \nProject cost - Rs 21,500 crore. \n\nThe project will cover around 5,005 acres of saline land, with an SPV proposed involving the Odisha Govt, Paradip Port Authority and Sagarmala Finance Corporation.\n\nAnother important piece in Odisha’s emerging port-led growth story.",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Odisha gave in-principle approval for a Rs 21,500 crore satellite major port at Bahuda Estuary, Ganjam, with an SPV proposed involving Paradip Port Authority.",
+      "pillars": [
+        "P4"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C2",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2105140457055703292",
+      "url": "https://x.com/Jairam_Ramesh/status/2105140457055703292",
+      "handle": "Jairam_Ramesh",
+      "posted_at": "2026-09-30T03:39:31.000Z",
+      "text": "The Modi Govt has been bulldozing through the Rs 92,000 crore (revised upward from the earlier Rs72,000 crore) Great Nicobar Island Project. The various approvals under environment and forest laws have been deeply flawed and the impact assessment reports have been pre-fixed and are of dubious value.\n\nOne faint glimmer of hope is provided by the 5 different petitions filed by public-spirited citizens and civil society groups that are pending in the Calcutta High Court. One of these petitions concerns serious violations of the Forest Rights Act, 2006 which affects the local tribal communities. The final hearing is fixed for Nov 25 and 26, 2026 to which the Modi Govt had agreed.\n\nBut now in an astonishing U-turn the Modi Govt wants the Supreme Court to stay all proceedings in the Calcutta High Court. Oct 5, 2026 is the likely date on which this plea will be heard in the Supreme Court.\n\nThe Calcutta High Court had upheld the right of the petitioner, who has been a very senior official in both the Union Ministry of Environment, Forests and Climate Change and the Union Ministry of Tribal Affairs, to file her challenge. Her right to challenge had been questioned by the Modi Govt, but that had been rejected by the Calcutta High Court. Now the Modi Govt is making the same argument in the Supreme Court which hopefully will allow the Calcutta High Court to proceed on the matter as scheduled.\n\nThe sad fact remains that even though these five petitions are pending in the Calcutta High Court the Modi Govt is mindlessly going ahead with inflicting this ecological disaster on our country. My on-going engagement with four different Union Ministers on this unfolding catastrophe can be accessed here:\nhttps://t.co/PySbTn4ztx",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Opposition leader says the Great Nicobar Island Project cost has been revised to Rs 92,000 crore from Rs 72,000 crore and that the government sought a Supreme Court stay on Calcutta High Court proceedings.",
+      "pillars": [
+        "P4"
+      ],
+      "proposed_layer": "L4",
+      "proposed_cost": "C2",
+      "theatre": "E2",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2104564035131977943",
+      "url": "https://x.com/Sentinel_Assam/status/2104564035131977943",
+      "handle": "Sentinel_Assam",
+      "posted_at": "2026-09-28T13:29:01.000Z",
+      "text": "Dibrugarh is set to resume international cargo movement through the Brahmaputra after nearly eight decades, marking a significant development in inland waterway connectivity. Two vessels carrying 1,080 tonnes of methanol are scheduled to travel from Bogibeel in Assam to Bangladesh. The movement marks the beginning of commercial operations at the newly constructed inland water port in Dibrugarh. The reopening of the route is expected to restore a historic trade link that had remained largely inactive for decades. The cargo movement will connect Assam with Bangladesh through the Brahmaputra, supporting renewed cross-border inland waterway trade.",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "Two vessels carrying 1,080 tonnes of methanol were scheduled to sail from Bogibeel, Assam to Bangladesh via the Brahmaputra, starting commercial operations at the new Dibrugarh inland water port.",
+      "pillars": [
+        "P5"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C3",
+      "theatre": "E5",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2106028322157400140",
+      "url": "https://x.com/pkgupta001/status/2106028322157400140",
+      "handle": "pkgupta001",
+      "posted_at": "2026-10-02T14:27:34.000Z",
+      "text": "🚢 #MazagonDock | Clarification on Thoothukudi Shipyard Project\n#MazagonDock has clarified that it will not proceed with the proposed greenfield shipyard at Thoothukudi, Tamil Nadu.\n\n🔹 MDL had earlier explored the project but did not pursue it further\n🔹 A JV formed by Tamil Nadu Govt entity & V.O. Chidambaranar Port Authority selected another shipyard as Anchor Shipyard\n🔹 MDL remains selected as Anchor Shipyard for proposed greenfield clusters at Dighi, Maharashtra & Dugarajapatnam, Andhra Pradesh\n🔹 Both projects are under Maritime Amrit Kaal Vision (MAKV) 2047\n\n📌 Disc: No Reco only info. DYOR.\nWhatsapp Community: https://t.co/UNKPhc3gWi",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-10-02",
+      "summary": "Mazagon Dock clarified it will not pursue a greenfield shipyard at Thoothukudi and remains anchor shipyard for proposed clusters at Dighi (Maharashtra) and Dugarajapatnam (Andhra Pradesh).",
+      "pillars": [
+        "P3"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E1",
+      "actor": "India",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": "yard_seam",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2104934051278704703",
+      "url": "https://x.com/ANI/status/2104934051278704703",
+      "handle": "ANI",
+      "posted_at": "2026-09-29T13:59:20.000Z",
+      "text": "The Opening Ceremony of the India-Kazakhstan Joint Military Exercise KAZIND-2026 was conducted at Oskemen, Kazakhstan, today. The ceremony was presided over by Major General Zhenis Maralov, Chief of the Regional Command East of the Armed Forces of Kazakhstan, and attended by senior military officials of Kazakhstan and Colonel Pankaj Vidyarthi, Defence Attaché of India to Kazakhstan.\n\nAddressing the participating troops, Major General Zhenis Maralov and Colonel Arun Dev Singh Jamwal, Indian Contingent Commander, extended their best wishes to both contingents for the successful conduct of the exercise. The ceremony marked the commencement of the joint training phase, with troops from both countries commencing coordinated training and interaction. The event also provided an opportunity for the participating contingents to strengthen bonds of camaraderie and mutual understanding.\n\n(Pics Source: Indian Army)",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-09-29",
+      "summary": "India-Kazakhstan joint military exercise KAZIND-2026 opened at Oskemen, Kazakhstan.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C1",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Army",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": true
+    },
+    {
+      "post_id": "2106376818282660048",
+      "url": "https://x.com/indiannavy/status/2106376818282660048",
+      "handle": "indiannavy",
+      "posted_at": "2026-10-03T13:32:22.000Z",
+      "text": "#INSSahyadri and #INSKulish participated in the Sea Phase of #AIME2026, undertaking coordinated maritime exercises including HADR, VBSS, Replenishment at Sea, Cross-Deck Landings, Vertical Replenishment and CASEVAC drills.\n\nThe exercise concluded with a Closing Ceremony on #02Oct 26, enhancing coordination and interoperability among participating maritime forces and contributing to effective maritime partnerships in the region.\n\n#MAHASAGAR \n#IONS26 \n#ActEast #AIME \n https://t.co/HOSkNceagk\n\n@SpokespersonMoD \n@IN_HQENC\n@ASEAN\n@indiatoasean",
+      "quoted_text": "@indiannavy: #INSSahyadri and #INSKulish participated in the Opening Ceremony of ASEAN-India Maritime Exercise #AIME2026 at Subic Bay, #Philippines on 28 Sep 26, marking the commencement of the Harbour Phase.\n\nConducted under the theme “Anchored in Trust, United at Sea”, the exercise brings together participating maritime forces for professional, operational and social engagements aimed at enhancing mutual understanding and cooperation.\n\nThe opening day also featured sporting events followed by Key Leaders’ Engagement focused on mutual cooperation and key aspects of HADR operations.\n\n#MAHASAGAR #IONS26 #ActEast\n\nhttps://t.co/PiQFCO5SU6\n\n@IN_HQENC\n@indembmanila \n@ASEAN\n@indiatoasean",
+      "thread_text": [],
+      "event_date": "2026-10-02",
+      "summary": "INS Sahyadri and INS Kulish took part in the harbour and sea phases of ASEAN-India Maritime Exercise AIME 2026 at Subic Bay, Philippines; the exercise closed on 2 Oct 2026.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "asean_at_sea",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": {
+        "date_in": "2026-09-28",
+        "date_out": null,
+        "ship": "INS Sahyadri; INS Kulish",
+        "ship_class": null,
+        "parent_command": null,
+        "host_port": "Subic Bay",
+        "country": "Philippines",
+        "grouping": "ASEAN-India Maritime Exercise (AIME 2026)",
+        "activity": "Harbour phase and sea phase of multilateral exercise",
+        "firsts": null,
+        "partner_presence": null
+      },
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2104206685846016019",
+      "url": "https://x.com/indiannavy/status/2104206685846016019",
+      "handle": "indiannavy",
+      "posted_at": "2026-09-27T13:49:02.000Z",
+      "text": "As the ADMM-Plus engagements entered their concluding phase, personnel from #INSSahyadri and #INSKulish undertook cross-deck visits onboard JS Ise and HMAS Perth. \n\nA Closing Ceremony, marked the completion of the ADMM-Plus #maritimesecurity activities reaffirming the value of professional interactions, mutual understanding and cooperation among the participating maritime forces.\n#MAHASAGAR #IONS26 #ActEast\n\nDetails\n⬇️\nhttps://t.co/6M7Rp3HdZ7\n\n@SpokespersonMoD \n@IN_HQENC @AN_Command",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "INS Sahyadri and INS Kulish personnel made cross-deck visits on JS Ise and HMAS Perth as ADMM-Plus maritime security activities concluded.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "India",
+      "service_lead": "Navy",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    },
+    {
+      "post_id": "2106006911271473219",
+      "url": "https://x.com/SpokespersonMoD/status/2106006911271473219",
+      "handle": "SpokespersonMoD",
+      "posted_at": "2026-10-02T13:02:30.000Z",
+      "text": "The skies over Jodhpur are abuzz with multinational air activity.\n\nAs #TarangShakti26 progresses, participating air forces are conducting flying operations, sharing operational experiences and training together in a demanding environment.\n\nFighter aircraft operating alongside partner air forces provide valuable opportunities to enhance interoperability, coordination and mutual understanding.\n\nBeyond the aircraft and sorties, professional interactions between aircrew and teams further strengthen partnerships.\n\n@rajnathsingh \n@DefenceMinIndia \n@SethSanjayMP \n@HQ_IDS_India \n@DefProdnIndia \n@adgpi \n@indiannavy \n@IAF_MCC \n@PIB_India \n@PRODefRjsthn",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": null,
+      "summary": "MoD reports multinational flying operations under Exercise Tarang Shakti 2026 at Jodhpur.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L1",
+      "proposed_cost": "C1",
+      "theatre": "W",
+      "actor": "India",
+      "service_lead": "Air Force",
+      "supporting_services": [],
+      "gap_or_flag": null,
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": true
+    },
+    {
+      "post_id": "2104962203908772244",
+      "url": "https://x.com/SpokespersonMoD/status/2104962203908772244",
+      "handle": "SpokespersonMoD",
+      "posted_at": "2026-09-29T15:51:12.000Z",
+      "text": "Vice Minister, Defence Acquisition Program Administration (DAPA), Republic of Korea, Mr. Kim Il Dong, called on Raksha Rajya Mantri Shri @SethSanjayMP in New Delhi on September 28, 2026. \n\nThe interaction reaffirmed India and the Republic of Korea’s shared commitment to further strengthen bilateral defence cooperation and deepen collaboration in defence industries and logistics. The RoK side reiterated its support for India’s #MakeInIndia initiative. Mr. Kim Il Dong is on a one-day official visit to India to participate in the 10th India–RoK Joint Committee Meeting on Defence Industries and Logistics Cooperation.\n\n@RokEmbIndia \n@IndiainROK \n@MEAIndia",
+      "quoted_text": null,
+      "thread_text": [],
+      "event_date": "2026-09-28",
+      "summary": "South Korea's DAPA Vice Minister called on Raksha Rajya Mantri during the 10th India-RoK Joint Committee Meeting on Defence Industries and Logistics Cooperation.",
+      "pillars": [
+        "P6"
+      ],
+      "proposed_layer": "L2",
+      "proposed_cost": "C1",
+      "theatre": "E4",
+      "actor": "South Korea",
+      "service_lead": "None",
+      "supporting_services": [],
+      "gap_or_flag": "partner_layer",
+      "wording_change": false,
+      "promise_ref": null,
+      "chain": null,
+      "port_visit": null,
+      "startup": null,
+      "document_mentioned": null,
+      "denominator_only": false
+    }
+  ],
+  "missing_readings": [
+    {
+      "vital_sign": "V1",
+      "note": "No Navy commissioning by homeport command reported in window."
+    },
+    {
+      "vital_sign": "V2",
+      "note": "Only the AIME 2026 harbour phase at Subic Bay, Philippines; no other port calls by theatre."
+    },
+    {
+      "vital_sign": "V3",
+      "note": "No DAC approval by service reported in window."
+    },
+    {
+      "vital_sign": "V4",
+      "note": "No Navy capital-outlay share reported."
+    },
+    {
+      "vital_sign": "V5",
+      "note": "Partial: AIME 2026 (ASEAN) and ADMM-Plus maritime security activities; no count of exercises by partner region."
+    },
+    {
+      "vital_sign": "V6",
+      "note": "Mazagon Dock anchor-yard clarification (Dugarajapatnam, AP) reported; no eastern versus western order totals."
+    },
+    {
+      "vital_sign": "V7",
+      "note": "Bahuda satellite port approval reported; no east-coast port throughput share."
+    },
+    {
+      "vital_sign": "V8",
+      "note": "No cable landing station outside Mumbai reported."
+    },
+    {
+      "vital_sign": "V9",
+      "note": "IFC-IOR visits by Fiji and IN-STEP delegations; no liaison officer posting reported."
+    },
+    {
+      "vital_sign": "V10",
+      "note": "No Army or Air Force maritime support share reported."
+    }
+  ]
+}
