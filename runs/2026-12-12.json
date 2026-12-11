@@ -1,0 +1,304 @@
+{
+ "schema_version": "0.1",
+ "doctrine_version": "L0-v1.0",
+ "synthetic": false,
+ "mode": "daily",
+ "window_start": "2026-12-11",
+ "window_end": "2026-12-12",
+ "batches": [
+  {
+   "name": "P1",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"home port\" OR \"port call\" OR \"port visit\" OR \"arrived at\") (\"Indian Navy\" OR INS OR indiannavy OR \"Eastern Fleet\") (Visakhapatnam OR Vizag OR Chennai OR Kolkata OR \"Port Blair\" OR Andaman OR \"Eastern Naval Command\" OR \"Bay of Bengal\" OR Singapore OR Malaysia OR Indonesia OR Thailand OR Vietnam OR Philippines OR Myanmar OR \"Sri Lanka\" OR Bangladesh OR \"South China Sea\") -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 1,
+   "capped": false
+  },
+  {
+   "name": "P2",
+   "queries": [
+    "(\"IFC-IOR\" OR \"IFC IOR\" OR \"Information Fusion Centre\" OR \"coastal radar\" OR \"coastal surveillance radar\" OR \"Multi-Agency Maritime\" OR (\"IMAC\" (Navy OR maritime OR naval)) OR (\"patrol vessel\" (India OR Indian) (handed OR transfer OR gifted OR delivered))) -iMac -Apple -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]",
+    "(#IFCIOR OR @IFC_IOR) -is:retweet [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 2,
+   "capped": false
+  },
+  {
+   "name": "P3",
+   "queries": [
+    "(\"Garden Reach\" OR GRSE OR \"Hindustan Shipyard\" OR Kattupalli OR \"marine engine\" OR \"marine propulsion\" OR \"gas turbine\" OR \"naval steel\" OR \"warship steel\" OR \"DMR steel\" OR \"dry dock\" OR \"floating dock\" OR \"naval gun\" OR BrahMos) (\"Indian Navy\" OR naval OR warship OR frigate OR corvette OR destroyer) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 24,
+   "capped": false
+  },
+  {
+   "name": "P4",
+   "queries": [
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T08:20:47Z] (split after cap)",
+    "(\"Great Nicobar\" OR \"Campbell Bay\" OR \"Galathea Bay\" OR \"Paradip Port\" OR \"Visakhapatnam Port\" OR \"Kamarajar Port\" OR Haldia OR \"Syama Prasad Mookerjee Port\" OR ((transshipment OR \"transhipment\") (Nicobar OR Andaman OR Paradip OR Visakhapatnam OR Chennai OR Kolkata OR \"east coast\"))) -is:retweet lang:en [start 2026-12-11T08:20:47Z end 2026-12-11T22:11:34Z] (split after cap)"
+   ],
+   "posts_returned": 75,
+   "capped": true
+  },
+  {
+   "name": "P5",
+   "queries": [
+    "(Kaladan OR Sittwe OR \"Trilateral Highway\" OR \"India-Myanmar-Thailand\" OR ((\"inland waterway\" OR \"inland waterways\" OR IWAI OR \"National Waterway\") (Brahmaputra OR Assam OR Kolkata OR Bangladesh OR \"North East\" OR Northeast))) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 15,
+   "capped": false
+  },
+  {
+   "name": "P6",
+   "queries": [
+    "(Japan OR Japanese OR UNICORN OR \"South Korea\" OR Korean OR BIMSTEC OR ASEAN OR Philippines OR Vietnam OR Indonesia OR Thailand OR Malaysia OR Singapore) (\"Indian Navy\" OR \"naval exercise\" OR \"maritime exercise\" OR \"defence cooperation\" OR \"defense cooperation\" OR shipbuilding OR BrahMos OR warship) India -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 21,
+   "capped": false
+  },
+  {
+   "name": "P7",
+   "queries": [
+    "((\"North East\" OR Northeast OR Assam OR \"freight corridor\" OR Odisha OR \"Andhra Pradesh\") (semiconductor OR \"chip plant\" OR \"defence plant\" OR \"defence manufacturing\" OR \"defence corridor\" OR \"ordnance factory\")) (defence OR defense OR military OR Navy) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 5,
+   "capped": false
+  },
+  {
+   "name": "P8",
+   "queries": [
+    "(\"submarine cable\" OR \"undersea cable\" OR \"cable landing\" OR \"cable repair ship\" OR UUV OR AUV OR \"underwater domain\" OR \"Project 75\" OR Kalvari OR Arihant OR \"nuclear submarine\" OR (\"SSN\" (submarine OR naval OR Navy))) (India OR Indian OR \"Indian Navy\") -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 16,
+   "capped": false
+  },
+  {
+   "name": "W",
+   "queries": [
+    "(commissioned OR commissioning OR homeport OR \"port call\" OR \"port visit\") (Mumbai OR Karwar OR Kochi OR \"Western Naval Command\" OR \"Southern Naval Command\" OR \"Arabian Sea\" OR \"Western Fleet\") (\"Indian Navy\" OR INS) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]",
+    "(\"Mazagon Dock\" OR MDL OR \"Goa Shipyard\" OR \"Cochin Shipyard\" OR Vadhavan OR Vizhinjam OR \"Project 75I\" OR \"Seabird\") (Navy OR naval OR warship OR submarine OR port) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 21,
+   "capped": false
+  },
+  {
+   "name": "SVC",
+   "queries": [
+    "(\"Defence Acquisition Council\" OR DAC OR AoN OR \"Acceptance of Necessity\" OR exercise) (\"Indian Army\" OR \"Indian Air Force\" OR IAF) -is:retweet lang:en [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 11,
+   "capped": false
+  },
+  {
+   "name": "official-indiannavy",
+   "queries": [
+    "from:indiannavy [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 0,
+   "capped": false
+  },
+  {
+   "name": "official-SpokespersonMoD",
+   "queries": [
+    "from:SpokespersonMoD [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]"
+   ],
+   "posts_returned": 2,
+   "capped": false
+  },
+  {
+   "name": "official-MEAIndia",
+   "queries": [
+    "from:MEAIndia [start 2026-12-10T18:30:00Z end 2026-12-11T22:11:34Z]",
+    "from:MEAIndia [start 2026-12-10T18:30:00Z end 2026-12-11T08:20:47Z] (split after cap)",
+    "from:MEAIndia [start 2026-12-11T08:20:47Z end 2026-12-11T22:11:34Z] (split after cap)"
+   ],
+   "posts_returned": 56,
+   "capped": true
+  }
+ ],
+ "items": [
+  {
+   "post_id": "2131247375104819222",
+   "url": "https://x.com/IWAI_ShipMin/status/2131247375104819222",
+   "handle": "IWAI_ShipMin",
+   "posted_at": "2026-12-11T04:39:05.000Z",
+   "text": "IWAI organised a conference with barge owners/operators in Kolkata to discuss the amended Jalvahak Scheme, which extends the 35% subsidy to barge owners/operators transporting cargo on NW-1, NW-2 &amp; NW-16 via IBP routes &amp; Indian-flagged vessels carrying export cargo to Bangladesh. https://t.co/hsv8dbY0B7",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-11",
+   "summary": "IWAI held a Kolkata conference with barge operators on the amended Jalvahak Scheme, which extends a 35% subsidy to cargo on NW-1, NW-2 and NW-16 via IBP routes and to Indian-flagged vessels carrying export cargo to Bangladesh.",
+   "pillars": [
+    "P5"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C2",
+   "theatre": "E5",
+   "actor": "India",
+   "service_lead": "None",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2131396237542961528",
+   "url": "https://x.com/SagarDefence/status/2131396237542961528",
+   "handle": "SagarDefence",
+   "posted_at": "2026-12-11T14:30:37.000Z",
+   "text": "Strengthening India–ROK Defence Cooperation | Advancing Defence Industrial Partnerships\n\nIt was an honour to be part of the Indian delegation led by Lt. Gen. Sandeep Jain, AVSM, SM, Vice Chief of the Army Staff, \n@adgpi, at the India–Korea Defence Industry Seminar in Seoul, Republic of Korea.\n\nThe seminar provided an #opportunity to engage with representatives from the Indian and South Korean defence industries and explore avenues for enhanced industrial collaboration, technological #partnerships and cooperation between the two countries.\n\nThe Vice Chief of the Army Staff, in his address, emphasised the importance of exploring opportunities for #collaboration to strengthen the respective defence ecosystems.\n\nWe look forward to continued engagement between the Indian and South Korean defence industries.\n\n#KDEX2026 #IndiaROK #IndiaKoreaRelations #DefenceCooperation #DefenceIndustry #DefenceManufacturing #DefenceTechnology #IndoPacific\n\n@India_iDEX @indiannavy @makeinindia @MakeInMaha @DPIITGoI @ONGC_ @AIMtoInnovate @DrdoTdf @cdacindia @PrinSciAdvOff @startupindia @Boeing @LiquidRobotics @IN_WNC @IN_HQENC @IN_HQSNC @IAF_MCC @adgpi @startupindia @NorthernComd_IA @IaSouthern @SpokespersonMoD @MSInSociety @midc_india @investindia @PortXLglobal @Nikunj_Parashar @Mdlski @dang_lakshay @mysaurabh96",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": null,
+   "summary": "Indian delegation led by the Vice Chief of the Army Staff attended the India–Korea Defence Industry Seminar in Seoul (KDEX 2026) on defence industrial collaboration.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L2",
+   "proposed_cost": "C1",
+   "theatre": "E4",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": "partner_layer",
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": false
+  },
+  {
+   "post_id": "2131226214786642220",
+   "url": "https://x.com/DDIndialive/status/2131226214786642220",
+   "handle": "DDIndialive",
+   "posted_at": "2026-12-11T03:15:00.000Z",
+   "text": "The 11th India-Malaysia Army-to-Army Staff Talks were held in Jaipur from December 8-10, 2026, focusing on joint exercises, military training, emerging technologies and expanded defence cooperation. \n\nThe Malaysian delegation also witnessed demonstrations of indigenous defence equipment and discussed ways to strengthen bilateral military ties.\n\n#IndiaMalaysia\n@MEAIndia  \n@DefenceMinIndia\n@SpokespersonMoD\n@HQ_IDS_India\n@hcikl \n@MarkasATM \n@adgpi",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "11th India-Malaysia Army-to-Army Staff Talks held in Jaipur on 8–10 Dec 2026, covering joint exercises, training, emerging technologies and defence cooperation.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2131367596540956846",
+   "url": "https://x.com/myra_moon1889/status/2131367596540956846",
+   "handle": "myra_moon1889",
+   "posted_at": "2026-12-11T12:36:48.000Z",
+   "text": "Indian Army successfully concludes the 20th edition of Exercise SURYAKIRAN in Nepal (25 Nov–8 Dec 2026), with 668 personnel strengthening bilateral military cooperation and interoperability.\n#ExerciseSuryakiran #IndianArmy #IndiaNepal https://t.co/IFJwDu4B41",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-08",
+   "summary": "20th edition of India-Nepal Exercise SURYAKIRAN concluded in Nepal (25 Nov–8 Dec 2026) with 668 personnel.",
+   "pillars": [
+    "P6"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Army",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  },
+  {
+   "post_id": "2131348269158498546",
+   "url": "https://x.com/Zest328117/status/2131348269158498546",
+   "handle": "Zest328117",
+   "posted_at": "2026-12-11T11:20:00.000Z",
+   "text": "🇮🇳 IAF CONDUCTS HIGH-ALTITUDE FLYING #EXERCISE NEAR CHINA BORDER\n\nThe Indian Air Force (#IAF) is conducting a six-day North India Hills Training Flying Exercise from December 7–12, 2026, at the #Chinyalisaur airstrip in Uttarkashi district, Uttarakhand, close to the Line of Actual Control (LAC) with China.\n\nKey Details:\n\n📍 Location: Chinyalisaur airstrip, Uttarkashi district, #Uttarakhand, in the central Himalayan sector.\n\n✈️ Aircraft Involved:\n• Airbus C295 transport aircraft.\n• An-32 transport aircraft.\n\n🎯 Main Focus:\n\n• High-altitude mountain flying operations.\n• Strengthening airlift capabilities in challenging Himalayan terrain.\n• Military logistics and supply movement.\n• Transport operations across rugged mountainous regions.\n\nThe six-day exercise focuses on high-altitude flying proficiency and transport capabilities in the challenging Himalayan environment.\n\n#IndianAirForce #IAF #C295 #AN32 #Uttarakhand #IndianDefence",
+   "quoted_text": null,
+   "thread_text": [],
+   "event_date": "2026-12-07",
+   "summary": "IAF reported to be conducting a North India Hills Training Flying Exercise with C295 and An-32 aircraft at Chinyalisaur airstrip, Uttarakhand, on 7–12 Dec 2026.",
+   "pillars": [
+    "P1"
+   ],
+   "proposed_layer": "L1",
+   "proposed_cost": "C1",
+   "theatre": "W",
+   "actor": "India",
+   "service_lead": "Air Force",
+   "supporting_services": [],
+   "gap_or_flag": null,
+   "wording_change": false,
+   "promise_ref": null,
+   "chain": null,
+   "port_visit": null,
+   "startup": null,
+   "document_mentioned": null,
+   "denominator_only": true
+  }
+ ],
+ "missing_readings": [
+  {
+   "vital_sign": "V1",
+   "note": "No Navy commissioning by homeport command reported in window."
+  },
+  {
+   "vital_sign": "V2",
+   "note": "No Indian Navy port call with theatre detail in window."
+  },
+  {
+   "vital_sign": "V3",
+   "note": "No DAC approval by service reported in window."
+  },
+  {
+   "vital_sign": "V4",
+   "note": "No Navy capital-outlay share reported."
+  },
+  {
+   "vital_sign": "V5",
+   "note": "Only Army staff talks (Malaysia, ROK industry seminar) and Army/IAF exercises; no maritime exercise by partner region."
+  },
+  {
+   "vital_sign": "V6",
+   "note": "No eastern versus western yard order figures reported."
+  },
+  {
+   "vital_sign": "V7",
+   "note": "No east-coast port throughput share reported."
+  },
+  {
+   "vital_sign": "V8",
+   "note": "No cable landing station outside Mumbai reported."
+  },
+  {
+   "vital_sign": "V9",
+   "note": "No IFC-IOR liaison officer posting reported."
+  },
+  {
+   "vital_sign": "V10",
+   "note": "No Army or Air Force maritime support share reported."
+  }
+ ]
+}
